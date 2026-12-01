@@ -1,0 +1,62 @@
+[
+  {
+    "seed": 173,
+    "N": 96,
+    "attempts_per_method": 176000,
+    "exact": {
+      "total_variation": 0.0,
+      "delta_F_kBT": -2.582753383741979,
+      "positive_probability": 0.4987752425425931
+    },
+    "direct": {
+      "total_variation": 0.11145108334769732,
+      "delta_F_kBT": -2.297736272126221,
+      "positive_probability": 0.5899090909090908
+    },
+    "umbrella": {
+      "total_variation": 0.13227336392757186,
+      "delta_F_kBT": -3.399334290791886,
+      "positive_probability": 0.39061045909377273
+    },
+    "frozen_meta": {
+      "total_variation": 0.11391665386480923,
+      "delta_F_kBT": -3.279405983579691,
+      "positive_probability": 0.583708734718936
+    },
+    "wham_iterations": 584,
+    "min_window_overlap": 0.24516666666666664,
+    "local_signed_ESS": 14.967320618665632,
+    "meta_weight_only_ESS": 47780.927528364075,
+    "meta_signed_trace_ESS": 13.645128223316467
+  },
+  {
+    "seed": 829,
+    "N": 96,
+    "attempts_per_method": 176000,
+    "exact": {
+      "total_variation": 0.0,
+      "delta_F_kBT": -2.582753383741979,
+      "positive_probability": 0.4987752425425931
+    },
+    "direct": {
+      "total_variation": 0.08234735452116017,
+      "delta_F_kBT": -2.6847288477614613,
+      "positive_probability": 0.4385681818181818
+    },
+    "umbrella": {
+      "total_variation": 0.07492678383117027,
+      "delta_F_kBT": -3.1835708886671643,
+      "positive_probability": 0.5433851696061949
+    },
+    "frozen_meta": {
+      "total_variation": 0.2959187821137506,
+      "delta_F_kBT": -2.1485398825674884,
+      "positive_probability": 0.7843387664361661
+    },
+    "wham_iterations": 553,
+    "min_window_overlap": 0.30025,
+    "local_signed_ESS": 6.611743442488817,
+    "meta_weight_only_ESS": 43017.07341261609,
+    "meta_signed_trace_ESS": 50.349073637186954
+  }
+]

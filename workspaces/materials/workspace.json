@@ -1,0 +1,16 @@
+{
+  "id": "materials",
+  "status": "planned",
+  "tools": [
+    "NumPy",
+    "SciPy",
+    "Pymatgen",
+    "RDKit"
+  ],
+  "inputs": [],
+  "outputs": [
+    "material_cards"
+  ],
+  "purpose": "General constituent-screening stage. The liquid-coating experiment also exposes a runnable, formulation-specific materials-discovery command.",
+  "environment": "Independent Python environment using requirements.txt"
+}

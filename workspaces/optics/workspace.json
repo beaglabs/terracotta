@@ -1,0 +1,19 @@
+{
+  "id": "optics",
+  "status": "planned",
+  "tools": [
+    "HCIPy",
+    "Diffractio",
+    "SciPy"
+  ],
+  "inputs": [
+    "structure_maps",
+    "periodic_response",
+    "finite_response"
+  ],
+  "outputs": [
+    "system_predictions"
+  ],
+  "purpose": "Propagate through the projector, film, prescription lens and pupil.",
+  "environment": "Independent Python environment using requirements.txt"
+}

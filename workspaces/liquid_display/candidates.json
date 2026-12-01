@@ -1,0 +1,12 @@
+{
+  "assumption_policy":"Composite parameters and contact angles are sensitivity values. No finished-lens measurements are implied.",
+  "common":{"density":970,"temp_K":3300,"surface_tension":0.021,"thickness_um":8,"contact_deg":8,"evap_um_day":0.03,"radius_nm":4,"density_excess":3800,"volume_fraction":0.001,"sticking":0.000001,"relaxation_s":0.15,"power_index":0.72,"rot_viscosity":0.1,"elastic_pN":10,"equilibrium_order":0},
+  "candidates":{
+    "inp_viscous_carrier":{"viscosity":25,"emission":"uniform-pump PL","PLQY":0.86,"chapter":"Cadmium-free InP/ZnSe/ZnS in an assumed ligand-compatible nonvolatile liquid"},
+    "inp_fluid_cholesteric":{"viscosity":0.7,"relaxation_s":0.02,"surface_tension":0.03,"contact_deg":18,"equilibrium_order":0.28,"emission":"uniform-pump PL","PLQY":0.6,"chapter":"InP dots in an exploratory fluid cholesteric host"},
+    "platelet_cholesteric":{"viscosity":2,"surface_tension":0.03,"contact_deg":18,"equilibrium_order":0.4,"radius_nm":12,"emission":"uniform-pump PL","PLQY":0.7,"chapter":"Face-on nanoplatelet directional emitter proxy in fluid CLC, Cd-based publications are controls only"},
+    "supramolecular_carrier":{"viscosity":90,"relaxation_s":3,"power_index":0.35,"contact_deg":12,"equilibrium_order":0.1,"emission":"uniform-pump PL","PLQY":0.55,"chapter":"Transient associating liquid with dispersed cadmium-free emitters"},
+    "responsive_colloids":{"viscosity":5,"radius_nm":90,"emitter_radius_nm":4,"emitter_volume_fraction":0.001,"density_excess":1900,"volume_fraction":0.006,"equilibrium_order":0.07,"sticking":0.00002,"emission":"uniform-pump PL","PLQY":0.5,"chapter":"Emitter plus responsive dielectric/lyotropic aggregate proxy; no fixed nanostructure"},
+    "liquid_injection":{"viscosity":0.2,"emission":"EL","PLQY":0.5,"contact_deg":20,"chapter":"Liquid organic semiconductor benchmark. Rim-only electrodes, explicit contact injection constraint"}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "diameters_um": [0.73,0.99],
+  "volume_fractions": [0.003,0.006,0.015,0.03],
+  "wet_height_um": 10, "side_um": 8, "size_cv": 0.03, "seeds": [31,53,79],
+  "experimental_precedent": "https://www.sciencedirect.com/science/article/pii/S2211379720318714",
+  "optical_precedent": "https://www.sciencedirect.com/science/article/pii/S0022407315302788",
+  "assumed": "Aqueous silica, complete interfacial trapping and transfer during drying, conserved particle volume. Proposed bottle loadings, wet thickness, CV, stochastic relaxation and compression history are design assumptions. Interfacial assembly papers used assisted processes. No measured trapping probability for this formulation."
+}

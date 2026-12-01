@@ -1,0 +1,7 @@
+{
+  "engine": "CPU",
+  "seconds": 0.00030933291418477893,
+  "energy_error": 3.964205944839705e-06,
+  "max_force_error": 5.44610071173679e-06,
+  "rss_bytes": 51609600
+}

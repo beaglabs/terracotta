@@ -1,0 +1,29 @@
+material	property	value	unit	formulation_and_geometry	source	status	uncertainty
+RM734	first order efficiency	3.8	percent	field-assisted two-wave mixing; Table 1	https://opg.optica.org/ol/abstract.cfm?uri=ol-50-12-4038	measured	approximate; cell stack not confirmed
+RM734	effective n2	0.026	cm2/W	64 mW/cm2 recording; director and electrical bias dependent	https://opg.optica.org/ol/abstract.cfm?uri=ol-50-12-4038	reported fit	not intrinsic Kerr coefficient
+KPA-02	pitch	290	nm	3.2% BDH1281; planar aligned cell	https://doi.org/10.1002/adfm.202413674	measured	approximate
+KPA-02	pitch	380	nm	2.5% BDH1281; planar aligned cell	https://doi.org/10.1002/adfm.202413674	measured	approximate
+KPA-02	main reflection	750	nm	2.0% BDH1281; planar cell Fig 2c	https://doi.org/10.1002/adfm.202413674	measured	approximate
+FNLC-919	field range	0.17	V/um	2.5% BDH1281; 30 um planar sample DC	https://doi.org/10.1002/adfm.202413674	measured	recovery followed for 18 hours
+RM734+BMIM-PF6	salt	0.92	wt%	1 um cell; SD1 on ITO glass; filled at 200 C	https://doi.org/10.1038/s41377-025-01981-0	measured	photoalignment pattern essential for prescribed splay
+RM734+BMIM-PF6	drive	0.06	V/um	1 Hz triangular in-plane field; dynamic SH diffraction	https://doi.org/10.1038/s41377-025-01981-0	measured	drive frequency is not switching bandwidth
+RM734	q-plate winding	1	turn	SD1 photoalignment; filled at 190 C; annealed	https://doi.org/10.1038/s41467-024-53040-8	measured	winding encoded in substrate
+DIO	crystallization on cooling	34	degC	pure; free film on glycerin 4–10 um	https://doi.org/10.1038/s41467-023-36326-1	measured	thermal history specific
+RM734/DIO	miscibility	complete	reported composition range	binary phase diagram	https://doi.org/10.1080/02678292.2022.2058101	measured	ambient electro-optic response does not establish indefinite liquid lifetime
+C3-Azo/DIO	polar recovery	405	nm	visible light reverses UV-induced dielectric change	https://pmc.ncbi.nlm.nih.gov/articles/PMC13772199/	measured	optical contrast on exposed glass unknown
+DSCG	supramolecular aggregation	14.8	wt%	in water; confined tactoids	https://pmc.ncbi.nlm.nih.gov/articles/PMC3069190/	measured	concentration varies on evaporation
+Fe3O4@silica	field assembly	reversible	qualitative	magnetic colloids; silica enables nonaqueous alcohol dispersion	https://doi.org/10.1039/B809958H	measured	carrier volatility and absorption
+CQW	in-plane dipole	anisotropic	qualitative	nanoplatelet ensembles	https://doi.org/10.1038/nnano.2017.177	measured	transfer to polar host unverified
+silicon colloid	resonant scattering	reversible	qualitative	supported silicon resonators	https://doi.org/10.1038/s41467-020-17846-6	measured	dispersion coefficient unknown
+MUT_N_TBF1/dyes	heliconical interval	34–43.3	degC	SB420/CM540/DCM guests; thermal tuning	https://doi.org/10.1002/adma.202511648	measured	room-temperature emission can be crystalline
+RM734/DIO	low temperature reorientation	28	degC	50:50 mixture; 10 V/mm in-plane	https://meetings-archive.aps.org/mar/2021/l07/12/	measured	conference report; lifetime unknown
+KPA-02	host recipe	60:40	wt ratio	RT12155 and HTG-135200-100; RT12155 structural drawing in SI	https://doi.org/10.1002/adfm.202413674	measured	trade blend components unresolved
+KPA-02	spontaneous polarization	0.044	C/m2	33 C; undoped host	https://doi.org/10.1002/adfm.202413674	measured	not post-wipe
+KPA-02	isotropic to NF	47	degC	cooling	https://doi.org/10.1002/adfm.202413674	measured	lower crystallization bound not quantified
+FNLC-919	polarization	0.047	C/m2	25 C neat host	https://doi.org/10.1002/adfm.202413674	reported literature value	do not transfer to doped host
+FNLC-919	birefringence	0.22	dimensionless	550 nm ambient	https://doi.org/10.1002/adfm.202413674	reported literature value	not spatial modulation
+FNLC-919	cooling sequence	80/44/32/8	degC	I/N1/N2/NF/crystal	https://doi.org/10.1002/adfm.202413674	measured	host only
+RM734+R5011+PM597	formulation	96.4:2.8:0.8	wt ratio	18–20 um cell; optical spectra at 108 C	https://doi.org/10.1016/j.giant.2024.100316	measured	selective feedback in aligned hot sample
+C3-Azo/DIO	guest loading	4	wt percent	spectrum at 60 C; 365 and 405 nm controls	https://doi.org/10.1002/anie.4556976	measured	ambient phase and loss unresolved
+C3-Azo-CN	relative permittivity	1000–10000	dimensionless	1 kHz near polar transition	https://doi.org/10.1002/anie.4556976	measured	not optical dielectric constant
+RM734/DIO	orientational viscosity	0.05	Pa s	high temperature edge of polar phase	https://doi.org/10.1039/D5SM01207D	reported literature value	ambient relaxation may be much slower

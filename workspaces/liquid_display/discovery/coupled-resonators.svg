@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390"
+role="img" aria-labelledby="title description">
+<title id="title">Coupled liquid optical resonators</title>
+<desc id="description">A removable driver modulates the exposed liquid on an ordinary lens. A bench pupil measures the diffracted probe.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+<path d="M0 0L6 3L0 6Z" fill="#39596b"/></marker></defs>
+<rect width="1000" height="390" fill="#f2f6f6"/>
+<g font-family="system-ui,sans-serif" fill="#152831">
+<text x="38" y="51" font-size="29" font-weight="650">Coupled liquid optical resonators</text>
+<g fill="#e0ebed" stroke="#a6b9bc">
+<rect x="38" y="124" width="214" height="58" rx="7"/>
+<rect x="38" y="211" width="214" height="58" rx="7"/>
+<rect x="333" y="145" width="370" height="103" rx="7"/>
+<rect x="775" y="161" width="185" height="72" rx="7"/>
+</g>
+<g font-size="18" text-anchor="middle">
+<text x="145" y="160">External compute</text>
+<text x="145" y="247">AC rim electrodes</text>
+<text x="518" y="183">Exposed liquid on ordinary glass</text>
+<text x="518" y="215" font-size="12.8">Adjacent LC domains exchange light through near fields</text>
+<text x="867" y="189">3 mm pupil</text>
+<text x="867" y="213" font-size="14">Retinal-plane camera</text>
+<text x="518" y="88">Uniform optical probe</text>
+</g>
+<g stroke="#39596b" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+<path d="M145 182V209"/><path d="M252 239h36v-42h43"/>
+<path d="M518 100v43"/><path d="M704 197h69"/>
+</g>
+<path d="M38 307h922" stroke="#a6b9bc"/>
+<text x="38" y="345" font-size="17">Resolve mode splitting and measure far fields as the droplet gap changes</text>
+</g>
+</svg>

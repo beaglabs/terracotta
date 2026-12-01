@@ -1,0 +1,9 @@
+candidate	composition_wt_percent	status	phase_evidence	source
+F7	DIO 70 / C1 30	measured parent	approx 21–29 C on cooling	10.1002/adma.75002
+F7-AIE	DIO 69.965 / C1 29.985 / TPE-rufigallol-TPE 6b 0.05	proposed	unknown	10.1002/adma.75002 + 10.1016 journal article S0022286021017713
+F7star	DIO 69.3 / C1 29.7 / S811 1	measured chiral control	chiral polar phases in confined cells	10.1002/adma.75002
+MUT_NTBF1	published MUT_NTBF1 plus commercial dyes	measured feedback comparator	host NTBF 34–43.3 C	10.1002/adma.202511648
+DCM-ref	CB7CB 29.9 / CB9CB 19.9 / 5CB 45.9 / S811 4 / DCM 0.3	measured reference	21–64 C	10.1073/pnas.1612212113
+ether-dimer	CB7CB 29.9 / CB9CB 14.9 / CB6OCB 5 / 5CB 45.9 / S811 4 / DCM 0.3	proposed packing perturbation	unknown	10.1103/PhysRevE.106.024702
+KPA-R	KPA-02 97 / R5011 3	measured polar control	room temperature cell	10.1002/adom.71279
+5BOE	neat 5BOE	measured mechanistic control	hot HC phase near 145 C	10.1002/advs.202405718

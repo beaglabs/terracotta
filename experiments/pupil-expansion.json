@@ -1,0 +1,28 @@
+{
+  "wavelength_nm": 532,
+  "incident_angle_deg": 30,
+  "coating_index": 1.5,
+  "lens_index": 1.5,
+  "baseline_grating": {"cured_thickness_um": 16.56, "index_modulation": 0.015},
+  "thin_grating": {"cured_thickness_um": 10, "index_modulation": 0.022},
+  "angular_sector_field_centers_deg": [-10, 0, 10],
+  "eye_relief_mm": 15,
+  "pupil_diameter_mm": 3,
+  "active_coating_width_height_mm": [36, 32],
+  "projector_max_incident_sine": 0.85,
+  "exit_pupil_sigma_mm": 3.2,
+  "replica_pitch_xy_mm": [6.5, 7.5],
+  "ideal_routing": {"field_centers_deg": [-12, -8, -4, 0, 4, 8, 12],
+                    "exit_pupil_sigma_mm": 2.8, "replica_pitch_xy_mm": [7, 7]},
+  "target": {"diagonal_fov_deg": 32, "eyebox_width_height_mm": [16, 18], "field_aspect_xy": [22, 24]},
+  "sampling": {"field_points_per_axis": 31, "eyebox_grid_step_mm": 0.5,
+               "eyebox_half_span_mm": 11, "fov_sweep_deg": [4, 40, 1]},
+  "acceptance": {"min_incident_to_pupil_power_fraction": 0.01,
+                 "min_field_uniformity_fraction": 0.50},
+  "assumptions": {
+    "pupil_replication": "Gaussian copies with equal power and ideal placement, averaged intensities. Their manufacture and phase stability are not modeled.",
+    "angular_sectors": "Separately addressable, ideal grating zones, with a fixed one-third incident-power share per zone. Select the best phase-matched zone for each field sample. Cross-coupling and light from other zones are excluded.",
+    "ideal_routing": "Diagnostic case with seven zones. All field-sample power is routed to the best zone without optical loss. The routing subsystem is not modeled.",
+    "full_image_gate": "Every sampled field point must pass both pupil power and per-position field uniformity. No color, MTF or ghost acceptance is implied."
+  }
+}

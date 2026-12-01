@@ -1,0 +1,50 @@
+[
+  {
+    "diameter_um": 0.99,
+    "loading": 0.006,
+    "seed": 79,
+    "grid": 112,
+    "green_transmission": 0.8831900817284837,
+    "green_haze_proxy": 0.1957613547264854
+  },
+  {
+    "diameter_um": 0.73,
+    "loading": 0.003,
+    "seed": 79,
+    "grid": 112,
+    "green_transmission": 0.897066711425544,
+    "green_haze_proxy": 0.2281630087222321
+  },
+  {
+    "diameter_um": 0.99,
+    "loading": 0.003,
+    "seed": 79,
+    "grid": 112,
+    "green_transmission": 0.9018281732566501,
+    "green_haze_proxy": 0.10095279879708585
+  },
+  {
+    "diameter_um": 0.99,
+    "loading": 0.006,
+    "seed": 79,
+    "grid": 160,
+    "green_transmission": 0.8905953082379212,
+    "green_haze_proxy": 0.25312632730817386
+  },
+  {
+    "diameter_um": 0.73,
+    "loading": 0.003,
+    "seed": 79,
+    "grid": 160,
+    "green_transmission": 0.9025427040851406,
+    "green_haze_proxy": 0.22533963436270169
+  },
+  {
+    "diameter_um": 0.99,
+    "loading": 0.003,
+    "seed": 79,
+    "grid": 160,
+    "green_transmission": 0.9057077931549191,
+    "green_haze_proxy": 0.13151756002213683
+  }
+]

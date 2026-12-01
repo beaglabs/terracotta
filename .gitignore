@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS metadata
+.DS_Store
+
+# Live materials database and SQLite sidecars
+/workspaces/materials/polar_fluids/materials.sqlite
+/workspaces/materials/polar_fluids/materials.sqlite-wal
+/workspaces/materials/polar_fluids/materials.sqlite-shm
+/workspaces/materials/polar_fluids/materials.sqlite-journal

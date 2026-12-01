@@ -1,0 +1,13 @@
+.venv/
+.chem/
+.atomistic/
+.metaljax/
+.metalmd/
+.jax/
+__pycache__/
+.base/
+.ruff_cache/
+campaign/controller.lock
+campaign/controller.log
+campaign/controller.err
+campaign/pause.request

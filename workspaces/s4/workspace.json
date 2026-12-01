@@ -1,0 +1,16 @@
+{
+  "id": "s4",
+  "status": "planned",
+  "tools": [
+    "S4"
+  ],
+  "inputs": [
+    "material_cards",
+    "structure_maps"
+  ],
+  "outputs": [
+    "periodic_response"
+  ],
+  "purpose": "Sweep layered periodic gratings using RCWA.",
+  "environment": "Independent S4 executable or Python binding environment"
+}

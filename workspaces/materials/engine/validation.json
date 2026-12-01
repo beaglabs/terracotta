@@ -1,0 +1,42 @@
+{
+  "HTP_molar_um-1": {
+    "n": 5,
+    "MAE": 10.2,
+    "max_error": 36
+  },
+  "boundary_C": {
+    "n": 2,
+    "MAE": 4.850000000000001,
+    "max_error": 8.5
+  },
+  "dipole_D": {
+    "n": 4,
+    "MAE": 0.5674535696868406,
+    "max_error": 1.5054874182357434
+  },
+  "gas_Z_minus_E_kcal_mol": {
+    "n": 2,
+    "MAE": 8.12097186101331,
+    "max_error": 10.600247102280946
+  },
+  "peak_nm": {
+    "n": 1,
+    "MAE": 10.0,
+    "max_error": 10.0
+  },
+  "pitch_nm": {
+    "n": 1,
+    "MAE": 6.875,
+    "max_error": 6.875
+  },
+  "polarization_C_m2": {
+    "n": 1,
+    "MAE": 0.0030000000000000027,
+    "max_error": 0.0030000000000000027
+  },
+  "proxy_holdout": {
+    "n": 33,
+    "MAE_D": 1.25007442529761,
+    "nominal95_coverage": 0.48484848484848486
+  }
+}

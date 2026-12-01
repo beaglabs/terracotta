@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "geometry": {
+    "wavelength_nm": 532,
+    "incident_angle_deg": 30,
+    "target_exit_angle_deg": 0,
+    "lens_index": 1.5
+  },
+  "plain_host_index": 1.50,
+  "silica_diameter_nm": 13,
+  "formulations": [
+    {"id": "plain", "silica_volume_fraction": 0, "thickness_shrinkage": 0.08, "evidence": "illustrative control; no measured plain reference for this binder"},
+    {"id": "silica-5", "silica_volume_fraction": 0.05, "thickness_shrinkage": 0.062, "evidence": "published thickness change for 13 nm silica"},
+    {"id": "silica-11", "silica_volume_fraction": 0.11, "thickness_shrinkage": 0.041, "evidence": "published thickness change for 13 nm silica"},
+    {"id": "silica-34", "silica_volume_fraction": 0.34, "thickness_shrinkage": 0.039, "evidence": "published thickness change for 13 nm silica"}
+  ],
+  "screen": {
+    "initial_thickness_um": [12, 18, 24],
+    "recorded_index_modulation": [0.005, 0.010, 0.015],
+    "reference_initial_thickness_um": 24,
+    "reference_index_modulation": 0.010,
+    "angle_min_deg": 25,
+    "angle_max_deg": 35,
+    "angle_step_deg": 0.25,
+    "robust_window_deg": 2,
+    "orders": 11,
+    "depth_slices": 48
+  },
+  "sources": {
+    "silica_sizes_and_shrinkage_table": "https://doi.org/10.1364/AO.43.002125",
+    "scattering_and_shrinkage_qualitative": "https://www.cambridge.org/core/journals/mrs-online-proceedings-library-archive/article/abs/effect-of-silicananoparticle-dispersion-on-holographic-recording-in-methacrylatebased-photopolymer-films/F9741E6F0355CC645903213D3B6BD699",
+    "thickness_only_shrinkage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238736/",
+    "silica_index": "https://doi.org/10.1364/JOSA.55.001205"
+  },
+  "assumptions": {
+    "material_transfer": "Published blend shrinkage anchors came from a separate methacrylate system. All scenarios are sensitivity inputs for the application.",
+    "composition": "Silica volume fractions serve as effective final loading proxies. The recorded index modulation is swept independently, rather than predicted by composition.",
+    "mechanics": "A rigid flat lens pins the lateral period. Shrinkage changes coating thickness and the axial component of the grating vector.",
+    "clarity": "Calculate uniform-layer transmission and isolated-particle Rayleigh scattering only. Excludes haze due to aggregation, nanoscale morphology, cracks, absorption, and patterned scattering."
+  }
+}

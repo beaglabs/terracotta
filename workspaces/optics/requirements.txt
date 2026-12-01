@@ -1,0 +1,5 @@
+hcipy
+diffractio
+scipy
+numpy
+matplotlib

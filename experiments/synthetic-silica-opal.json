@@ -1,0 +1,36 @@
+{
+  "id": "synthetic-silica-opal",
+  "family": "colloidal_photonic_crystals",
+  "suspension": {
+    "particles": "monodisperse spherical SiO2 nanoparticles",
+    "carrier": "water for the candidate screen",
+    "nominal_diameters_nm": [230, 250, 280, 335],
+    "solids_volume_fraction": null,
+    "size_distribution": "ideal monodisperse in optical model; measure actual distribution for drying model"
+  },
+  "dry_coating": {
+    "structure": "ideal FCC close packing with (111) planes parallel to the lens",
+    "layer_periods": 20,
+    "lens_index": 1.5,
+    "void_index": 1.0
+  },
+  "sensitivity": {
+    "infiltrated_void_index": 1.33,
+    "notes": "Idealized liquid-filled pores of an already formed opal, with no change in spacing"
+  },
+  "optical_screen": {
+    "wavelength_min_nm": 400,
+    "wavelength_max_nm": 850,
+    "wavelength_step_nm": 1,
+    "projector_wavelength_nm": 532,
+    "incidence_deg": 30,
+    "wanted_exit_deg": 0,
+    "slices_per_period": 48
+  },
+  "provenance": {
+    "castaneda_250_nm_deposition": "https://revistas.javeriana.edu.co/index.php/scientarium/article/download/1371/834",
+    "silica_opal_sizes_and_void_sensitivity": "https://doi.org/10.1021/la203529s",
+    "bulk_fused_silica_index_proxy": "https://doi.org/10.1364/JOSA.55.001205",
+    "assumed_inputs": ["water carrier", "20 ideal periods", "constant lens and pore indices", "bulk fused silica as a proxy for porous Stöber particles"]
+  }
+}

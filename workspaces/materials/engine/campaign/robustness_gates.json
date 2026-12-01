@@ -1,0 +1,24 @@
+{
+  "scope": "A gate describes evidence for its own observable. No gate inherits another gate's status.",
+  "robust molecular organization": {
+    "required": "Consistent excess organization over matched undoped hosts across independent packings, random and ordered starts, mobile bulk and relevant boundary preparations, temperature, size and model uncertainty; evidence that the formulation is in the intended liquid phase.",
+    "computational_downgrade": "Absolute spread above 0.15 in the lattice Q proxy across independent host-guest packing sets, starts or size, or more than 0.80 contact-shell statistical weight in one independent host registry. These thresholds prioritize follow-up and do not certify a material.",
+    "current_limit": "No calibrated mixture free energies or untreated-glass and liquid-air potentials."
+  },
+  "dielectric periodicity": {
+    "required": "A repeatable tensor-correlation peak in physical length units, identified against domain spacing, density layering and director harmonics. The peak must persist under size and boundary changes and support propagation using material-specific optical constants.",
+    "current_limit": "Finite-box density peaks and polar-vector harmonics do not identify dielectric pitch."
+  },
+  "reversible stimulus response": {
+    "required": "Paired direct-drive and recovery data under a specified uniform stimulus on the same formulation, controlling temperature, dose and phase retention; response must exceed uncertainty and survive repeated cycles.",
+    "current_limit": "No calibrated stimulus coupling for these blends."
+  },
+  "useful optical modulation": {
+    "required": "A change in absolute reflection, transmission, phase or extracted optical power for the intended optical workload, exceeding repeatability and nuisance changes due to thickness, haze and absorption. Include bare glass and undoped counterfactuals.",
+    "current_limit": "No optical transfer measurement or calibrated open-film dielectric response for these candidates."
+  },
+  "independent angular response": {
+    "required": "At least two independently driven external angular intensity distributions that remain distinguishable after wavelength integration and brightness normalization, with second singular value exceeding calibrated noise and drift over independent wipes.",
+    "current_limit": "No independently driven optical-output experiment for these candidates."
+  }
+}

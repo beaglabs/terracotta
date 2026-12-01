@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="460" viewBox="0 0 810 460">
+  <defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0l10 5-10 5Z" fill="#277461"/></marker></defs>
+  <rect width="810" height="460" fill="#f7fafb"/>
+  <g font-family="Arial,sans-serif" fill="#173642">
+    <text x="38" y="45" font-size="26" font-weight="bold">Liquid film cross-section</text>
+    <text x="38" y="71" font-size="14">Thickness exaggerated. Wearer is on the right.</text>
+    <path d="M265 100Q190 220 265 365L309 365Q234 220 309 100Z" fill="#d4e4ec" stroke="#617786" stroke-width="2"/>
+    <path d="M309 100Q234 220 309 365L325 365Q251 220 325 100Z" fill="#bdf0d8" stroke="#277461" stroke-width="2"/>
+    <text x="36" y="158" font-size="15">Ordinary curved lens</text><path d="M181 155l71 27" stroke="#617786"/>
+    <text x="363" y="120" font-size="15">Exposed liquid–air interface</text><path d="M359 124l-48 18" stroke="#617786"/>
+    <g fill="#277461"><circle cx="295" cy="165" r="3"/><circle cx="281" cy="203" r="3"/><circle cx="281" cy="239" r="3"/><circle cx="292" cy="279" r="3"/><circle cx="311" cy="331" r="3"/></g>
+    <g fill="none" stroke="#277461" stroke-width="2" marker-end="url(#tip)"><path d="M285 227l260 -77"/><path d="M285 227l260 0"/><path d="M285 227l260 75"/><path d="M296 308l13 35"/></g>
+    <path d="M575 196v62" stroke="#173642" stroke-width="7"/><text x="596" y="230" font-size="15">3 mm pupil</text>
+    <text x="356" y="331" font-size="15">Spontaneous emission spreads over angle</text>
+    <text x="338" y="396" font-size="15">Gravity drains the mobile layer toward the rim</text>
+    <text x="38" y="428" font-size="13">Concept variants include an emitter dispersion or an emitter dispersion in an ordered fluid host.</text>
+  </g>
+</svg>

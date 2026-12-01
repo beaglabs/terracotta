@@ -1,0 +1,43 @@
+{
+  "chip": "Apple M2",
+  "cpu": "proc 8:4:4:0",
+  "gpu_cores": "8",
+  "memory": "8 GB",
+  "os": "26.5.1",
+  "build": "25F80",
+  "results": {
+    "cpu": {
+      "backend": "cpu",
+      "device": "numpy.cpu",
+      "seconds": 0.0023460419615730643,
+      "max_abs_error": 2.9144465119035345e-07,
+      "rss_bytes": 66060288,
+      "gpu_allocator_bytes": null
+    },
+    "mlx": {
+      "backend": "mlx",
+      "device": "Device(gpu, 0)",
+      "seconds": 0.000731542007997632,
+      "max_abs_error": 3.109274254731176e-07,
+      "rss_bytes": 89522176,
+      "gpu_allocator_bytes": 10485772
+    },
+    "mps": {
+      "backend": "mps",
+      "device": "mps:0",
+      "seconds": 0.0011033749906346202,
+      "max_abs_error": 3.109274254731176e-07,
+      "rss_bytes": 268386304,
+      "gpu_allocator_bytes": 42352640
+    },
+    "jax": {
+      "backend": "jax",
+      "device": "METAL:0",
+      "seconds": 0.00048824993427842855,
+      "max_abs_error": 1.8328209656082173e-05,
+      "rss_bytes": 206831616,
+      "gpu_allocator_bytes": null
+    }
+  },
+  "selected": "jax"
+}

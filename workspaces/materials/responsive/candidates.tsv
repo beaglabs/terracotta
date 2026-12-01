@@ -1,0 +1,14 @@
+candidate	measured_host	measured_response	key_limit	source
+C3-Azo	DIO 4 wt%, 10 um cell	365/405 nm; reversible loss/restoration of SHG at 60 C; recovery in seconds; little polar change at 45 C	local polar order reference; 1 kHz permittivity is not optical index	10.1002/anie.4556976
+C5-Azo	DIO	optimum switching window below that of C3-Azo	phase boundaries unknown with C1	10.1002/anie.4556976
+C3-Azo-CN	neat polar mesogen and solution	336/455 nm absorption maxima in acetonitrile; cis half-life 8.9 min at 50 C	hot neat polar phase	10.1002/anie.4556976
+S-1-5	E7 and 5CB	chiral fluoroazobenzene; E7 molar HTP magnitudes initial/green/blue 110/32/69 per um; 5CB 146/29/68	ambient rotational strength in F7 unknown	10.1039/C8RA07657J
+DAE-1o	5CB and E7	chiral diamine-derived bis-imine diarylethene; colorless open and colored closed; E7 -50 to -35 and 5CB -44 to -30 per um at PSS; few CD cycles	response contains absorption contrast	10.1039/C0JM03626A
+Motor-2s	E7	visible push-pull overcrowded alkene; 455 nm stable/PSS signed HTP change magnitude 15 per um	thermal helix inversion and guest chirality matter	10.1039/C9SC02150G
+S-M1	E7 1 wt%	365 nm stable to PSS signed HTP -27 to +54 per um	weight basis; aggregation/solubility in polar host unknown	10.1002/anie.202206310
+FcD-binaphthyl	5OCB with electrolyte	ferrocene oxidation changes HTP; electrochemical color response	requires charge transport/electrodes	10.1021/jacs.8b06323
+Bis-cholesteryl-nitro	rodlike nematic	1,2-bis((cholesteryloxy)octyloxy)-4-nitrobenzene; electric field changed pitch	possible nonfaradaic comparator; geometry and internal field matter	10.1093/chemle/upae098
+BNAzo-(S)-OyBp	published hydrogen-bonded cholesteric mixtures	thermo-responsive H-bond complex and photoresponsive azo parts	modifier competition/humidity unknown	10.1039/C4NJ01538J
+LC-azo/BL006	BL006	light-induced phase separation competes with loss of liquid-crystalline order	reversible nanoscale segregation in F7 unverified	10.1021/cm901485k
+fluorinated phototrigger/DIO	DIO	blue/green reversible photoisomerization; reported cis thermal half-life 128 days	solution thermal lifetime does not fix cell switching time	10.1038/s41467-022-28763-1
+ChD-3816	CB7CB/CB6OCB/5CB	menthyl-type chiral azo dopant; illumination alters field-induced heliconical response	nonferroelectric twist-bend-forming host	https://arxiv.org/abs/2303.02642

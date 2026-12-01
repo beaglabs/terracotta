@@ -1,0 +1,68 @@
+# Predictive collective phase validation
+
+The login-session controller serves a reference-material queue using the original database. Molecular generation and candidate acquisition are frozen at 1,900,026 structures. The legacy controller's wave 19 stage label describes its entry point. The current activity is in `ph_service`. Run `python3 workspaces/materials/engine/campaign/status.py` for live counts. The work starts from independent disordered orientations. All results here are computational.
+
+## What predicts measured phase behavior
+
+| Test | Calibration | Held-out result and scope |
+|---|---|---|
+| DIO/RM734 lower and upper transitions | Pure endpoints and four alternating compositions from adiabatic scanning calorimetry. An equal-Gibbs-energy boundary uses mole fraction and a transition-specific entropy ratio. | Across the four withheld compositions, mean absolute errors were 0.78 and 1.09 K. Straight mass-fraction interpolation gave 5.66 and 3.34 K. On five comparison compositions from an independent study the errors rose to 2.52 and 3.26 K. |
+| DIO/C1 high-temperature phases | Quadratic concentration dependence of the two DIO-rich branches in Gibb et al., excluding the point near F7. | At 70 mol% DIO, predictions of 86.3 and 97.1 °C compare with 88.8 and 99.4 °C in the F7 sequence. The second diagram resolves additional low-temperature phases. |
+| F7 bend instability | Fit normalized bend stiffness at 33–55 °C to the result of eliminating transverse polar fluctuations, with inverse transverse susceptibility linear in temperature. | The extrapolated zero is 27.9 °C. The reported upper twist-bend boundary is 29.5 °C. Omitting individual warm temperatures moves the estimate to 26.2–28.7 °C. This sensitivity range excludes figure-reading and model-form uncertainty. |
+| KPA-02/BDH1281 pitch | Reciprocal pitch proportional to dopant concentration, calibrated at 2 and 3.2 wt%. | The prediction at 2.5 wt% is 370 nm versus 380 nm measured. The same dopant gives about 370 nm in FNLC-919 at this concentration. One cross-host datum tests transfer only at one composition in confined media. |
+| Conventional heliconical mixture M1 | Transfer pure CB7CB bend elasticity and dielectric anisotropy from 106 °C to the mixture, with index ranging from 1.5 to 1.7. | The continuum field–pitch relation gives 1,333–1,511 nm at 1.1 V/µm. The measured reflection peak is 632 nm. The transfer fails. Independently, the DCM and LD688 heliconical references have reported cholesteric intervals of 21–64 and 29.5–62.8 °C. |
+
+The phase-diagram input comprises approximate figure readings. `phase_reference.py` records the coordinate calibration, composition basis, material names, holds, test values and provenance. The entropy ratio estimated from independent calorimetric enthalpies gives a lower-branch error of 1.64 K. The two fitted ratios describe the curves phenomenologically. First-order coexistence widths, crystallization kinetics and the microscopic origin of the intermediate phase require additional observables. [Thoen et al., Fig. 8 and Eq. 12](https://lirias.kuleuven.be/retrieve/38102d61-ead0-4683-af9b-a899e0b79e9c) · [Chen et al. binary phase measurements](https://doi.org/10.1080/02678292.2022.2058101) · [Gibb et al., Fig. 5](https://doi.org/10.1038/s41467-024-50230-2)
+
+F7 in the bend study is **70 mol% DIO and 30 mol% C1**, about **63.98 wt% DIO and 36.02 wt% C1** using the archived molecular masses. T-F7-A05 retains its registered mass recipe. The bend and twist scattering measurements use F7i with 0.06 wt% modified rhodamine B for in-plane alignment. The authors report equivalent transition temperatures. Dielectric spectroscopy uses F7. Pairing dielectric-mode strength with normalized bend stiffness gives a held-point mean absolute error of 0.023 in stiffness units. The model fits coupling between observables, and cannot yet predict the full frequency-dependent dielectric spectrum or the lower smectic transition at 20.9 °C. The earlier 697 nm projected diffraction spacing gives no unique axial pitch. [Erkoreka et al., Figs. 2–4 and Appendix A](https://arxiv.org/pdf/2602.15687) · [F7 diffraction](https://doi.org/10.1002/adma.75002)
+
+The RM734 saturation scale from an 11 D dipole and 0.540 nm³ molecular volume is 0.068 C/m² at perfect alignment, compared with approximately 0.060 C/m² measured. This is an upper-scale check. KPA-02 has a reported cooling transition at 47 °C and polarization of 0.044 C/m² at 33 °C. Its commercial host fraction has undisclosed chemistry. Molecular prediction of that host's phase sequence and independent prediction of absolute permittivity remain open. [RM734 polar domains](https://doi.org/10.1073/pnas.2002290117) · [KPA-02 reflector data](https://doi.org/10.1002/adfm.202413674) · [Field-tuned heliconical reflection](https://doi.org/10.1002/adma.201500340) · [Heliconical dye-host comparison](https://doi.org/10.1073/pnas.1612212113)
+
+## Sampling performance and scale
+
+The short-range axial-spin lattice tests polar sign ordering in a pre-existing axial environment. The Hamiltonian is a nearest-neighbour Ising interaction on a periodic box with no preferred polar sign. Random starts, energy and magnetization audits, and a full eight-site state enumeration check the simulation. This benchmark fixes reduced temperature at 4.5 and has no liquid translational degrees of freedom.
+
+| Sites | Sweeps per replica in last two starts | Effective samples of absolute order, exchange | Effective samples, one local chain per start | ΔF/kBT for high vs low order, two starts |
+|---:|---:|---:|---:|---:|
+| 96 | 5,120 | 1,204 / 1,044 | 237 / 274 | −1.47 / −1.43 |
+| 256 | 1,280 | 190 / 115 | 38 / 47 | −0.89 / −0.61 |
+| 512 | 5,120 | 457 / 364 | 109 / 113 | −1.31 / −1.23 |
+| 1,024 | 5,120 | 317 / 171 | 81 / 52 | −0.34 / −0.60 |
+| 4,096 | 20,480 | 337 / 401 | 105 / 147 | +0.10 / +0.12 |
+
+Here ΔF equals −ln[Pr(|m| ≥ 0.4)/Pr(|m| ≤ 0.2)] in thermal units. At 4,096 sites, the per-start block standard errors are 0.14 and 0.15. The sign at that size is unresolved. The two replicas sets completed 37 and 35 cold–hot–cold trips. Exchange cost 27 replicas at this size. The gain in effective samples at the monitored temperature per sweep does not establish higher effective samples per CPU-second. Exchange events at a temperature include visits by different walkers and do not measure physical switching time. The acceptance, round-trip, execution-time, initial-seed and free-energy diagnostics are in `phase_sampling_snapshot.json`.
+
+Across sizes the longest box edge is about 13.0 nm at the RM734 molecular-volume scale. Some box aspect ratios differ. The cubic 512 and 4,096 systems alone still show a substantial order change. All five boxes are too small for even one 300 nm axial repeat. There is no converged minimum molecular scale for a visible-period texture in this study.
+
+An exact 96-site mean-field polar control tests local Metropolis, 11 overlapping umbrella windows with WHAM, and well-tempered metadynamics with a frozen production bias. Each uses 176,000 attempted flips. Exact high-versus-low free energy is −2.583 kBT for this control's separate basin definition. Umbrella errors were 0.817 and 0.601 kBT; metadynamics errors were 0.697 and 0.434 kBT. Window overlap and large weight-only effective sample sizes did not ensure equilibrium. The material-specific umbrella calculation therefore records overlap, within-window autocorrelation and two independent chemical placements and orientations before interpreting a barrier.
+
+## Molecular force-field refinement
+
+GFN2-xTB frozen-pair energies are inputs to a six-orientation rotor Hamiltonian with first- and second-Legendre interactions. A bipartite molecular-field calculation allows polar, staggered and apolar nematic ordering. It compares random-start free energies. Mapping lattice staggering to a smectic phase would require a density wave. The earlier DIO/DIO packing strata give polar coupling estimates spanning −1.78 to +1.10 kcal/mol. The averaged uncorrected model predicts staggered DIO even at 185 °C. It fails known phase behavior.
+
+The reference queue recalculates the antiparallel, perpendicular and parallel contacts at common lateral offsets, axial rolls and center-normal separation. Five reference pair types cover DIO, C1, their cross contact, RM734 and DIO/RM734. Later batches include end-on and oblique approaches. Every triplet and failure checkpoints independently. The common separation can leave the shorter projection weakly interacting. These samples describe frozen interaction contrasts, with incomplete liquid packing entropy.
+
+The finite-volume rotor simulation permits polar sign and director-axis changes from random states at all five sizes. Chemical species occupy randomly assigned fixed sites. The first four broadside poses per pair, combined with two-channel molecular-field calibration, give F7 mean polar order of 0.125–0.133 at 96 sites and 0.019–0.020 at 4,096 sites at 65 °C. The measured phase is ferroelectric. With eight poses per pair, the controller repeats the material test using new contact statistics. A separate inverse fit searches 25 pairs of couplings using only DIO polar and nematic labels, with fresh seeds for transfer. At four poses per pair it identifies both DIO polar labels on new seeds but misses the polar state of both F7 and RM734. At eight poses it still misses F7, and classifies RM734 as polar at both 105 and 155 °C. The latter is an ordinary nematic test point. At sixteen poses per pair the model still misses polar F7 at 65 °C and retains spurious RM734 polarization at 155 °C. The two high-temperature RM734 starts give 0.53 and 0.97. These changes across packing sets disqualify the model for novel mixture acquisition.
+
+A material-specific umbrella test distinguishes a sampling failure from a force-field failure in one tractable case. Using the sixteen-pose calibration at 65 °C, 96 sites and eleven windows on the magnitude of polarization, two independent F7 calculations give high-order (|P₁| > 0.4) versus low-order (|P₁| < 0.2) free energies of **+5.13 and +5.19 kBT**. Each used 2,048 sweeps per window. The least-populated adjacent-window overlap was 0.51 and 0.56, and minimum within-window effective sample sizes were 145 and 183. The constrained Hamiltonian therefore favors weak polarization even after sampling high polarization explicitly. These are equilibrium basin differences for the model, conditional on its assumed packing and fixed sites. A barrier height, a bulk-material free energy and a physical switching time require different measurements.
+
+The batched 720-initialization variational calculation took 2.33 s on MLX/Metal and 0.45 s on CPU for the archived runs. A strided independent CPU check agreed within 0.000002 on all reported invariants; the full CPU run is also archived. CPU serves these small batches and short-range stochastic simulations. The matched-pose chemistry uses CPU GFN2. Device-dependent timing varies.
+
+## Live work and gates
+
+The controller alternates finite-size sampling, reference interactions, and held-out refits. After the reference-pose precision criterion or budget is reached, it runs F7 umbrella windows using the DIO-calibrated short-range interaction. It increases sampling where independent starts disagree or window overlap or effective sample size is inadequate. It waits for new evidence after exhausting the registered validation budgets. The molecular pool stays closed. Finite-molecule and sampling run lengths are computational budgets.
+
+| Advancement question | Current evidence |
+|---|---|
+| Does the model reproduce collective phase behavior in independent chemistry? | Failed F7 transfer; RM734 changes classification with the contact set. |
+| Does the material have a predicted axial dielectric repeat? | Confined KPA pitch interpolation is supported locally. The F7 molecular box and projected spacing cannot establish one. |
+| Does a stimulus reversibly change the relevant structure? | Material-specific confined response exists. Predicting open-film reversal and relaxation remains unresolved. |
+| Does the model predict useful optical modulation and independent angular outputs? | Neither property follows from the phase results. Both gates remain open. |
+
+No candidate has been promoted. Coexistence, open-film stability, post-wipe recovery and independent angular response remain separate requirements. Any eventual physical comparison uses unworn untreated glass coupons.
+
+## Reproduction
+
+From `workspaces/materials/engine/campaign`, use `../.chem/bin/python` for the Python entry points. `phase_reference.py` rebuilds reference predictions, `phase_exact.py` verifies the exchange engine, `phase_sampling.py 512 173 5120` runs a single finite-size benchmark, `phase_bias.py` compares the three biased/unbiased control methods, and `phase_checks.py` verifies exact limits, split integrity and pool preservation. `phase_summary.py` rebuilds the figure and sampling snapshot with Matplotlib. `phase_rotors.py cpu` reproduces the original contact transfer; the Metal path uses the existing MLX-enabled system Python. `phase_refinement.py` refits against the accumulated paired reference contacts. `phase_material_bias.py` computes one outstanding material window set. The live worker executes these refinement jobs at natural boundaries.
+
+Persistent tables include `ph_trials` for tempering, `ph_pair_pose` for reference geometry and energies, `ph_mixture_trial` for finite-volume material runs and `ph_evidence` for measured reference records, model outputs, inverse fits and umbrella histograms. New interaction-count checkpoints preserve the prior results.

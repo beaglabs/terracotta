@@ -1,0 +1,7 @@
+material	property	value	unit	geometry	source	status	uncertainty
+Ionic dimer 1	heating Tg/clearing	9.6/52.6	degC	asymmetric imidazolium dimer; DSC at 10 K/min	https://doi.org/10.3390/cryst14121053	measured	scan window not storage lifetime
+Ionic dimer 1	layer spacing	4.14	nm	25 C diffraction; higher harmonics present	https://doi.org/10.3390/cryst14121053	measured	nanoscale layers not visible Bragg period
+PDI/HEAF	nematic onset	about 30	wt%	cationic perylene diimide in hydroxyethylammonium formate	https://doi.org/10.1039/D1CC05800B	measured	solvent-specific phase boundary
+PDI/HEAF	excimer-type band	590	nm	concentration-dependent spectra at 490 nm excitation	https://doi.org/10.1039/D1CC05800B	measured	yield in concentrated mesophase unresolved
+2N/DIO and 7N/DIO	layer-polar coupling	longitudinal	qualitative	uniaxial fluid smectic AF layers	https://pubmed.ncbi.nlm.nih.gov/36375062/	measured	actual generated recipes are hypothetical
+CdSe/ZnS in smectic LC polymer	degree of linear emission polarization	0.54	fraction	magnetically aligned polymer host	https://doi.org/10.1038/s41467-022-30200-2	measured	small-molecule host compatibility weaker

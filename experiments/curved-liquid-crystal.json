@@ -1,0 +1,13 @@
+{
+  "wavelength_nm": 532,
+  "incident_air_equivalent_angle_deg": 30,
+  "target_air_angle_deg": 0,
+  "surface_radius_mm": 80,
+  "patch_width_mm": 20,
+  "ordinary_index": 1.5,
+  "birefringence": 0.12,
+  "substrate_index_for_conversion_proxy": 1.5,
+  "dry_thickness_um": [1.8, 2.1, 2.4],
+  "director_rms_error_deg": [0, 10, 20],
+  "acceptance_half_angle_deg": 0.10
+}

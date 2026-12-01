@@ -1,0 +1,9 @@
+id	composition_wt	status	priority	evidence
+F7	DIO 70 C1 30	measured control	1	10.1002/adma.75002
+F7star	DIO 69.3 C1 29.7 S811 1	published chiral comparator	1	10.1002/adma.75002
+F7-S025	DIO 69.825 C1 29.925 S811 0.25	proposed subloading	2	10.1002/adma.75002
+F7-R025	DIO 69.825 C1 29.925 R811 0.25	proposed opposite enantiomer	2	10.1002/adma.75002
+F7-rac	DIO 69.3 C1 29.7 R811 0.5 S811 0.5	proposed racemic packing control	2	10.1002/adma.75002
+F7-RM-S	DIO 67.9 C1 29.1 RM734 2 S811 1	proposed polar ternary host	3	10.1038/s41467-024-50230-2
+F7-dimer	DIO 69.3 C1 29.7 CB7CB 1	proposed bend-softening perturbation	3	10.1103/PhysRevE.106.024702
+T-F7-A05	DIO 69.965 C1 29.985 compound-6b 0.05	registered emission reference	1	S0022286021017713

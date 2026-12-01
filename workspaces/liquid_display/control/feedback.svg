@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 495" role="img" aria-labelledby="title desc">
+<title id="title">Liquid optical output and calibration feedback</title>
+<desc id="desc">A timed controller uses optical observations and gaze to estimate the liquid state, then changes the next drive. Separate camera tests measure true optical rank after combining slot light at the pupil.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 1 8 5 0 9Z" fill="#316886"/></marker></defs>
+<rect width="1030" height="495" fill="#f7fafb"/>
+<g font-family="system-ui,sans-serif" fill="#142839">
+<text x="32" y="49" font-size="27" font-weight="700">Optical feedback and frame integration</text>
+<g fill="#dbeef5" stroke="#6793aa"><rect x="32" y="94" width="208" height="106" rx="10"/><rect x="280" y="94" width="208" height="106" rx="10"/><rect x="528" y="94" width="208" height="106" rx="10"/></g>
+<rect x="776" y="94" width="220" height="106" rx="10" fill="#e2f3eb" stroke="#6b9e89"/>
+<g fill="#e8edf7" stroke="#8a9db5"><rect x="32" y="299" width="208" height="106" rx="10"/><rect x="280" y="299" width="208" height="106" rx="10"/><rect x="528" y="299" width="208" height="106" rx="10"/></g>
+<rect x="776" y="299" width="220" height="106" rx="10" fill="#f2ebd9" stroke="#a18c57"/>
+<g font-size="17" font-weight="700"><text x="48" y="124">Inverse renderer</text><text x="296" y="124">FPGA and drive</text><text x="544" y="124">Liquid state</text><text x="792" y="124">Retinal output</text><text x="48" y="329">Pupil prediction</text><text x="296" y="329">State estimator</text><text x="544" y="329">Optical sensors</text><text x="792" y="329">Bench verification</text></g>
+<g font-size="14"><text x="48" y="151">Target and predicted pupil</text><text x="48" y="174">Bounded predictive inverse</text><text x="296" y="151">Delayed IQ envelopes</text><text x="296" y="174">Synchronous pilot dither</text><text x="544" y="151">Resonance ring-up and drift</text><text x="544" y="174">Relaxation and coupling</text><text x="792" y="151">Angular radiance and pupil</text><text x="792" y="174">60 Hz exposure average</text><text x="48" y="356">Delayed camera samples</text><text x="48" y="379">Velocity and lead time</text><text x="296" y="356">Orientation and shared drift</text><text x="296" y="379">Noise-weighted correction</text><text x="544" y="356">Eight angular intensity sums</text><text x="544" y="379">ADC with shot and read noise</text><text x="792" y="356">Camera behind 3 mm pupil</text><text x="792" y="379">Perturbation matrix and SVD</text></g>
+</g>
+<g stroke="#316886" fill="none" stroke-width="2.4" marker-end="url(#arrow)"><path d="M240 146H279"/><path d="M488 146H527"/><path d="M736 146H775"/><path d="M636 200V298"/><path d="M886 200V298"/><path d="M528 354H489"/><path d="M386 299V248H196V201"/><path d="M230 299V272H96V201"/></g>
+</svg>

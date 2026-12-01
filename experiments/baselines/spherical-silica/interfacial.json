@@ -1,0 +1,779 @@
+{
+  "config": {
+    "diameters_um": [
+      0.73,
+      0.99
+    ],
+    "volume_fractions": [
+      0.003,
+      0.006,
+      0.015,
+      0.03
+    ],
+    "wet_height_um": 10,
+    "side_um": 8,
+    "size_cv": 0.03,
+    "seeds": [
+      31,
+      53,
+      79
+    ],
+    "experimental_precedent": "https://www.sciencedirect.com/science/article/pii/S2211379720318714",
+    "optical_precedent": "https://www.sciencedirect.com/science/article/pii/S0022407315302788",
+    "assumed": "Aqueous silica, complete interfacial trapping and transfer during drying, conserved particle volume. Proposed bottle loadings, wet thickness, CV, stochastic relaxation and compression history are design assumptions. Interfacial assembly papers used assisted processes. No measured trapping probability for this formulation."
+  },
+  "candidates": [
+    {
+      "diameter_um": 0.73,
+      "wet_volume_fraction": 0.03,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.73-0.03-31.npz",
+          "coverage": 0.6124764355274702,
+          "fixed30": 0.0007240697110529137,
+          "training_setting": 0.006045405882538826,
+          "per_lens": 0.006045405882538826,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.5634017719416422,
+              "haze_proxy": 0.9840937451713381
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.6282023831210729,
+              "haze_proxy": 0.964835327120651
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.6783582477093608,
+              "haze_proxy": 0.8276734617141517
+            }
+          ],
+          "calibrated_input_sines": [
+            0.5985,
+            -0.399
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.73-0.03-53.npz",
+          "coverage": 0.6189146034196839,
+          "fixed30": 0.0016827927736379677,
+          "training_setting": 0.0024053399288368337,
+          "per_lens": 0.006989008524966395,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.5585200200927409,
+              "haze_proxy": 0.9834713859258951
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.6169442624077217,
+              "haze_proxy": 0.9677656092819357
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.6710636105039549,
+              "haze_proxy": 0.8316471546426698
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.3325,
+            -0.5985
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.73-0.03-79.npz",
+          "coverage": 0.6188565902971331,
+          "fixed30": 0.002283656093335332,
+          "training_setting": 0.005565520020709833,
+          "per_lens": 0.0056810204013367435,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.5627427294573404,
+              "haze_proxy": 0.9840029213373087
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.6201677073888481,
+              "haze_proxy": 0.9674910904789403
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.6750798999528881,
+              "haze_proxy": 0.8316692071345508
+            }
+          ],
+          "calibrated_input_sines": [
+            0.0665,
+            -0.532
+          ]
+        }
+      ],
+      "seconds": 4.781524125020951
+    },
+    {
+      "diameter_um": 0.73,
+      "wet_volume_fraction": 0.015,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.73-0.015-31.npz",
+          "coverage": 0.3054358888305225,
+          "fixed30": 0.003345750991323843,
+          "training_setting": 0.013029877516164278,
+          "per_lens": 0.013029877516164278,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.7350520941609344,
+              "haze_proxy": 0.6339791726374091
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.7620038675391326,
+              "haze_proxy": 0.6699328008282078
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.7947538571124568,
+              "haze_proxy": 0.6126881545580292
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.0,
+            -0.399
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.73-0.015-53.npz",
+          "coverage": 0.30756137801626354,
+          "fixed30": 0.0025020615325289496,
+          "training_setting": 0.0013179317848832004,
+          "per_lens": 0.005462333249938097,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.7328360919712691,
+              "haze_proxy": 0.6345676782275326
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.7577597109484063,
+              "haze_proxy": 0.6721062025733164
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.7942095343817541,
+              "haze_proxy": 0.6176896048693967
+            }
+          ],
+          "calibrated_input_sines": [
+            0.266,
+            0.4655
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.73-0.015-79.npz",
+          "coverage": 0.3073932736063957,
+          "fixed30": 0.0037035447237367854,
+          "training_setting": 0.0005781144896378468,
+          "per_lens": 0.008840910706247663,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.7343183698646016,
+              "haze_proxy": 0.6355452987826862
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.7589223354771119,
+              "haze_proxy": 0.6725362282374434
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.794319760529276,
+              "haze_proxy": 0.6171922409923702
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.3325,
+            0.133
+          ]
+        }
+      ],
+      "seconds": 1.300930208992213
+    },
+    {
+      "diameter_um": 0.99,
+      "wet_volume_fraction": 0.03,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.99-0.03-31.npz",
+          "coverage": 0.45667459983971614,
+          "fixed30": 0.002144092547120964,
+          "training_setting": 0.007134098406988694,
+          "per_lens": 0.007134098406988694,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.6516809116701047,
+              "haze_proxy": 0.5241597635431446
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.6692722799984314,
+              "haze_proxy": 0.7567205330636829
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.6518325309364235,
+              "haze_proxy": 0.8790608119635314
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.266,
+            -0.399
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.99-0.03-53.npz",
+          "coverage": 0.4578826975906473,
+          "fixed30": 0.0008505006753304861,
+          "training_setting": 0.00043174970323410917,
+          "per_lens": 0.005258325147113711,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.6526828576516447,
+              "haze_proxy": 0.52557728511409
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.662473562035453,
+              "haze_proxy": 0.7532343668750251
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.6562434026924979,
+              "haze_proxy": 0.8800331812308254
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.3325,
+            -0.133
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.99-0.03-79.npz",
+          "coverage": 0.4582448930875376,
+          "fixed30": 0.0009259750969092837,
+          "training_setting": 0.003297616565031846,
+          "per_lens": 0.005747950554656483,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.6519345632648204,
+              "haze_proxy": 0.5244060411775398
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.6655634926941577,
+              "haze_proxy": 0.7553887345213526
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.6526187651852258,
+              "haze_proxy": 0.8807299534512637
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.1995,
+            0.3325
+          ]
+        }
+      ],
+      "seconds": 0.9740297920070589
+    },
+    {
+      "diameter_um": 0.73,
+      "wet_volume_fraction": 0.006,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.73-0.006-31.npz",
+          "coverage": 0.12563529542915725,
+          "fixed30": 0.0004355795687301844,
+          "training_setting": 0.003697476867621883,
+          "per_lens": 0.003697476867621883,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8473189543567409,
+              "haze_proxy": 0.2826215650282632
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8543256175779387,
+              "haze_proxy": 0.30649886459809667
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8691221524203866,
+              "haze_proxy": 0.2909627952952314
+            }
+          ],
+          "calibrated_input_sines": [
+            0.133,
+            -0.399
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.73-0.006-53.npz",
+          "coverage": 0.12500659806739134,
+          "fixed30": 0.0014070696026658616,
+          "training_setting": 0.001079229154182553,
+          "per_lens": 0.003739917821546097,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8478741647158563,
+              "haze_proxy": 0.2820888754522745
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8545585098662561,
+              "haze_proxy": 0.3048744324598837
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8699878787056262,
+              "haze_proxy": 0.2894925804956119
+            }
+          ],
+          "calibrated_input_sines": [
+            0.266,
+            -0.266
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.73-0.006-79.npz",
+          "coverage": 0.12412335254813699,
+          "fixed30": 0.00018976668264064221,
+          "training_setting": 4.895160307083928e-05,
+          "per_lens": 0.003994261768331482,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8472192428061073,
+              "haze_proxy": 0.2802763335784233
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8558284100346102,
+              "haze_proxy": 0.3034695206463149
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8695314453142499,
+              "haze_proxy": 0.286179760767115
+            }
+          ],
+          "calibrated_input_sines": [
+            0.3325,
+            0.3325
+          ]
+        }
+      ],
+      "seconds": 0.34068983292672783
+    },
+    {
+      "diameter_um": 0.99,
+      "wet_volume_fraction": 0.015,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.99-0.015-31.npz",
+          "coverage": 0.2310661532184594,
+          "fixed30": 0.0002915536696597171,
+          "training_setting": 0.005229728706655663,
+          "per_lens": 0.005229728706655663,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.783511067093917,
+              "haze_proxy": 0.27460507601443385
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.7954559266893906,
+              "haze_proxy": 0.4281986776818895
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.7875809937550549,
+              "haze_proxy": 0.5158811331415544
+            }
+          ],
+          "calibrated_input_sines": [
+            0.266,
+            -0.266
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.99-0.015-53.npz",
+          "coverage": 0.22990986445083547,
+          "fixed30": 0.0007899560433550382,
+          "training_setting": 0.0007523566745618628,
+          "per_lens": 0.004398134677089059,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.7834893386881985,
+              "haze_proxy": 0.27538019874537994
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.7963618916622055,
+              "haze_proxy": 0.42899089064440643
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.7844686640756025,
+              "haze_proxy": 0.512274620810202
+            }
+          ],
+          "calibrated_input_sines": [
+            0.399,
+            0.0665
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.99-0.015-79.npz",
+          "coverage": 0.22828541533576482,
+          "fixed30": 0.0011784890457485798,
+          "training_setting": 0.0018866270161733514,
+          "per_lens": 0.003290495963190294,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.7858152562639785,
+              "haze_proxy": 0.27760832580109235
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.7977254683002013,
+              "haze_proxy": 0.42925665444204925
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.7887972922516215,
+              "haze_proxy": 0.5121179296307699
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.0,
+            0.266
+          ]
+        }
+      ],
+      "seconds": 0.34552416601218283
+    },
+    {
+      "diameter_um": 0.99,
+      "wet_volume_fraction": 0.006,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.99-0.006-31.npz",
+          "coverage": 0.09739373021460233,
+          "fixed30": 0.0007670896088743143,
+          "training_setting": 0.0037736587267971754,
+          "per_lens": 0.0037736587267971754,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8625997696202853,
+              "haze_proxy": 0.11833044228214909
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8692106029735946,
+              "haze_proxy": 0.19126288776980882
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8660034671465284,
+              "haze_proxy": 0.2323978448677934
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.266,
+            -0.133
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.99-0.006-53.npz",
+          "coverage": 0.0971901507266946,
+          "fixed30": 0.00022156154054464434,
+          "training_setting": 0.0006706246213899925,
+          "per_lens": 0.001953323399263052,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8629818235959532,
+              "haze_proxy": 0.11829692843516618
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8688095896277651,
+              "haze_proxy": 0.1900214119970108
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8634208248121583,
+              "haze_proxy": 0.22900380197770095
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.1995,
+            -0.266
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.99-0.006-79.npz",
+          "coverage": 0.09615258724604997,
+          "fixed30": 8.545798651240474e-05,
+          "training_setting": 0.00042007619811641305,
+          "per_lens": 0.0024395997814066466,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8641144652859427,
+              "haze_proxy": 0.119302120605671
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8681451622684979,
+              "haze_proxy": 0.1887615226177731
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8656390843538474,
+              "haze_proxy": 0.22883179295593298
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.266,
+            -0.1995
+          ]
+        }
+      ],
+      "seconds": 0.1905242499196902
+    },
+    {
+      "diameter_um": 0.73,
+      "wet_volume_fraction": 0.003,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.73-0.003-31.npz",
+          "coverage": 0.05995848467633348,
+          "fixed30": 0.0012235759865495558,
+          "training_setting": 0.0015283896848960845,
+          "per_lens": 0.0015283896848960845,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8865877868894421,
+              "haze_proxy": 0.13827955874189024
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8896516198612814,
+              "haze_proxy": 0.15125474616266746
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8965955236778546,
+              "haze_proxy": 0.14513160852397367
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.266,
+            0.0665
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.73-0.003-53.npz",
+          "coverage": 0.059926624717224417,
+          "fixed30": 0.0008402159744863972,
+          "training_setting": 0.0018969098809877261,
+          "per_lens": 0.0019028878275656766,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8864515451366578,
+              "haze_proxy": 0.1374342519057336
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8891551760594045,
+              "haze_proxy": 0.15020979223472508
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8964480375131216,
+              "haze_proxy": 0.14460722466764733
+            }
+          ],
+          "calibrated_input_sines": [
+            0.266,
+            0.0665
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.73-0.003-79.npz",
+          "coverage": 0.05858615641814863,
+          "fixed30": 0.0005422561334540387,
+          "training_setting": 2.8722866015907173e-05,
+          "per_lens": 0.0017761593147213714,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.887442354646416,
+              "haze_proxy": 0.1367095810569765
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8906479254646315,
+              "haze_proxy": 0.14793344630502286
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8971604921820542,
+              "haze_proxy": 0.14063454066258518
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.0665,
+            -0.266
+          ]
+        }
+      ],
+      "seconds": 0.19961875001899898
+    },
+    {
+      "diameter_um": 0.99,
+      "wet_volume_fraction": 0.003,
+      "trials": [
+        {
+          "seed": 31,
+          "structure": "interface-0.99-0.003-31.npz",
+          "coverage": 0.04776896829807689,
+          "fixed30": 0.00011279283586285295,
+          "training_setting": 0.0012567747709996294,
+          "per_lens": 0.0012567747709996294,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8932040800049725,
+              "haze_proxy": 0.06018648927222013
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8952920434082092,
+              "haze_proxy": 0.09604003220078648
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.893853023707133,
+              "haze_proxy": 0.11611048889863612
+            }
+          ],
+          "calibrated_input_sines": [
+            0.266,
+            0.0665
+          ]
+        },
+        {
+          "seed": 53,
+          "structure": "interface-0.99-0.003-53.npz",
+          "coverage": 0.04760275013191391,
+          "fixed30": 2.2009465423888444e-05,
+          "training_setting": 0.00023478996186640914,
+          "per_lens": 0.0011516102981855385,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8931078271136768,
+              "haze_proxy": 0.06086092520554752
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.896359414736034,
+              "haze_proxy": 0.0974708275630881
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.8942417417483111,
+              "haze_proxy": 0.11641837015668087
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.0665,
+            0.266
+          ]
+        },
+        {
+          "seed": 79,
+          "structure": "interface-0.99-0.003-79.npz",
+          "coverage": 0.047957232473335214,
+          "fixed30": 0.00010728320367661824,
+          "training_setting": 6.396970434100734e-05,
+          "per_lens": 0.0015245170753438331,
+          "visible": [
+            {
+              "wave_um": 0.45,
+              "transmission_proxy": 0.8928430346896234,
+              "haze_proxy": 0.06051749886145942
+            },
+            {
+              "wave_um": 0.532,
+              "transmission_proxy": 0.8959576581203068,
+              "haze_proxy": 0.09734347429933274
+            },
+            {
+              "wave_um": 0.63,
+              "transmission_proxy": 0.894155037541596,
+              "haze_proxy": 0.11718106425304303
+            }
+          ],
+          "calibrated_input_sines": [
+            -0.0,
+            0.266
+          ]
+        }
+      ],
+      "seconds": 0.16855858301278204
+    }
+  ]
+}

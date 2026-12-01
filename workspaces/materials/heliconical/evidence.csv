@@ -1,0 +1,13 @@
+material,quantity,value,unit,conditions,source
+CB7CB,K11,5.7,pN,106 C nematic,10.1002/adma.201500340
+CB7CB,K22,2.6,pN,106 C nematic,10.1002/adma.201500340
+CB7CB,K33,0.3,pN,106 C nematic,10.1002/adma.201500340
+CB7CB,dielectric anisotropy,1.4,dimensionless,10 kHz nematic difference of 7.3 and 5.9,10.1002/adma.201500340
+M1,reflectance,41,percent,632 nm cell 1.1 V/um apparent reflectance,10.1002/adma.201500340
+M1,time to 90 percent,0.8,s,5 to 1.1 V/um step,10.1002/adma.201500340
+DCM host,cholesteric interval,21 to 64,C,reported bulk phase interval,10.1073/pnas.1612212113
+LD688 host,cholesteric interval,29.5 to 62.8,C,reported bulk phase interval,10.1073/pnas.1612212113
+DCM host,lasing wavelength,574 to 675,nm,confined pulsed pump,10.1073/pnas.1612212113
+LD688 host,lasing wavelength,594 to 722,nm,confined pulsed pump,10.1073/pnas.1612212113
+Ch mixture,maximum inferred cone angle,32.4,degree,cell electro-optic inversion,10.1103/PhysRevE.106.024702
+Ch mixture,near unwinding pitch,<50,nm,field inferred,10.1103/PhysRevE.106.024702

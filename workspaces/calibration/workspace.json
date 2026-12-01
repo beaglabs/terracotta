@@ -1,0 +1,17 @@
+{
+  "id": "calibration",
+  "status": "planned",
+  "tools": [
+    "Mitsuba 3",
+    "SciPy"
+  ],
+  "inputs": [
+    "system_predictions",
+    "measurements"
+  ],
+  "outputs": [
+    "lens_calibration"
+  ],
+  "purpose": "Fit prescription, projector pose and film placement with held-out checks.",
+  "environment": "Independent Python environment using requirements.txt"
+}

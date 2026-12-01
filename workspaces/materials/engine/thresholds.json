@@ -1,0 +1,32 @@
+[
+  {
+    "delta_R": 0.05,
+    "repeatable_PSS_fraction": 0.1377570353501995,
+    "guessed_conversion_range": [
+      0.032673142999726804,
+      0.06534628599945361
+    ],
+    "pitch_nm": 356.3572479819781,
+    "time_over_PSS_half": 0.2138336426204876
+  },
+  {
+    "delta_R": 0.1,
+    "repeatable_PSS_fraction": 0.16232116600686458,
+    "guessed_conversion_range": [
+      0.03849925091188455,
+      0.0769985018237691
+    ],
+    "pitch_nm": 357.51518038235395,
+    "time_over_PSS_half": 0.2555308741336197
+  },
+  {
+    "delta_R": 0.2,
+    "repeatable_PSS_fraction": 0.18670934425045674,
+    "guessed_conversion_range": [
+      0.04428362652094166,
+      0.08856725304188331
+    ],
+    "pitch_nm": 358.6722870431455,
+    "time_over_PSS_half": 0.29815705664684417
+  }
+]

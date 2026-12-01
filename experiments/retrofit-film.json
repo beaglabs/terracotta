@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "retrofit-film",
+  "reference_asset": "../assets/film-stack.svg",
+  "baseline": "commercial volume-holographic photopolymer on a removable optical laminate",
+  "comparisons": ["clear laminate", "ideal patterned film", "flexible dielectric metasurface"],
+  "first_milestone": "flat monochrome film under an external projector",
+  "flat_grating_card": "bayfol-hx200-flat.json",
+  "ceiling_hybrid_card": "ceiling-hybrid.json",
+  "curved_bayfol_card": "curved-bayfol.json",
+  "benchmark": {"grid": 256, "iterations": 65, "seed": 23, "vacancy": 0.15, "figure_error_nm": 35, "trials": 8},
+  "stages": ["benchmark", "materials", "mechanics", "s4", "meep", "optics", "lab", "calibration", "design", "runtime"],
+  "roadmap": [
+    "Simulate flat film and validate a measured flat sample",
+    "Predict deformation and validate a curved film on a prescription lens",
+    "Calibrate projector alignment and lens-specific correction",
+    "Demonstrate full-color stereoscopic projection and measure crosstalk",
+    "Expand field of view and eyebox, then integrate 6DoF tracking"
+  ],
+  "long_term_targets": {
+    "field_of_view_deg": [60, 90],
+    "refresh_hz": [90, 120],
+    "pixels_per_degree": [30, 60],
+    "visible_transmission_min_fraction": 0.8,
+    "tracking_degrees_of_freedom": 6
+  }
+}

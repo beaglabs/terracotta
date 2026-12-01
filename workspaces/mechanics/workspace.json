@@ -1,0 +1,15 @@
+{
+  "id": "mechanics",
+  "status": "planned",
+  "tools": [
+    "LAMMPS"
+  ],
+  "inputs": [
+    "material_cards"
+  ],
+  "outputs": [
+    "structure_maps"
+  ],
+  "purpose": "Model hydrated assembly or laminate deformation and map geometry over time.",
+  "environment": "Independent LAMMPS executable or environment selected for the required packages"
+}

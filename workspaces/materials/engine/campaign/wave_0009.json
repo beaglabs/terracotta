@@ -1,0 +1,303 @@
+{
+  "wave": 9,
+  "created_unix": 1796076788.1233962,
+  "structures_in_wave": 100000,
+  "families": [
+    {
+      "family": "H-bond donor",
+      "n": 10223
+    },
+    {
+      "family": "chiral azo",
+      "n": 10097
+    },
+    {
+      "family": "chiral photonic dopant",
+      "n": 10209
+    },
+    {
+      "family": "hybrid azo ether",
+      "n": 10261
+    },
+    {
+      "family": "odd-spacer dimer",
+      "n": 10264
+    },
+    {
+      "family": "polar aryl ester",
+      "n": 10216
+    },
+    {
+      "family": "polar oligoester",
+      "n": 8360
+    },
+    {
+      "family": "responsive dimer",
+      "n": 10271
+    },
+    {
+      "family": "tetraphenylethylene",
+      "n": 10316
+    },
+    {
+      "family": "tricarboxamide",
+      "n": 9783
+    }
+  ],
+  "screen_profile": {
+    "candidate_count": 100000,
+    "device": "Apple M2",
+    "available_bytes": 1329840128,
+    "batch": 7420,
+    "backend": "custom_metal",
+    "benchmarks": {
+      "numpy": {
+        "seconds": 0.007866458036005497,
+        "max_err": 9.631050687630704e-06
+      },
+      "mlx": {
+        "seconds": 0.001677708001807332,
+        "max_err": 1.0928281241717741e-05
+      },
+      "custom_metal": {
+        "seconds": 0.0003773750504478812,
+        "max_err": 9.631050687630704e-06
+      }
+    },
+    "scoring_s": 0.01932512503117323,
+    "gpu_peak_bytes": 8766344,
+    "rss_bytes": 207159296
+  },
+  "descriptors": 10000,
+  "conformers": [
+    {
+      "status": "no fully converged MMFF conformer",
+      "n": 3
+    },
+    {
+      "status": "ok",
+      "n": 1000
+    }
+  ],
+  "quantum_candidates": 100,
+  "contact_poses": 360,
+  "collective_candidates": 10,
+  "validation": [
+    {
+      "wave": 9,
+      "task": "GFN1 to expanded GFN2 contacts",
+      "ntrain": 140,
+      "ntest": 60,
+      "held_groups": 30,
+      "baseline_mae": 1.0892632176396242,
+      "corrected_mae": 0.5435226708561355,
+      "gain_lo": 0.427833997721788,
+      "gain_hi": 0.6311717896436129,
+      "passes": 1,
+      "scope": "energy only, within the tested domain"
+    },
+    {
+      "wave": 9,
+      "task": "GFN2 to S66 ab initio",
+      "ntrain": 32,
+      "ntest": 11,
+      "held_groups": 6,
+      "baseline_mae": 0.5975594995755129,
+      "corrected_mae": 0.8147789279398019,
+      "gain_lo": -0.6556077836079026,
+      "gain_hi": -0.04715549221995014,
+      "passes": 0,
+      "scope": "energy only, within the tested domain"
+    }
+  ],
+  "collective": [
+    {
+      "id": "0002fcbdac5a41ed5adeb8b4",
+      "family": "H-bond donor",
+      "smiles": "CCCOc1ccc(Oc2ccc(NC(=O)Nc3cc(C)cc(C(=O)Nc4ccc(OC(C)C)cc4)c3OC)cc2)cc1",
+      "axis_order": 0.6205499377509276,
+      "polar_order": 0.0894020533017472,
+      "exact_bond": 0.9344324194872505,
+      "mc_se": 0.0004730546074220246
+    },
+    {
+      "id": "000a6b050022a5ff5fdfa455",
+      "family": "chiral azo",
+      "smiles": "CCOCC[C@@H](C)Oc1ccc(/N=N/c2cc(C#N)cc(Sc3ccc(SC)cc3)c2OC)cc1",
+      "axis_order": 0.3572359551392811,
+      "polar_order": 0.1490063246301644,
+      "exact_bond": -0.07161767613655101,
+      "mc_se": 0.000549430477316242
+    },
+    {
+      "id": "00089bb8cb385e318aa623bb",
+      "family": "chiral photonic dopant",
+      "smiles": "CCOCCCOc1ccc(OCC[C@H](C)OC(=O)c2cc(OC)cc(Sc3ccc(OC(F)(F)F)cc3)c2Cl)cc1",
+      "axis_order": 0.4329694131238994,
+      "polar_order": 0.6549309712658173,
+      "exact_bond": 0.00960664939686079,
+      "mc_se": 0.0003775648223515757
+    },
+    {
+      "id": "0009d4de647de6991057d03e",
+      "family": "hybrid azo ether",
+      "smiles": "CC(C)COc1ccc(C(=O)OCCCCCCOc2ccc(/N=N/c3cc(Cl)cc(Sc4ccc(S(C)(=O)=O)cc4)c3C#N)cc2)cc1",
+      "axis_order": 0.19017067251467445,
+      "polar_order": 0.24550203144805682,
+      "exact_bond": 0.34331594503750645,
+      "mc_se": 0.0014626396420853178
+    },
+    {
+      "id": "00037fe9b483f40522d8eccf",
+      "family": "odd-spacer dimer",
+      "smiles": "CCCCCCOc1ccc(-c2ccc(CCCCCCCCCCCc3ccc(-c4cc(C)cc(Sc5ccc(C(F)(F)F)cc5)c4Cl)cc3)cc2)cc1",
+      "axis_order": 0.16327098973680396,
+      "polar_order": 0.09076362390701792,
+      "exact_bond": -0.0019405970626198805,
+      "mc_se": 0.0007262829144952619
+    },
+    {
+      "id": "000bce68844cfe66f6522e14",
+      "family": "polar aryl ester",
+      "smiles": "CCC[C@H](C)COc1ccc(OC(=O)c2ccc(OC(=O)c3cc(OC)cc(C(=O)Nc4ccc(S(C)(=O)=O)cc4)c3OC)cc2F)cc1",
+      "axis_order": 0.14233203690261234,
+      "polar_order": 0.24384897403174655,
+      "exact_bond": 0.11072811228954417,
+      "mc_se": 0.001619960923404371
+    },
+    {
+      "id": "000096cb5a716be7ad0a2b6d",
+      "family": "polar oligoester",
+      "smiles": "COc1ccc(OC(=O)c2ccc(OC(=O)c3cc(F)cc(C(=O)Nc4ccc(NC(C)=O)cc4)c3F)cc2C)cc1",
+      "axis_order": 0.4432808976219618,
+      "polar_order": 0.03313012068069981,
+      "exact_bond": 0.8493611913005282,
+      "mc_se": 0.0006926769882539068
+    },
+    {
+      "id": "000ac44dc2adee788d66e556",
+      "family": "responsive dimer",
+      "smiles": "CCC[C@@H](C)COc1ccc(OCCCCCCCOc2ccc(/N=N/c3cc(C)cc(C(=O)Nc4ccc(OCC)cc4)c3F)cc2)cc1",
+      "axis_order": 0.17180846850997258,
+      "polar_order": 0.18889255781587994,
+      "exact_bond": 0.25787143465578366,
+      "mc_se": 0.0012762068942520403
+    },
+    {
+      "id": "00122f9a0399fcf0cf430a1c",
+      "family": "tetraphenylethylene",
+      "smiles": "CCCCCCCOc1ccc(C(=C(c2ccccc2)c2ccc(Cl)cc2)c2cc(C#N)cc(Sc3ccc(C(N)=O)cc3)c2F)cc1",
+      "axis_order": 0.42351686793204824,
+      "polar_order": 0.030631220079261855,
+      "exact_bond": 0.8462766112943476,
+      "mc_se": 0.0007591879947666567
+    },
+    {
+      "id": "0005f64d6a1b3f7fd4eae2eb",
+      "family": "tricarboxamide",
+      "smiles": "CCCCNC(=O)c1cc(C(=O)NCCC)cc(C(=O)Nc2cc(F)c(C(=O)Nc3ccc(C(N)=O)cc3)cc2F)c1",
+      "axis_order": 0.5336436061452295,
+      "polar_order": 0.38491241737357845,
+      "exact_bond": 0.905085166229064,
+      "mc_se": 0.0005762191139636765
+    }
+  ],
+  "registry_sensitivity": [
+    {
+      "id": "000096cb5a716be7ad0a2b6d",
+      "min_axis": 0.23053473611418304,
+      "max_axis": 0.4535125404045972
+    },
+    {
+      "id": "0002fcbdac5a41ed5adeb8b4",
+      "min_axis": 0.2473400357373265,
+      "max_axis": 0.9323796881508163
+    },
+    {
+      "id": "00037fe9b483f40522d8eccf",
+      "min_axis": 0.16327098973680396,
+      "max_axis": 0.17699410899439727
+    },
+    {
+      "id": "0005f64d6a1b3f7fd4eae2eb",
+      "min_axis": 0.21342997345705864,
+      "max_axis": 0.790144781282593
+    },
+    {
+      "id": "00089bb8cb385e318aa623bb",
+      "min_axis": 0.11737384956306705,
+      "max_axis": 0.5703014970086662
+    },
+    {
+      "id": "0009d4de647de6991057d03e",
+      "min_axis": 0.11935111628795213,
+      "max_axis": 0.3627901847488633
+    },
+    {
+      "id": "000a6b050022a5ff5fdfa455",
+      "min_axis": 0.3473760675737699,
+      "max_axis": 0.360482028454413
+    },
+    {
+      "id": "000ac44dc2adee788d66e556",
+      "min_axis": 0.1264156281659956,
+      "max_axis": 0.18793710325962495
+    },
+    {
+      "id": "000bce68844cfe66f6522e14",
+      "min_axis": 0.08230389954382207,
+      "max_axis": 0.19666350463483673
+    },
+    {
+      "id": "00122f9a0399fcf0cf430a1c",
+      "min_axis": 0.3366217945626899,
+      "max_axis": 0.5203461900687494
+    }
+  ],
+  "finite_chain_error": 0.002040589898038736,
+  "bulk_comparator": [
+    {
+      "material": "5CB",
+      "T_K": 296.15,
+      "empirical_fit": 0.18513375520302344,
+      "prediction": 0.1826997443475051,
+      "description": "589 nm; compare with published Haller fit, independently fixed U from clearing point, scale at 298.15 K"
+    },
+    {
+      "material": "5CB",
+      "T_K": 298.15,
+      "empirical_fit": 0.17785159951801316,
+      "prediction": 0.17785159951801316,
+      "description": "589 nm; compare with published Haller fit, independently fixed U from clearing point, scale at 298.15 K"
+    },
+    {
+      "material": "5CB",
+      "T_K": 300.15,
+      "empirical_fit": 0.16900531902088142,
+      "prediction": 0.17252121631617423,
+      "description": "589 nm; compare with published Haller fit, independently fixed U from clearing point, scale at 298.15 K"
+    },
+    {
+      "material": "5CB",
+      "T_K": 302.15,
+      "empirical_fit": 0.15756137028635722,
+      "prediction": 0.16656073576068375,
+      "description": "589 nm; compare with published Haller fit, independently fixed U from clearing point, scale at 298.15 K"
+    },
+    {
+      "material": "5CB",
+      "T_K": 304.15,
+      "empirical_fit": 0.14076283867922915,
+      "prediction": 0.1597209724795651,
+      "description": "589 nm; compare with published Haller fit, independently fixed U from clearing point, scale at 298.15 K"
+    },
+    {
+      "material": "5CB",
+      "T_K": 305.65,
+      "empirical_fit": 0.11769730866002534,
+      "prediction": 0.1537443928979201,
+      "description": "589 nm; compare with published Haller fit, independently fixed U from clearing point, scale at 298.15 K"
+    }
+  ],
+  "errors": []
+}

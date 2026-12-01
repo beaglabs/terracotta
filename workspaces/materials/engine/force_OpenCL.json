@@ -1,0 +1,7 @@
+{
+  "engine": "OpenCL",
+  "seconds": 0.000890979019459337,
+  "energy_error": 1.8269320690933455e-05,
+  "max_force_error": 4.670178587407037e-06,
+  "rss_bytes": 64847872
+}

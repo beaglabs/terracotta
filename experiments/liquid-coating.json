@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "liquid-coating",
+  "reference_asset": "../assets/particle.svg",
+  "curved_liquid_crystal_card": "curved-liquid-crystal.json",
+  "interfacial_discovery_card": "interfacial-discovery.json",
+  "materials_discovery_card": "materials-discovery.json",
+  "screen_card": "liquid-coating-screen.json",
+  "opal_mixture_card": "opal-mixture.json",
+  "photopolymer_blends_card": "photopolymer-blends.json",
+  "pupil_expansion_card": "pupil-expansion.json",
+  "prefabricated_reference_card": "bayfol-hx200-flat.json",
+  "baseline": "liquid applied directly to an eyeglass lens and dried or cured before display",
+  "primary_candidate": "self-assembling formulations screened from generated morphology; silica is the first computational family",
+  "comparisons": [
+    "bare lens",
+    "recorded photopolymer with and without dispersed silica",
+    "uniform cured coating",
+    "prefabricated Bayfol control",
+    "synthetic silica opal self-assembly control"
+  ],
+  "first_milestone": "demonstrate 532 nm beam steering from a dried and stabilized liquid-applied layer self-assembled on a curved lens",
+  "benchmark": {
+    "grid": 256,
+    "iterations": 65,
+    "seed": 23,
+    "vacancy": 0.15,
+    "figure_error_nm": 35,
+    "trials": 8
+  },
+  "stages": [
+    "benchmark",
+    "materials",
+    "mechanics",
+    "s4",
+    "meep",
+    "optics",
+    "lab",
+    "calibration",
+    "design",
+    "runtime"
+  ],
+  "candidates": {
+    "colloidal_photonic_crystals": {
+      "role": "oriented silica transmission candidate and close-packed opal control",
+      "candidate_cards": [
+        "synthetic-silica-opal.json"
+      ]
+    },
+    "liquid_crystalline_polymers": {
+      "role": "patterned optical orientation"
+    },
+    "quantum_dot_inks": {
+      "role": "wavelength conversion"
+    },
+    "sol_gel_nanocomposites": {
+      "role": "transparent host or patterned optical layer"
+    },
+    "holographic_photopolymers": {
+      "role": "optically recorded volume-grating control",
+      "candidate_cards": [
+        "photopolymer-blends.json"
+      ]
+    },
+    "photoresponsive_polymers": {
+      "role": "writable optical pattern"
+    },
+    "dielectric_nanoparticle_inks": {
+      "role": "templated dielectric metasurface"
+    }
+  },
+  "roadmap": [
+    "Generate and rank self-assembled structures from liquid formulations and deposition conditions on unpatterned lenses",
+    "Verify generated complex optical responses and the prescribed-geometry baselines with independent solvers",
+    "Measure wetting, drying kinetics, dry structure, angular scattering and phase on matched flat and curved substrates",
+    "Calibrate materials physics on training casts and predict held-out casts, lens materials and curvatures",
+    "Co-optimize measured coating response, projector pose, phase calibration, pupil capture and scene clarity"
+  ]
+}

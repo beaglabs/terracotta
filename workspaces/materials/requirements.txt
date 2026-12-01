@@ -1,0 +1,6 @@
+pymatgen
+rdkit
+numpy
+scipy
+threadpoolctl
+matplotlib

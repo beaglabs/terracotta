@@ -1,0 +1,17 @@
+{
+  "id": "lab",
+  "status": "planned",
+  "tools": [
+    "Coupon metrology",
+    "Optical bench"
+  ],
+  "inputs": [
+    "material_cards",
+    "system_predictions"
+  ],
+  "outputs": [
+    "measurements"
+  ],
+  "purpose": "Record sample construction, geometry, optical data and uncertainty.",
+  "environment": "Local metrology data and fixture metadata"
+}

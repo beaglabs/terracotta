@@ -1,0 +1,25 @@
+{
+  "temperature_K": 298.15,
+  "range_status": "Proposed computational composition windows, subject to solubility and phase verification.",
+  "structures": {
+    "tetraorthochloro_E": "Clc1cccc(Cl)c1/N=N/c1c(Cl)cccc1Cl",
+    "tetraorthochloro_Z": "Clc1cccc(Cl)c1/N=N\\c1c(Cl)cccc1Cl",
+    "azobenzene_E": "c1ccc(/N=N/c2ccccc2)cc1",
+    "5CB": "CCCCCc1ccc(-c2ccc(C#N)cc2)cc1",
+    "PDMS_repeat": "[*]O[Si](C)(C)[*]",
+    "choline_chloride": "C[N+](C)(C)CCO.[Cl-]",
+    "glycerol": "OCC(O)CO",
+    "EMIM": "CCn1cc[n+](C)c1",
+    "TFSI": "O=S(=O)(C(F)(F)F)[N-]S(=O)(=O)C(F)(F)F"
+  },
+  "candidates": [
+    {"rank":1,"identity":"(E)-1,2-bis(2,6-dichlorophenyl)diazene in trimethylsiloxy-terminated polydimethylsiloxane","composition":"0.1–5 mM switch, balance 1000, 10000 or 30000 cSt PDMS; nominal 1 mM","evidence":"DMSO action and dark lifetime; neat carrier viscosity","result":"Quantified host-transfer screen; write and erase fail at nominal dose."},
+    {"rank":2,"identity":"Lameijer compound 2, para-methoxy tetra-ortho-chloroazobenzene, in 10000–30000 cSt PDMS","composition":"0.1–5 mM","evidence":"Compound-specific bidirectional action and lifetime in DMSO","result":"Best balanced rate of five measured congener controls. Open-host solubility unknown."},
+    {"rank":3,"identity":"Trihexyl(tetradecyl)phosphonium salt of the dithienylethene dicarboxylate [P66614]2[DTE] of Jordão et al.","composition":"Neat salt as published; 0.1–5 mol% same salt in [EMIM][TFSI] as proposed dilution","evidence":"Room-temperature photochromic ionic liquid; ion pairing and visible coloration","result":"Priority evidence-gap candidate; insufficient joint dose/transport data for an optical image prediction."},
+    {"rank":4,"identity":"4-(phenyldiazenyl)phenol-functionalized linear PDMS via a propoxy linker, trimethylsiloxy ends","composition":"Proposed DP 8–64 siloxane units, 1 pendant per chain, 0.1–5 wt% in 10000–30000 cSt PDMS","evidence":"Free-draining eight-bead transport comparison only","result":"Tethering can reduce COM diffusion. Parent-switch action is not a measurement on this derivative."},
+    {"rank":5,"identity":"Tetra-ortho-chloroazobenzene in 4-cyano-4′-pentylbiphenyl (5CB)","composition":"0.1–5 mM dissolved guest; evaluate neat 5CB and actual formulation phase window","evidence":"Finite air anchoring for neat 5CB; chirality, viscosity and director coupling of guest unresolved","result":"Director relaxation screened separately. No guest-induced optical gain credited."},
+    {"rank":6,"identity":"Azobenzene in choline chloride:glycerol (glyceline)","composition":"1:2 host molar ratio, proposed 0.1–1 mM guest; quantify water uptake","evidence":"Hydrogen-bonded deep eutectic liquid; switch solubility and microviscosity unresolved","result":"Reversible supramolecular host screen; no supported joint prediction."},
+    {"rank":7,"identity":"Poly(AzoMA-r-PhEtMA) in 1-ethyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide, reported copolymer nomenclature","composition":"Published 2.91 mol% AzoMA reference; proposed 0.1–2 wt% copolymer in ionic liquid","evidence":"Light-controlled solubility window in source system","result":"Macromolecular transport is promising; phase separation may increase haze. No verified permanently homogeneous operating window."},
+    {"rank":8,"identity":"Uncrosslinked side-chain LC polysiloxane with pendant 4-methoxyazobenzene mesogens via C6 spacers","composition":"Proposed 5–20 mol% substituted siloxane units, balance dimethylsiloxane; DP 8–32","evidence":"Design hypothesis; persistence of mesophase and terminal flow in both isomer states unknown","result":"Reject glass-forming or gelled cases; no validated rheology or switch action for this composition."}
+  ]
+}

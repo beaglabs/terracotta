@@ -1,0 +1,18 @@
+{
+  "id": "design",
+  "status": "planned",
+  "tools": [
+    "SciPy",
+    "PyTorch"
+  ],
+  "inputs": [
+    "material_cards",
+    "system_predictions",
+    "measurements"
+  ],
+  "outputs": [
+    "design_proposals"
+  ],
+  "purpose": "Propose constrained designs for evaluation by the physical solvers.",
+  "environment": "Independent Python environment using requirements.txt"
+}

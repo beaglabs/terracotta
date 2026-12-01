@@ -1,0 +1,78 @@
+{
+  "source": "https://www.nature.com/articles/s41427-018-0096-4",
+  "evidence": "Brush shear plus uniform cure. Measured reflection of 10 um films.",
+  "measured_chiral_wt_percent": [
+    8,
+    10,
+    12
+  ],
+  "measured_peaks_nm": [
+    630,
+    525,
+    435
+  ],
+  "held_out_10_percent_prediction_nm": 514.6478873239437,
+  "assumption": "Rigid helix with axis along local normal. Empirical pitch law; no simulation of domain selection, haze, efficiency or transfer phase.",
+  "targets": [
+    {
+      "local_angle_deg": 0.0,
+      "index_assumption": 1.45,
+      "modeled_chiral_wt_percent": 9.643724696356275
+    },
+    {
+      "local_angle_deg": 0.0,
+      "index_assumption": 1.55,
+      "modeled_chiral_wt_percent": 9.643724696356275
+    },
+    {
+      "local_angle_deg": 0.0,
+      "index_assumption": 1.65,
+      "modeled_chiral_wt_percent": 9.643724696356275
+    },
+    {
+      "local_angle_deg": 10.0,
+      "index_assumption": 1.45,
+      "modeled_chiral_wt_percent": 9.567677431279902
+    },
+    {
+      "local_angle_deg": 10.0,
+      "index_assumption": 1.55,
+      "modeled_chiral_wt_percent": 9.5772035408629
+    },
+    {
+      "local_angle_deg": 10.0,
+      "index_assumption": 1.65,
+      "modeled_chiral_wt_percent": 9.585044212222872
+    },
+    {
+      "local_angle_deg": 20.0,
+      "index_assumption": 1.45,
+      "modeled_chiral_wt_percent": 9.345563059939357
+    },
+    {
+      "local_angle_deg": 20.0,
+      "index_assumption": 1.55,
+      "modeled_chiral_wt_percent": 9.383265794683306
+    },
+    {
+      "local_angle_deg": 20.0,
+      "index_assumption": 1.65,
+      "modeled_chiral_wt_percent": 9.414220230781094
+    },
+    {
+      "local_angle_deg": 30.0,
+      "index_assumption": 1.45,
+      "modeled_chiral_wt_percent": 8.995620914926784
+    },
+    {
+      "local_angle_deg": 30.0,
+      "index_assumption": 1.55,
+      "modeled_chiral_wt_percent": 9.078844445716692
+    },
+    {
+      "local_angle_deg": 30.0,
+      "index_assumption": 1.65,
+      "modeled_chiral_wt_percent": 9.146883414324074
+    }
+  ]
+}

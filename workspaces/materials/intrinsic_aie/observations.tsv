@@ -1,0 +1,17 @@
+material	phase	property	value	units	conditions	source
+TPE-rufigallol 6a	columnar mesophase	reported fluorescence yield	0.14	fraction	mesophase; temperature not verified	https://www.sciencedirect.com/science/article/pii/S0022286021017713
+TPE-rufigallol 6b	columnar mesophase	reported fluorescence yield	0.24	fraction	mesophase; temperature not verified	https://www.sciencedirect.com/science/article/pii/S0022286021017713
+TPE-rufigallol 6a	solid film	reported fluorescence yield	0.12	fraction	film	https://www.sciencedirect.com/science/article/pii/S0022286021017713
+TPE-rufigallol 6b	solid film	reported fluorescence yield	0.22	fraction	film	https://www.sciencedirect.com/science/article/pii/S0022286021017713
+Peripheral TPE 1	disclike nematic	temperature interval	32–70	degC	hexagonal columnar near RT	https://doi.org/10.1021/acsami.1c10243
+TPE-DHAB	chiral LC	temperature	room temperature	qualitative	ionic assembly; CPL handedness via chiral solvation	https://doi.org/10.1002/chem.202402667
+TPE(gua)4 C10	hexagonal columnar	first heating melting / clearing	44/100	degC	XRD also shows ordering after cooling to 25 C	https://doi.org/10.1002/cphc.201900569
+TPE(gua)4 C14	oblique columnar	emission peak	504	nm	bulk; peak unchanged from solid upon warming	https://doi.org/10.1002/cphc.201900569
+TPE(gua)4 C14	oblique columnar	relative fluorescence intensity	0.87	fraction of solid signal	55 C; excitation 380–420 nm; not quantum yield	https://doi.org/10.1002/cphc.201900569
+DPB[7]-C6	SmA	emission peaks	405/424	nm	30 C after cooling from 60 C in sealed cell	https://pmc.ncbi.nlm.nih.gov/articles/PMC13279862/
+DPB[7]-C6	SmA to crystal	cooling transition	27.8	degC	thermal history specific	https://pmc.ncbi.nlm.nih.gov/articles/PMC13279862/
+DPB[7]-C6	SmA to nematic	transition	101	degC	heating 1 K/min	https://pmc.ncbi.nlm.nih.gov/articles/PMC13279862/
+DPB[7]-C6	solution	absorption peak and molar extinction	314 / 42000	nm / M^-1 cm^-1	10^-5 M dichloromethane	https://pmc.ncbi.nlm.nih.gov/articles/PMC13279862/
+DPB[7]-C6	solution	fluorescence yield	0.03	fraction	dichloromethane	https://pmc.ncbi.nlm.nih.gov/articles/PMC13279862/
+DPB[7]-C6	powder	fluorescence yield	0.95	fraction	powder only	https://pmc.ncbi.nlm.nih.gov/articles/PMC13279862/
+DPB[7]-C6	ordered LC	orientation observable R	0.762/0.743	dimensionless	100/101 C respectively	https://pmc.ncbi.nlm.nih.gov/articles/PMC13279862/

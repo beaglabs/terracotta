@@ -1,0 +1,35 @@
+{
+  "ranked_candidates": [
+    {
+      "rank": 1,
+      "identity": "Azobenzene in 4-cyano-4'-pentylbiphenyl (5CB)",
+      "guest_E_SMILES": "c1ccc(/N=N/c2ccccc2)cc1",
+      "guest_Z_SMILES": "c1ccc(/N=N\\c2ccccc2)cc1",
+      "host_SMILES": "CCCCCc1ccc(-c2ccc(C#N)cc2)cc1",
+      "mass_fractions": [
+        0.001,
+        0.01,
+        0.05
+      ],
+      "ranking_basis": "Only branch with experimental clearing-point shift and a quantitatively integrated population-to-order model. The 1 wt% compromise is conditional."
+    },
+    {
+      "rank": 2,
+      "identity": "1,8-dihydroxy-4,5-diamino-2,7-diisopentylanthraquinone (AQ2) in E63 nematic mixture",
+      "mass_fraction": 0.005,
+      "ranking_basis": "Experimentally established torque enhancement. Short-pitch director response loses memory."
+    },
+    {
+      "rank": 3,
+      "identity": "Bis(methyltrioctylammonium) or bis(trihexyl(tetradecyl)phosphonium) salt of 1,2-bis(5-carboxylato-2-methylthien-3-yl)cyclopentene",
+      "DTE_open_dianion_SMILES": "C1CC(c2c(C)sc(C(=O)[O-])c2)=C(c2c(C)sc(C(=O)[O-])c2)C1",
+      "structure_note": "The complete dianion connectivity is given by the chemical name. See the primary paper for ring closure and stereochemistry.",
+      "ranking_basis": "Photochromism verified, independent collective gain unresolved."
+    },
+    {
+      "rank": 4,
+      "identity": "Chiral azobenzene dopant in cholesteric host",
+      "ranking_basis": "Pitch tuning measured; small-dose local HTP transfer and extracted angular power unknown."
+    }
+  ]
+}

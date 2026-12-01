@@ -1,0 +1,9 @@
+{
+  "backend": "mlx",
+  "device": "Device(gpu, 0)",
+  "seconds": 0.000699708005413413,
+  "max_abs_error": 3.2323604726158806e-07,
+  "rss_bytes": 93831168,
+  "gpu_allocator_bytes": 10485772,
+  "samples": 262144
+}

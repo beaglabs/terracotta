@@ -1,0 +1,7 @@
+rdkit==2026.9.3
+tblite==0.8.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+openmm==8.6.1
+pyscf==2.14.0

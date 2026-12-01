@@ -1,0 +1,16 @@
+{
+  "id": "benchmark",
+  "status": "runnable",
+  "tools": [
+    "Python",
+    "NumPy",
+    "SciPy",
+    "Matplotlib"
+  ],
+  "inputs": [],
+  "outputs": [
+    "reference_metrics"
+  ],
+  "purpose": "Reproduce the existing scalar pupil-plane control.",
+  "environment": "Python environment using requirements.txt"
+}

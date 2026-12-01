@@ -1,0 +1,16 @@
+{
+  "id": "runtime",
+  "status": "planned",
+  "tools": [
+    "OpenXR",
+    "Native tracking and projector SDKs"
+  ],
+  "inputs": [
+    "lens_calibration"
+  ],
+  "outputs": [
+    "runtime_measurements"
+  ],
+  "purpose": "Exercise stereo rendering, projector timing, tracking and calibration on hardware.",
+  "environment": "Native OpenXR SDK, runtime, and device toolchain"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "meep",
+  "status": "planned",
+  "tools": [
+    "Meep"
+  ],
+  "inputs": [
+    "material_cards",
+    "structure_maps"
+  ],
+  "outputs": [
+    "finite_response"
+  ],
+  "purpose": "Validate periodic cases and model finite regions and defects with FDTD.",
+  "environment": "Independent environment containing Meep and its native dependencies"
+}
