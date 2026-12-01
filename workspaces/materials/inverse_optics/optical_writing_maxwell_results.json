@@ -1,0 +1,128 @@
+[
+  {
+    "wavelength_nm": 530.0,
+    "carrier_deg": 15.0,
+    "thickness_um": 0.39999999999999997,
+    "period_um": 2.047762751732825,
+    "normal_cycles_per_mm": 39.14619184645405,
+    "slab_order_results": [
+      [
+        4.609101176549445e-07,
+        4.970784661065215e-07,
+        8.881784197001252e-16
+      ],
+      [
+        4.609071050220572e-07,
+        4.971185031103108e-07,
+        1.7763568394002505e-15
+      ]
+    ],
+    "weak_grating_with_0p92_throughput": 4.654771028349334e-07,
+    "exact_to_reduced_selected_power": 0.9901821211289596
+  },
+  {
+    "wavelength_nm": 530.0,
+    "carrier_deg": 15.0,
+    "thickness_um": 2.0,
+    "period_um": 2.047762751732825,
+    "normal_cycles_per_mm": 39.14619184645405,
+    "slab_order_results": [
+      [
+        1.2196158888147529e-05,
+        1.1474677243500123e-05,
+        -1.887379141862766e-15
+      ],
+      [
+        1.2200357198791978e-05,
+        1.1484313499955236e-05,
+        -4.6629367034256575e-15
+      ]
+    ],
+    "weak_grating_with_0p92_throughput": 1.1636925607258634e-05,
+    "exact_to_reduced_selected_power": 1.0484175641014581
+  },
+  {
+    "wavelength_nm": 530.0,
+    "carrier_deg": 15.0,
+    "thickness_um": 10.0,
+    "period_um": 2.047762751732825,
+    "normal_cycles_per_mm": 39.14619184645405,
+    "slab_order_results": [
+      [
+        0.0002966178705454983,
+        1.3760033574724368e-05,
+        -4.9960036108132044e-15
+      ],
+      [
+        0.0002966694835277351,
+        1.3765849169948533e-05,
+        3.1086244689504383e-15
+      ]
+    ],
+    "weak_grating_with_0p92_throughput": 0.00029092191292443535,
+    "exact_to_reduced_selected_power": 1.0197564031719832
+  },
+  {
+    "wavelength_nm": 625.0,
+    "carrier_deg": 39.0,
+    "thickness_um": 0.39999999999999997,
+    "period_um": 0.9931348306660935,
+    "normal_cycles_per_mm": 205.6057918909397,
+    "slab_order_results": [
+      [
+        3.37942320856138e-07,
+        4.0978605151213315e-07,
+        -3.3306690738754696e-16
+      ],
+      [
+        3.379999621536874e-07,
+        4.1046196713172964e-07,
+        -1.3322676295501878e-15
+      ]
+    ],
+    "weak_grating_with_0p92_throughput": 3.3472635456636243e-07,
+    "exact_to_reduced_selected_power": 1.00977995172076
+  },
+  {
+    "wavelength_nm": 625.0,
+    "carrier_deg": 39.0,
+    "thickness_um": 2.0,
+    "period_um": 0.9931348306660935,
+    "normal_cycles_per_mm": 205.6057918909397,
+    "slab_order_results": [
+      [
+        8.049746869842583e-06,
+        1.534247855771224e-07,
+        1.7763568394002505e-15
+      ],
+      [
+        8.189855422598093e-06,
+        1.5628437869603801e-07,
+        4.440892098500626e-16
+      ]
+    ],
+    "weak_grating_with_0p92_throughput": 8.368102257885653e-06,
+    "exact_to_reduced_selected_power": 0.9786992522564373
+  },
+  {
+    "wavelength_nm": 625.0,
+    "carrier_deg": 39.0,
+    "thickness_um": 10.0,
+    "period_um": 0.9931348306660935,
+    "normal_cycles_per_mm": 205.6057918909397,
+    "slab_order_results": [
+      [
+        0.00020235372200815902,
+        6.966281981890926e-07,
+        6.439293542825908e-15
+      ],
+      [
+        0.00020618601983336238,
+        7.230233868534298e-07,
+        1.9984014443252818e-15
+      ]
+    ],
+    "weak_grating_with_0p92_throughput": 0.0002091671800151082,
+    "exact_to_reduced_selected_power": 0.985747476341506
+  }
+]

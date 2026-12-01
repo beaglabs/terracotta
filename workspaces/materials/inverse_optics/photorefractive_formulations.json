@@ -1,0 +1,261 @@
+[
+  {
+    "id": "FLEX-REF",
+    "composition": {
+      "8PP6": 44.95,
+      "8PP8": 22.475,
+      "8PP10": 22.475,
+      "(S)-3T-2MB": 10,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "ternary",
+    "tnf": 0.1,
+    "tau_ms": 0.96,
+    "measured": "1400 cm^-1 writing-beam coupling and 960 \u00b5s in biased aligned cell at 2 V/\u00b5m. No independent open-film OPD.",
+    "sources": [
+      "https://www.jstage.jst.go.jp/article/ekitou/2022/0/2022_PC15/_pdf/-char/ja",
+      "https://doi.org/10.1080/02678292.2024.2431810"
+    ]
+  },
+  {
+    "id": "FLEX-TNF02",
+    "composition": {
+      "8PP6": 44.99,
+      "8PP8": 22.495,
+      "8PP10": 22.495,
+      "(S)-3T-2MB": 10,
+      "TNF": 0.02
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "ternary",
+    "tnf": 0.02,
+    "tau_ms": 0.96,
+    "measured": "Matched proposed trap-dilution control. No measured phase or recording response for this recipe.",
+    "sources": [
+      "https://doi.org/10.1021/acsaom.6c00272"
+    ]
+  },
+  {
+    "id": "FLEX-TNF05",
+    "composition": {
+      "8PP6": 44.975,
+      "8PP8": 22.4875,
+      "8PP10": 22.4875,
+      "(S)-3T-2MB": 10,
+      "TNF": 0.05
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "ternary",
+    "tnf": 0.05,
+    "tau_ms": 0.96,
+    "measured": "Matched proposed trap-dilution control.",
+    "sources": [
+      "https://doi.org/10.1021/acsaom.6c00272"
+    ]
+  },
+  {
+    "id": "FLEX-TNF20",
+    "composition": {
+      "8PP6": 44.9,
+      "8PP8": 22.45,
+      "8PP10": 22.45,
+      "(S)-3T-2MB": 10,
+      "TNF": 0.2
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "ternary",
+    "tnf": 0.2,
+    "tau_ms": 0.96,
+    "measured": "Matched proposed trap-enrichment control. Dissolved active fraction and green/red absorption unmeasured.",
+    "sources": [
+      "https://doi.org/10.1039/C4FD00068D"
+    ]
+  },
+  {
+    "id": "FLEX-CHIRAL8",
+    "composition": {
+      "8PP6": 44.95,
+      "8PP8": 22.475,
+      "8PP10": 22.475,
+      "(S)-3T-2MB": 8,
+      "3T-B": 2,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "ternary",
+    "tnf": 0.1,
+    "tau_ms": 0.96,
+    "measured": "Published chiral/achiral terthiophene series. Assembly and conversion of this particular open film are unmeasured.",
+    "sources": [
+      "https://doi.org/10.1080/15421406.2022.2031773"
+    ]
+  },
+  {
+    "id": "QUATER-OC4",
+    "composition": {
+      "8PP8": 47.95,
+      "8PP10": 47.95,
+      "4T-2OC": 4,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "binary",
+    "tnf": 0.1,
+    "tau_ms": 2.1,
+    "measured": "Published 10 \u00b5m 488 nm biased cell, \u22481200 cm^-1 coupling and \u22482.1 ms (figure). Precipitation/absorbance limits at higher loads. The Methods identify 8PP8/8PP10; a phase-figure caption instead names 8PP6/8PP8, so phase provenance needs confirmation.",
+    "sources": [
+      "https://doi.org/10.1021/acsaom.6c00272"
+    ]
+  },
+  {
+    "id": "FLEX-BINARY",
+    "composition": {
+      "8PP8": 44.95,
+      "8PP10": 44.95,
+      "(S)-3T-2MB": 10.0,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "binary",
+    "tnf": 0.1,
+    "tau_ms": 8.0,
+    "measured": "Published biased cell, >800 cm^-1 and 8 ms. Host comparison for the ternary eutectic.",
+    "sources": [
+      "https://doi.org/10.1063/1.4791672"
+    ]
+  },
+  {
+    "id": "BAME10",
+    "composition": {
+      "8PP8": 44.95,
+      "8PP10": 44.95,
+      "3T-BAME": 10,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "binary",
+    "tnf": 0.1,
+    "tau_ms": 3.0,
+    "measured": "Published 10 wt% biased-cell composition with gain above 1000 cm^-1 reported in its series. The 3 ms entry is a sensitivity input, not a measured value for this exact recipe.",
+    "sources": [
+      "https://doi.org/10.1021/acsaom.4c00434"
+    ]
+  },
+  {
+    "id": "QUATER-MB4",
+    "composition": {
+      "8PP8": 47.95,
+      "8PP10": 47.95,
+      "4T-2MB": 4.0,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "binary",
+    "tnf": 0.1,
+    "tau_ms": 1.75,
+    "measured": "Published ~1.75 ms at 488 nm in the biased cell concentration series. Crystal traces reported at 6 wt%; open phase unmeasured. Methods specify 8PP8/8PP10; phase-figure caption differs.",
+    "sources": [
+      "https://doi.org/10.1021/acsaom.6c00272"
+    ]
+  },
+  {
+    "id": "E7-QUATER-02",
+    "composition": {
+      "5CB": 49.929,
+      "7CB": 24.475,
+      "8OCB": 15.664,
+      "5CT": 7.832,
+      "4T-2OC": 2,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "E7",
+    "tnf": 0.1,
+    "tau_ms": 2.1,
+    "measured": "Proposed phase-range host substitution. Chiral smectic amplification is not credited to E7. The model only gives a transfer requirement.",
+    "sources": [
+      "https://doi.org/10.1021/acsaom.6c00272",
+      "https://www.mdpi.com/1996-1944/17/14/3385"
+    ]
+  },
+  {
+    "id": "E7-AZO1",
+    "composition": {
+      "E7": 99,
+      "Vapaavuori et al. iodotetrafluoroazobenzene dye 1": 1
+    },
+    "basis": "mol% (E7 host counted by component moles at 51/25/16/8 wt% 5CB/7CB/8OCB/5CT)",
+    "mechanism": "photo-orientation",
+    "host": "E7",
+    "tnf": 0,
+    "tau_ms": 100,
+    "measured": "Proposed E7 transfer of 5CB:dye 1 experiment. Bias-free cell optical response was measured at 30\u201340 \u00b5m pitches with rubbed alignment; millisecond dynamics and host transfer are unmeasured.",
+    "sources": [
+      "https://doi.org/10.1039/C7RA06397K"
+    ]
+  },
+  {
+    "id": "FLEX-AIR05",
+    "composition": {
+      "8PP6": 44.925,
+      "8PP8": 22.4625,
+      "8PP10": 22.4625,
+      "(S)-3T-2MB": 10,
+      "TNF": 0.1,
+      "stearic acid": 0.05
+    },
+    "basis": "wt%",
+    "mechanism": "flexoelectric",
+    "host": "ternary",
+    "tnf": 0.1,
+    "tau_ms": 0.96,
+    "measured": "Proposed reversible anchoring diagnostic. Aqueous-interface precedent cannot establish air-side anchoring, phase compatibility, residue or wipe recovery.",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6913396/"
+    ]
+  },
+  {
+    "id": "SCE8-REF",
+    "composition": {
+      "SCE8 commercial blend": 97.9,
+      "CDH (Sasaki et al. carbazole hydrazone)": 2,
+      "TNF": 0.1
+    },
+    "basis": "wt%",
+    "mechanism": "ferroelectric",
+    "host": "SCE8",
+    "tnf": 0.1,
+    "tau_ms": 30,
+    "measured": "Published biased cell with ~30 ms response; SCE8 is a commercial reference, proprietary host composition.",
+    "sources": [
+      "https://doi.org/10.1021/jp0134493"
+    ]
+  },
+  {
+    "id": "AZ-D",
+    "composition": {
+      "DIO": 96,
+      "C3-Azo": 4
+    },
+    "basis": "wt%",
+    "mechanism": "polar-switch",
+    "host": "DIO",
+    "tnf": 0,
+    "tau_ms": 1000,
+    "measured": "Registered polar amplification comparator. Photo-induced change at 60 \u00b0C, weak at 45 \u00b0C, seconds recovery, onset crystallization near 40 \u00b0C. No room-temperature optical credit.",
+    "sources": [
+      "https://doi.org/10.1002/anie.4556976"
+    ]
+  }
+]

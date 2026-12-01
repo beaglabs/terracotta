@@ -1,0 +1,1833 @@
+{
+  "backend": "mlx",
+  "snapshot": {
+    "molecule_count": 1900026,
+    "phase_checkpoint": [
+      94778,
+      1796091167.235884,
+      "reference precision or pose budget reached; waiting for new calibration evidence"
+    ],
+    "acquisition_state": "measured-liquid family search; no molecular proxy for missing RF measurements"
+  },
+  "target_pupil_nW": [
+    [
+      0.05815165377228586,
+      4.823330770488478
+    ],
+    [
+      0.15666427271985686,
+      12.994361436475808
+    ]
+  ],
+  "pupil_envelopes": {
+    "flat_phase_corrected": [
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.999999996200714,
+        "marker_power_relative_uniform_local": 0.9835040108027975,
+        "peak_fraction_of_pupil_power": 0.9835040145394105,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000001366375733,
+        "marker_power_relative_uniform_local": 0.9835004476357242,
+        "peak_fraction_of_pupil_power": 0.9835003132526281,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000001366375733,
+        "marker_power_relative_uniform_local": 0.9835004476357244,
+        "peak_fraction_of_pupil_power": 0.9835003132526282,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9999997184470767,
+        "marker_power_relative_uniform_local": 0.9835002318059992,
+        "peak_fraction_of_pupil_power": 0.9835005087134425,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9999997184470769,
+        "marker_power_relative_uniform_local": 0.9835002318059992,
+        "peak_fraction_of_pupil_power": 0.9835005087134423,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9999998604781648,
+        "marker_power_relative_uniform_local": 0.9834966673093674,
+        "peak_fraction_of_pupil_power": 0.9834968045286464,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000000099396513,
+        "marker_power_relative_uniform_local": 0.9835040170820097,
+        "peak_fraction_of_pupil_power": 0.9835040073063229,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9999998732309567,
+        "marker_power_relative_uniform_local": 0.9835003144897277,
+        "peak_fraction_of_pupil_power": 0.9835004391671375,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9999998732309572,
+        "marker_power_relative_uniform_local": 0.9835003144897279,
+        "peak_fraction_of_pupil_power": 0.9835004391671371,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000003848548604,
+        "marker_power_relative_uniform_local": 0.9835005577248777,
+        "peak_fraction_of_pupil_power": 0.9835001792200534,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000003848548606,
+        "marker_power_relative_uniform_local": 0.9835005577248775,
+        "peak_fraction_of_pupil_power": 0.9835001792200532,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000002464371174,
+        "marker_power_relative_uniform_local": 0.9834968523361137,
+        "peak_fraction_of_pupil_power": 0.9834966099660443,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000000112873906,
+        "marker_power_relative_uniform_local": 0.9835040167372534,
+        "peak_fraction_of_pupil_power": 0.9835040056360594,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          18.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9999998956102993,
+        "marker_power_relative_uniform_local": 0.9835003207986945,
+        "peak_fraction_of_pupil_power": 0.9835004234660093,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9999998956102996,
+        "marker_power_relative_uniform_local": 0.9835003207986945,
+        "peak_fraction_of_pupil_power": 0.9835004234660091,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000003873513257,
+        "marker_power_relative_uniform_local": 0.9835005460293043,
+        "peak_fraction_of_pupil_power": 0.9835001650692116,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000003873513257,
+        "marker_power_relative_uniform_local": 0.9835005460293041,
+        "peak_fraction_of_pupil_power": 0.9835001650692115,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 1.0000002701228878,
+        "marker_power_relative_uniform_local": 0.9834968473571518,
+        "peak_fraction_of_pupil_power": 0.983496581692215,
+        "integrated_transmission": 1.0000000000000004
+      }
+    ],
+    "curved_uncorrected": [
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9632681739355161,
+        "marker_power_relative_uniform_local": 0.8461163337474565,
+        "peak_fraction_of_pupil_power": 0.8783808669714214,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9614844846596518,
+        "marker_power_relative_uniform_local": 0.0006782542127385941,
+        "peak_fraction_of_pupil_power": 0.0007054239808962533,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.965105213062841,
+        "marker_power_relative_uniform_local": 0.0008647954500143927,
+        "peak_fraction_of_pupil_power": 0.0008960633911300644,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.963290965143092,
+        "marker_power_relative_uniform_local": 0.0007641850850992819,
+        "peak_fraction_of_pupil_power": 0.0007933066049111819,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9632909651430922,
+        "marker_power_relative_uniform_local": 0.0007641850850992818,
+        "peak_fraction_of_pupil_power": 0.0007933066049111816,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9651327069822755,
+        "marker_power_relative_uniform_local": 0.00020052323074562116,
+        "peak_fraction_of_pupil_power": 0.00020776752180806958,
+        "integrated_transmission": 1.0000000000000004
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9573430335613734,
+        "marker_power_relative_uniform_local": 0.8426740311427693,
+        "peak_fraction_of_pupil_power": 0.8802216150338207,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9552894607156945,
+        "marker_power_relative_uniform_local": 0.0006813989537179219,
+        "peak_fraction_of_pupil_power": 0.00071329055929019,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.95946226965649,
+        "marker_power_relative_uniform_local": 0.0008700229698854349,
+        "peak_fraction_of_pupil_power": 0.0009067818479166706,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9573680139556062,
+        "marker_power_relative_uniform_local": 0.0007687782660164348,
+        "peak_fraction_of_pupil_power": 0.000803012274078423,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9573680139556061,
+        "marker_power_relative_uniform_local": 0.0007687782660164345,
+        "peak_fraction_of_pupil_power": 0.0008030122740784228,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9594925706421007,
+        "marker_power_relative_uniform_local": 0.00020141486920550905,
+        "peak_fraction_of_pupil_power": 0.00020991811231088582,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9456563042374737,
+        "marker_power_relative_uniform_local": 0.8357563071325631,
+        "peak_fraction_of_pupil_power": 0.8837844187021754,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          18.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9430822519523965,
+        "marker_power_relative_uniform_local": 0.0006864057839110048,
+        "peak_fraction_of_pupil_power": 0.0007278323629672675,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.9483165155689419,
+        "marker_power_relative_uniform_local": 0.0008805688294243312,
+        "peak_fraction_of_pupil_power": 0.0009285600482198018,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9456889829221706,
+        "marker_power_relative_uniform_local": 0.0007754334458170558,
+        "peak_fraction_of_pupil_power": 0.0008199666696136961,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9456889829221707,
+        "marker_power_relative_uniform_local": 0.0007754334458170556,
+        "peak_fraction_of_pupil_power": 0.0008199666696136959,
+        "integrated_transmission": 1.0000000000000002
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.9483558761514059,
+        "marker_power_relative_uniform_local": 0.0002033792175033003,
+        "peak_fraction_of_pupil_power": 0.00021445453401801938,
+        "integrated_transmission": 1.0000000000000002
+      }
+    ],
+    "discontinuous_phase_corrected": [
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.8035887626744486,
+        "marker_power_relative_uniform_local": 0.7627961187809645,
+        "peak_fraction_of_pupil_power": 0.9492369159596996,
+        "integrated_transmission": 0.7970290056304812
+      },
+      {
+        "eye_mm": [
+          12.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.8077132757494049,
+        "marker_power_relative_uniform_local": 0.7715368311406394,
+        "peak_fraction_of_pupil_power": 0.9552112789340987,
+        "integrated_transmission": 0.7970290056304812
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.7343424466166416,
+        "marker_power_relative_uniform_local": 0.6913913397561519,
+        "peak_fraction_of_pupil_power": 0.9415107936925344,
+        "integrated_transmission": 0.7970290056304812
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.6815530439409238,
+        "marker_power_relative_uniform_local": 0.6401216213849105,
+        "peak_fraction_of_pupil_power": 0.9392102743515816,
+        "integrated_transmission": 0.7970290056304812
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.7835719643622708,
+        "marker_power_relative_uniform_local": 0.7423796085901838,
+        "peak_fraction_of_pupil_power": 0.9474300285799373,
+        "integrated_transmission": 0.7970290056304812
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.7735705905834733,
+        "marker_power_relative_uniform_local": 0.7353086210343003,
+        "peak_fraction_of_pupil_power": 0.9505384899388256,
+        "integrated_transmission": 0.7970290056304812
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.8036503765473666,
+        "marker_power_relative_uniform_local": 0.7627726172607467,
+        "peak_fraction_of_pupil_power": 0.949134896866174,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          14.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.8079874777074145,
+        "marker_power_relative_uniform_local": 0.7716610005655609,
+        "peak_fraction_of_pupil_power": 0.9550407919131042,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.7342605882652047,
+        "marker_power_relative_uniform_local": 0.6912882424074663,
+        "peak_fraction_of_pupil_power": 0.9414753473841396,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.6817153643583532,
+        "marker_power_relative_uniform_local": 0.6401739606192234,
+        "peak_fraction_of_pupil_power": 0.9390634186773397,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.7834935673328188,
+        "marker_power_relative_uniform_local": 0.7422853018738564,
+        "peak_fraction_of_pupil_power": 0.9474044622992321,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.7737610489091612,
+        "marker_power_relative_uniform_local": 0.7353259614797835,
+        "peak_fraction_of_pupil_power": 0.950326929116472,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.803715889477945,
+        "marker_power_relative_uniform_local": 0.7627205730190938,
+        "peak_fraction_of_pupil_power": 0.9489927759354368,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          18.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.808422027986424,
+        "marker_power_relative_uniform_local": 0.7718819853390323,
+        "peak_fraction_of_pupil_power": 0.954800783028632,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.7341245299025974,
+        "marker_power_relative_uniform_local": 0.6910808667167951,
+        "peak_fraction_of_pupil_power": 0.9413673546754893,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.6820426559445387,
+        "marker_power_relative_uniform_local": 0.6402952234656937,
+        "peak_fraction_of_pupil_power": 0.9387905842618738,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.7833762197424271,
+        "marker_power_relative_uniform_local": 0.7421318792487648,
+        "peak_fraction_of_pupil_power": 0.9473505329186231,
+        "integrated_transmission": 0.7970290056304814
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 0.7741221808921299,
+        "marker_power_relative_uniform_local": 0.7353677354525401,
+        "peak_fraction_of_pupil_power": 0.9499375597338813,
+        "integrated_transmission": 0.7970290056304814
+      }
+    ],
+    "edge_driven": [
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 2.6754074853099423e-09,
+        "marker_power_relative_uniform_local": 2.2994659068643075e-09,
+        "peak_fraction_of_pupil_power": 0.8594824973355106,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          12.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.0006547343100504197,
+        "marker_power_relative_uniform_local": 0.000626333262460403,
+        "peak_fraction_of_pupil_power": 0.9566220264402676,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 1.73678530801461e-10,
+        "marker_power_relative_uniform_local": 2.116653516596281e-14,
+        "peak_fraction_of_pupil_power": 0.00012187191513129011,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 2.6753150195966237e-09,
+        "marker_power_relative_uniform_local": 2.299387119525608e-09,
+        "peak_fraction_of_pupil_power": 0.8594827535010449,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          12.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 2.6753150195962287e-09,
+        "marker_power_relative_uniform_local": 2.2993871195252255e-09,
+        "peak_fraction_of_pupil_power": 0.8594827535010288,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          12.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 1.736782659044119e-10,
+        "marker_power_relative_uniform_local": 2.121935179070555e-14,
+        "peak_fraction_of_pupil_power": 0.00012217620713914854,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 2.7679982223328713e-09,
+        "marker_power_relative_uniform_local": 2.297004958924725e-09,
+        "peak_fraction_of_pupil_power": 0.8298433649241318,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          14.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.0006547118274822417,
+        "marker_power_relative_uniform_local": 0.0006263211945882931,
+        "peak_fraction_of_pupil_power": 0.9566364441541746,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 2.3645157275104075e-10,
+        "marker_power_relative_uniform_local": 2.2470164435008612e-14,
+        "peak_fraction_of_pupil_power": 9.503072520759839e-05,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 2.7679478445207514e-09,
+        "marker_power_relative_uniform_local": 2.296944970995196e-09,
+        "peak_fraction_of_pupil_power": 0.8298367960733359,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          14.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 2.767947844520334e-09,
+        "marker_power_relative_uniform_local": 2.2969449709947936e-09,
+        "peak_fraction_of_pupil_power": 0.8298367960733155,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          14.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 2.36451434049376e-10,
+        "marker_power_relative_uniform_local": 2.2574861919955484e-14,
+        "peak_fraction_of_pupil_power": 9.547356737638302e-05,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 3.009674645940313e-09,
+        "marker_power_relative_uniform_local": 2.29716211752922e-09,
+        "peak_fraction_of_pupil_power": 0.7632592847296015,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          18.0,
+          -4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 0.0006547198661009962,
+        "marker_power_relative_uniform_local": 0.0006263217781209017,
+        "peak_fraction_of_pupil_power": 0.9566255898889835,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          0
+        ],
+        "pupil_power_relative_uniform_local": 3.9113453945451805e-10,
+        "marker_power_relative_uniform_local": 3.278181128871803e-14,
+        "peak_fraction_of_pupil_power": 8.381211062167004e-05,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          -4.0
+        ],
+        "pupil_power_relative_uniform_local": 3.0096213842218125e-09,
+        "marker_power_relative_uniform_local": 2.2971010089751427e-09,
+        "peak_fraction_of_pupil_power": 0.7632524878437811,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          18.0,
+          0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 3.0096213842213084e-09,
+        "marker_power_relative_uniform_local": 2.297101008974647e-09,
+        "peak_fraction_of_pupil_power": 0.7632524878437443,
+        "integrated_transmission": 0.023366113308303026
+      },
+      {
+        "eye_mm": [
+          18.0,
+          4.0,
+          4.0
+        ],
+        "pupil_power_relative_uniform_local": 3.911342838948628e-10,
+        "marker_power_relative_uniform_local": 3.294349966174615e-14,
+        "peak_fraction_of_pupil_power": 8.42255486624675e-05,
+        "integrated_transmission": 0.023366113308303026
+      }
+    ]
+  },
+  "pupil_fft_seconds": 21.345919374958612,
+  "pupil_marker_refinement_abs": 0.0030785606499322826,
+  "period_um": [
+    1.45,
+    1.6666666666666665,
+    1.8833333333333333,
+    2.0999999999999996,
+    2.3166666666666664,
+    2.533333333333333,
+    2.75,
+    2.966666666666667,
+    3.183333333333333,
+    3.3999999999999995,
+    3.6166666666666663,
+    3.833333333333333,
+    4.05
+  ],
+  "film_um": [
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.5,
+    2.0,
+    4.0,
+    8.0,
+    16.0
+  ],
+  "direct_RF_GHz": [
+    2.3148348517721655,
+    2.0139063210417842,
+    1.782217983222818,
+    1.5983383500331625,
+    1.4488534683753844,
+    1.324938369106437,
+    1.2205492854798692,
+    1.1314080455290922,
+    1.0544012152051228,
+    0.9872089809028356,
+    0.9280674290515136,
+    0.8756114439312106,
+    0.8287680333505285
+  ],
+  "standing_beat_RF_GHz": [
+    1.1574174258860828,
+    1.0069531605208921,
+    0.891108991611409,
+    0.7991691750165812,
+    0.7244267341876922,
+    0.6624691845532185,
+    0.6102746427399346,
+    0.5657040227645461,
+    0.5272006076025614,
+    0.4936044904514178,
+    0.4640337145257568,
+    0.4378057219656053,
+    0.41438401667526426
+  ],
+  "operating_point": {
+    "wavelength_nm": [
+      530,
+      625
+    ],
+    "carrier_deg": 15.0,
+    "pupil_carrier_W": 0.001,
+    "other_throughput": 0.5,
+    "slots": 26,
+    "rf_total_W": 1.0,
+    "coupling": 0.1,
+    "dry_loss_per_m": 100.0,
+    "launch_distance_mm": 6.0,
+    "beam_width_mm": 14.0
+  },
+  "ranking": [
+    {
+      "name": "Squalane",
+      "identity": "Neat squalane (2,6,10,15,19,23-hexamethyltetracosane), CAS 111-01-3, \u226599%",
+      "sources": [
+        "https://pubs.acs.org/doi/10.1021/acs.langmuir.7b00278",
+        "https://link.springer.com/article/10.1007/s10765-024-03445-w"
+      ],
+      "retention": "Low-volatility hydrocarbon comparison. Published film tests used sapphire, so glass retention is unmeasured.",
+      "distance_cases": [
+        {
+          "distance_mm": 0.1,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -53.97064523345694,
+          "beat_margin_dB_coefficient_one": -17.17032431626284,
+          "worst_direct_wet_minus_dry_dB": -4.506784360612039
+        },
+        {
+          "distance_mm": 1.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -75.84249922721006,
+          "beat_margin_dB_coefficient_one": -25.376101722670608,
+          "worst_direct_wet_minus_dry_dB": -31.57497521000958
+        },
+        {
+          "distance_mm": 3.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -138.55910611225823,
+          "beat_margin_dB_coefficient_one": -43.851493017843076,
+          "worst_direct_wet_minus_dry_dB": -92.55439754063686
+        },
+        {
+          "distance_mm": 6.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -232.63402472334036,
+          "beat_margin_dB_coefficient_one": -71.5823563727677,
+          "worst_direct_wet_minus_dry_dB": -184.0235724541271
+        }
+      ],
+      "exact_coupled_roots": [
+        {
+          "period_um": 1.45,
+          "loaded_k_relative_shift": 0.007007146757397775,
+          "loaded_attenuation_m_inv": 2133.5425280201202
+        },
+        {
+          "period_um": 2.1,
+          "loaded_k_relative_shift": 0.004806680324552781,
+          "loaded_attenuation_m_inv": 727.328343935573
+        },
+        {
+          "period_um": 4.05,
+          "loaded_k_relative_shift": 0.0024794730398112197,
+          "loaded_attenuation_m_inv": 107.66737080411072
+        }
+      ],
+      "direct_film_um": 0.02,
+      "beat_film_um": 0.02,
+      "center_period_um": 2.0999999999999996,
+      "worst_direct_margin_dB": -232.63402472334036,
+      "worst_beat_margin_dB_coefficient_one": -71.5823563727677,
+      "center_wet_pupil_nW_q05_50_95_marker_field": [
+        [
+          1.5938774801598144e-09,
+          1.0974065907442735e-07,
+          2.6874059637022877e-06
+        ],
+        [
+          1.5938783114408473e-09,
+          1.0974071008550231e-07,
+          2.6874071862333397e-06
+        ]
+      ],
+      "center_reflected_wet_boundary_only_nW_q05_50_95": [
+        1.1643554949814498e-09,
+        5.127457121277369e-08,
+        1.7971637072568497e-06
+      ],
+      "center_reflected_dry_boundary_only_nW_q05_50_95": [
+        0.0005855662970758828,
+        0.0005855666786856318,
+        0.0005855669622418391
+      ],
+      "center_dry_pupil_nW_q05_50_95_marker_field": [
+        [
+          0.00015604453100717943,
+          0.0009401104872151307,
+          0.0024835304624253236
+        ],
+        [
+          0.00015604459632708037,
+          0.0009401109287107219,
+          0.0024835316400357425
+        ]
+      ],
+      "center_beat_pupil_nW_q05_50_95_marker_field": [
+        [
+          0.002380623407517041,
+          0.0067817570213061906,
+          0.018126097070050112
+        ],
+        [
+          0.002380624582094615,
+          0.006781760265583902,
+          0.018126105898922107
+        ]
+      ],
+      "center_surface_height_nm_q05_50_95": [
+        0.00010167402714951471,
+        0.0006723618453692883,
+        0.0038918828120127085
+      ],
+      "center_bottom_pressure_Pa_q05_50_95": [
+        194.4470815172896,
+        1410.2679128185312,
+        6422.821814476599
+      ],
+      "center_local_height_per_nm_q05_50_95": [
+        0.966465800501593,
+        0.9730734126898444,
+        0.9813444550551916
+      ],
+      "center_local_height_phase_deg_range": [
+        -1.3101354926632915,
+        -0.18157899300940816
+      ],
+      "center_beat_height_nm_q05_50_95": [
+        0.1312642497543005,
+        0.22164590101350162,
+        0.3615284780032506
+      ],
+      "center_local_liquid_bulk_to_relief_amplitude_q05_50_95": [
+        0.010751554850623313,
+        0.023433479900938567,
+        0.03743914977751434
+      ],
+      "center_wet_power_attenuation_dB_per_mm_q05_50_95": [
+        4.195983299616342,
+        6.7140164835082405,
+        9.450446805748411
+      ],
+      "center_wet_efold_mm_q05_50_95": [
+        0.841864566436926,
+        1.145508900254511,
+        1.720980952245023
+      ],
+      "center_loading_fraction_q05_50_95": [
+        0.015300174665036234,
+        0.01945115936806383,
+        0.023723490401556937
+      ],
+      "max_loading_fraction": 0.8410158648114081,
+      "center_beat_surface_settle_95_us_q05_50_95": [
+        6049.028882667591,
+        15857.076837664285,
+        45739.635975793804
+      ],
+      "center_liquid_dissipation_w_q05_50_95": [
+        0.08279009614570644,
+        0.08854491092688742,
+        0.09158135433559048
+      ],
+      "worst_margin_by_film_dB": [
+        -232.63402472334036,
+        -1098.4329036037616,
+        -4954.167649583796,
+        -17593.22280917318,
+        -16495.506396038527,
+        -8099.135632968157,
+        -8089.684214482596,
+        -8089.6879254950145,
+        -8089.688455639646,
+        -8089.688455639646,
+        -8089.688455639646
+      ],
+      "metal_max_abs_log_error": 0.0006195813111844473,
+      "direct_minus_dry_center_dB_q05_50_95": [
+        -57.16369019450832,
+        -40.82550615612847,
+        -25.579777905707594
+      ],
+      "loss_integral_relative_max": 9.41371844932364e-13,
+      "boundary_relative_max": 1.072493429939976e-15
+    },
+    {
+      "name": "Water (control)",
+      "identity": "Deionized H2O near 25 \u00b0C",
+      "sources": [
+        "https://www.iapws.org/relguide/Surf-H2O.html"
+      ],
+      "retention": "Evaporative acoustic and numerical control.",
+      "distance_cases": [
+        {
+          "distance_mm": 0.1,
+          "direct_film_um": 0.05,
+          "beat_film_um": 0.2,
+          "direct_margin_dB": -52.19028702563029,
+          "beat_margin_dB_coefficient_one": -22.26591712495393,
+          "worst_direct_wet_minus_dry_dB": -4.1909589800668945
+        },
+        {
+          "distance_mm": 1.0,
+          "direct_film_um": 0.05,
+          "beat_film_um": 0.1,
+          "direct_margin_dB": -80.96560157215603,
+          "beat_margin_dB_coefficient_one": -49.047308012366145,
+          "worst_direct_wet_minus_dry_dB": -38.68066108906671
+        },
+        {
+          "distance_mm": 3.0,
+          "direct_film_um": 0.05,
+          "beat_film_um": 0.1,
+          "direct_margin_dB": -154.25011981964403,
+          "beat_margin_dB_coefficient_one": -99.28088918869719,
+          "worst_direct_wet_minus_dry_dB": -115.52260719879241
+        },
+        {
+          "distance_mm": 6.0,
+          "direct_film_um": 0.05,
+          "beat_film_um": 0.1,
+          "direct_margin_dB": -272.1188323828837,
+          "beat_margin_dB_coefficient_one": -174.63123196090922,
+          "worst_direct_wet_minus_dry_dB": -230.78555949742042
+        }
+      ],
+      "exact_coupled_roots": [
+        {
+          "period_um": 1.45,
+          "loaded_k_relative_shift": 0.016465454482258224,
+          "loaded_attenuation_m_inv": 2570.042889005365
+        },
+        {
+          "period_um": 2.1,
+          "loaded_k_relative_shift": 0.01094745643641648,
+          "loaded_attenuation_m_inv": 1678.6713386198567
+        },
+        {
+          "period_um": 4.05,
+          "loaded_k_relative_shift": 0.005624048008470384,
+          "loaded_attenuation_m_inv": 715.270259319936
+        }
+      ],
+      "direct_film_um": 0.05,
+      "beat_film_um": 0.1,
+      "center_period_um": 2.0999999999999996,
+      "worst_direct_margin_dB": -272.1188323828837,
+      "worst_beat_margin_dB_coefficient_one": -174.63123196090922,
+      "center_wet_pupil_nW_q05_50_95_marker_field": [
+        [
+          4.128504427669843e-17,
+          1.407157976582817e-12,
+          1.2034331933059402e-09
+        ],
+        [
+          4.128514157372309e-17,
+          1.4071586193713092e-12,
+          1.2034337879723727e-09
+        ]
+      ],
+      "center_reflected_wet_boundary_only_nW_q05_50_95": [
+        2.2820148788041262e-17,
+        9.047074667641382e-13,
+        5.367579121284146e-10
+      ],
+      "center_reflected_dry_boundary_only_nW_q05_50_95": [
+        0.0005855658559009078,
+        0.000585566528499936,
+        0.0005855672155719723
+      ],
+      "center_dry_pupil_nW_q05_50_95_marker_field": [
+        [
+          0.00015604453100717943,
+          0.0009401104872151307,
+          0.0024835304624253236
+        ],
+        [
+          0.00015604459632708037,
+          0.0009401109287107219,
+          0.0024835316400357425
+        ]
+      ],
+      "center_beat_pupil_nW_q05_50_95_marker_field": [
+        [
+          7.164510076123829e-11,
+          3.244284368917062e-08,
+          2.1928747368402042e-06
+        ],
+        [
+          7.164513722804576e-11,
+          3.2442858987204237e-08,
+          2.1928757255189294e-06
+        ]
+      ],
+      "center_surface_height_nm_q05_50_95": [
+        1.7426161043400494e-08,
+        3.478140416271014e-06,
+        9.466325940386416e-05
+      ],
+      "center_bottom_pressure_Pa_q05_50_95": [
+        0.08092428494374945,
+        15.598006295425115,
+        520.1665163432573
+      ],
+      "center_local_height_per_nm_q05_50_95": [
+        1.015210748903784,
+        1.033934466871858,
+        1.0614611321855414
+      ],
+      "center_local_height_phase_deg_range": [
+        -1.087260006903396,
+        -0.45447318321379293
+      ],
+      "center_beat_height_nm_q05_50_95": [
+        3.066829660389367e-05,
+        0.00065767222033796,
+        0.005361236350715367
+      ],
+      "center_local_liquid_bulk_to_relief_amplitude_q05_50_95": [
+        0.027548156424317332,
+        0.05738835697168547,
+        0.10116446342656481
+      ],
+      "center_wet_power_attenuation_dB_per_mm_q05_50_95": [
+        9.671692245784488,
+        14.403791316854779,
+        22.122868757077146
+      ],
+      "center_wet_efold_mm_q05_50_95": [
+        0.3779045416050919,
+        0.5687413682925242,
+        0.824465748376396
+      ],
+      "center_loading_fraction_q05_50_95": [
+        0.0395922803924939,
+        0.05068281715293998,
+        0.06240580283129942
+      ],
+      "max_loading_fraction": 20.156660562292263,
+      "center_beat_surface_settle_95_us_q05_50_95": [
+        0.6407011918243023,
+        1.6547716214389234,
+        4.3795466397625535
+      ],
+      "center_liquid_dissipation_w_q05_50_95": [
+        0.0917553425162109,
+        0.09431258631707476,
+        0.09622095458394908
+      ],
+      "worst_margin_by_film_dB": [
+        -321.8681347220964,
+        -272.1188323828837,
+        -593.212160726438,
+        -356460.97130019177,
+        -337528.3105126963,
+        -100940.4623583442,
+        -121697.9657896728,
+        -173137.83998167785,
+        -78126.7611661139,
+        -60261.824389385896,
+        -28783.90587161522
+      ],
+      "metal_max_abs_log_error": 0.014747421329957433,
+      "direct_minus_dry_center_dB_q05_50_95": [
+        -132.92436366876555,
+        -86.73451533830305,
+        -57.97817292859193
+      ],
+      "loss_integral_relative_max": 4.971981623805146e-07,
+      "boundary_relative_max": 1.7518337114340236e-14
+    },
+    {
+      "name": "PMX-200 2 cSt PDMS",
+      "identity": "Neat trimethylsiloxy-terminated low-molecular-weight dimethicone, Dow XIAMETER PMX-200 2 cSt grade",
+      "sources": [
+        "https://www.dow.com/documents/95/95-0/95-514-01-xiameter-pmx-200-silicone-fluid.pdf?iframe=true"
+      ],
+      "retention": "Lower viscosity comparison. Composition-dependent evaporation requires gravimetry.",
+      "distance_cases": [
+        {
+          "distance_mm": 0.1,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.1,
+          "direct_margin_dB": -54.15184701170923,
+          "beat_margin_dB_coefficient_one": -13.901990948242494,
+          "worst_direct_wet_minus_dry_dB": -5.320514952000091
+        },
+        {
+          "distance_mm": 1.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -93.59568443147033,
+          "beat_margin_dB_coefficient_one": -39.17922069718879,
+          "worst_direct_wet_minus_dry_dB": -49.33154836980381
+        },
+        {
+          "distance_mm": 3.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -193.13513509703,
+          "beat_margin_dB_coefficient_one": -91.73436319824309,
+          "worst_direct_wet_minus_dry_dB": -147.13382276445245
+        },
+        {
+          "distance_mm": 6.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -342.44437322169347,
+          "beat_margin_dB_coefficient_one": -170.56707694982455,
+          "worst_direct_wet_minus_dry_dB": -293.83730062450434
+        }
+      ],
+      "exact_coupled_roots": [
+        {
+          "period_um": 1.45,
+          "loaded_k_relative_shift": 0.006487079466733325,
+          "loaded_attenuation_m_inv": 4825.789197191656
+        },
+        {
+          "period_um": 2.1,
+          "loaded_k_relative_shift": 0.004681703941048054,
+          "loaded_attenuation_m_inv": 2214.3241072187034
+        },
+        {
+          "period_um": 4.05,
+          "loaded_k_relative_shift": 0.0025843761104800134,
+          "loaded_attenuation_m_inv": 422.4685258767079
+        }
+      ],
+      "direct_film_um": 0.02,
+      "beat_film_um": 0.02,
+      "center_period_um": 2.0999999999999996,
+      "worst_direct_margin_dB": -342.44437322169347,
+      "worst_beat_margin_dB_coefficient_one": -170.56707694982455,
+      "center_wet_pupil_nW_q05_50_95_marker_field": [
+        [
+          1.529497750226341e-17,
+          2.786144848424451e-14,
+          7.862425910772135e-10
+        ],
+        [
+          1.5295014430685067e-17,
+          2.786151569357172e-14,
+          7.862429789408738e-10
+        ]
+      ],
+      "center_reflected_wet_boundary_only_nW_q05_50_95": [
+        3.634873678510004e-17,
+        1.7771995473007294e-14,
+        5.3043039334334e-10
+      ],
+      "center_reflected_dry_boundary_only_nW_q05_50_95": [
+        0.0005855655800061816,
+        0.0005855664519952323,
+        0.0005855672244036829
+      ],
+      "center_dry_pupil_nW_q05_50_95_marker_field": [
+        [
+          0.00015604453100717943,
+          0.0009401104872151307,
+          0.0024835304624253236
+        ],
+        [
+          0.00015604459632708037,
+          0.0009401109287107219,
+          0.0024835316400357425
+        ]
+      ],
+      "center_beat_pupil_nW_q05_50_95_marker_field": [
+        [
+          4.122603863376837e-08,
+          1.6049536080695787e-05,
+          0.003831810631888503
+        ],
+        [
+          4.1226057546739237e-08,
+          1.6049544014835155e-05,
+          0.0038318123435396147
+        ]
+      ],
+      "center_surface_height_nm_q05_50_95": [
+        1.7115042802801778e-08,
+        4.061150820208119e-07,
+        6.792121974567812e-05
+      ],
+      "center_bottom_pressure_Pa_q05_50_95": [
+        0.03630662106875299,
+        0.8096847525023543,
+        96.65983672200875
+      ],
+      "center_local_height_per_nm_q05_50_95": [
+        0.983839660729544,
+        0.993483036283776,
+        1.0169796600743737
+      ],
+      "center_local_height_phase_deg_range": [
+        -1.1407837050194245,
+        -0.44319679647316224
+      ],
+      "center_beat_height_nm_q05_50_95": [
+        0.0006311296774395327,
+        0.012479108606849698,
+        0.19234074927285943
+      ],
+      "center_local_liquid_bulk_to_relief_amplitude_q05_50_95": [
+        0.011795488233437483,
+        0.026402593023891002,
+        0.044535877189643976
+      ],
+      "center_wet_power_attenuation_dB_per_mm_q05_50_95": [
+        10.052208765320644,
+        17.481839209863402,
+        22.23399086518702
+      ],
+      "center_wet_efold_mm_q05_50_95": [
+        0.37631258692278197,
+        0.47337222104178267,
+        0.7956580886437276
+      ],
+      "center_loading_fraction_q05_50_95": [
+        0.01601949716201712,
+        0.0196645858919847,
+        0.023337220525885004
+      ],
+      "max_loading_fraction": 4.038710350849629,
+      "center_beat_surface_settle_95_us_q05_50_95": [
+        498.17033783902997,
+        1305.9162848425717,
+        3766.9071099966195
+      ],
+      "center_liquid_dissipation_w_q05_50_95": [
+        0.09204341911355417,
+        0.09526627778958219,
+        0.09623687413077218
+      ],
+      "worst_margin_by_film_dB": [
+        -342.44437322169347,
+        -829.5613727573563,
+        -114535.30467068472,
+        -87143.0963145599,
+        -42425.49845811609,
+        -31078.176742352443,
+        -18010.300314032622,
+        -13771.711284789853,
+        -7238.654701151678,
+        -5912.547209581649,
+        -4346.877696979294
+      ],
+      "metal_max_abs_log_error": 0.0028474453210947104,
+      "direct_minus_dry_center_dB_q05_50_95": [
+        -133.8482115126924,
+        -105.05727468074059,
+        -60.53941554032253
+      ],
+      "loss_integral_relative_max": 0.0009578335734665168,
+      "boundary_relative_max": 5.6699558119076095e-15
+    },
+    {
+      "name": "PMX-200 5 cSt PDMS",
+      "identity": "Neat trimethylsiloxy-terminated polydimethylsiloxane, CAS 63148-62-9, Dow XIAMETER PMX-200 5 cSt grade",
+      "sources": [
+        "https://www.dow.com/ko-kr/pdp.xiameter-pmx-200-silicone-fluid-5-cst.01013131z.html",
+        "https://arxiv.org/abs/2607.05867"
+      ],
+      "retention": "Reference grade. Post-wipe retention is unmeasured.",
+      "distance_cases": [
+        {
+          "distance_mm": 0.1,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -56.117043458618014,
+          "beat_margin_dB_coefficient_one": -15.508892459538727,
+          "worst_direct_wet_minus_dry_dB": -6.666121428179059
+        },
+        {
+          "distance_mm": 1.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -104.23707880990449,
+          "beat_margin_dB_coefficient_one": -38.50570507725109,
+          "worst_direct_wet_minus_dry_dB": -54.78315814889514
+        },
+        {
+          "distance_mm": 3.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -211.17048978126223,
+          "beat_margin_dB_coefficient_one": -89.6097091864723,
+          "worst_direct_wet_minus_dry_dB": -162.8580450628789
+        },
+        {
+          "distance_mm": 6.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -373.57771310335926,
+          "beat_margin_dB_coefficient_one": -166.2657153503041,
+          "worst_direct_wet_minus_dry_dB": -324.9705079700123
+        }
+      ],
+      "exact_coupled_roots": [
+        {
+          "period_um": 1.45,
+          "loaded_k_relative_shift": 0.007694144469339914,
+          "loaded_attenuation_m_inv": 4086.9450733760327
+        },
+        {
+          "period_um": 2.1,
+          "loaded_k_relative_shift": 0.005367790494487323,
+          "loaded_attenuation_m_inv": 1449.0123860663025
+        },
+        {
+          "period_um": 4.05,
+          "loaded_k_relative_shift": 0.0028026127538451906,
+          "loaded_attenuation_m_inv": 211.8881480083567
+        }
+      ],
+      "direct_film_um": 0.02,
+      "beat_film_um": 0.02,
+      "center_period_um": 2.0999999999999996,
+      "worst_direct_margin_dB": -373.57771310335926,
+      "worst_beat_margin_dB_coefficient_one": -166.2657153503041,
+      "center_wet_pupil_nW_q05_50_95_marker_field": [
+        [
+          4.140893719959026e-18,
+          2.0360200002223384e-11,
+          5.137256101526279e-07
+        ],
+        [
+          4.1409035306728224e-18,
+          2.0360208789016982e-11,
+          5.137258717609028e-07
+        ]
+      ],
+      "center_reflected_wet_boundary_only_nW_q05_50_95": [
+        2.5689785809552345e-17,
+        1.2762117806937458e-11,
+        3.560117271237057e-07
+      ],
+      "center_reflected_dry_boundary_only_nW_q05_50_95": [
+        0.0005855659199507661,
+        0.000585566593737219,
+        0.0005855670320636847
+      ],
+      "center_dry_pupil_nW_q05_50_95_marker_field": [
+        [
+          0.00015604453100717943,
+          0.0009401104872151307,
+          0.0024835304624253236
+        ],
+        [
+          0.00015604459632708037,
+          0.0009401109287107219,
+          0.0024835316400357425
+        ]
+      ],
+      "center_beat_pupil_nW_q05_50_95_marker_field": [
+        [
+          9.973337305497116e-06,
+          0.001656317340969112,
+          0.026771352217957473
+        ],
+        [
+          9.973341635255807e-06,
+          0.0016563180779504668,
+          0.026771364595431522
+        ]
+      ],
+      "center_surface_height_nm_q05_50_95": [
+        1.4547982419680056e-08,
+        1.0681144294596052e-05,
+        0.0017743949096241116
+      ],
+      "center_bottom_pressure_Pa_q05_50_95": [
+        0.03283988738257808,
+        20.36208102700746,
+        2627.912219866759
+      ],
+      "center_local_height_per_nm_q05_50_95": [
+        0.9782828945648314,
+        0.9825038483712042,
+        0.9971283862318645
+      ],
+      "center_local_height_phase_deg_range": [
+        -1.2721088611577298,
+        -0.29647999811354164
+      ],
+      "center_beat_height_nm_q05_50_95": [
+        0.009203208531975685,
+        0.12502702206977112,
+        0.5026295472518194
+      ],
+      "center_local_liquid_bulk_to_relief_amplitude_q05_50_95": [
+        0.011320700897095894,
+        0.025196690792184222,
+        0.042126732862404044
+      ],
+      "center_wet_power_attenuation_dB_per_mm_q05_50_95": [
+        5.308565542631508,
+        12.72079629459602,
+        22.413445235662355
+      ],
+      "center_wet_efold_mm_q05_50_95": [
+        0.3733356505346105,
+        0.6392290588116263,
+        1.406182082164601
+      ],
+      "center_loading_fraction_q05_50_95": [
+        0.0172363399065978,
+        0.021848519762750457,
+        0.025977521671128583
+      ],
+      "max_loading_fraction": 2.6999629573672825,
+      "center_beat_surface_settle_95_us_q05_50_95": [
+        1237.7916445884864,
+        3244.7782277083015,
+        9359.541892679657
+      ],
+      "center_liquid_dissipation_w_q05_50_95": [
+        0.08593817583752054,
+        0.09360770941188373,
+        0.0962666434946539
+      ],
+      "worst_margin_by_film_dB": [
+        -373.57771310335926,
+        -1264.5036251318916,
+        -47438.52064408047,
+        -52395.18633516662,
+        -24567.82678341446,
+        -16638.15665312051,
+        -10618.552036708366,
+        -7896.517005635376,
+        -4885.581778352366,
+        -4885.668191927257,
+        -4885.668191927257
+      ],
+      "metal_max_abs_log_error": 0.0023378505393338855,
+      "direct_minus_dry_center_dB_q05_50_95": [
+        -135.24498191589092,
+        -76.73089323474791,
+        -32.102093046735206
+      ],
+      "loss_integral_relative_max": 2.3989591020426934e-08,
+      "boundary_relative_max": 5.11087583566673e-15
+    },
+    {
+      "name": "[EMIM][MeSO4]",
+      "identity": "Neat 1-ethyl-3-methylimidazolium methylsulfate, CAS 516474-01-4, dry",
+      "sources": [
+        "https://trc.nist.gov/ThermoML/10.1021/je500093z.html"
+      ],
+      "retention": "Nonvolatile ionic comparison. Moisture uptake, loss and glass compatibility require measurement.",
+      "distance_cases": [
+        {
+          "distance_mm": 0.1,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -56.66876663304059,
+          "beat_margin_dB_coefficient_one": -16.983158410909216,
+          "worst_direct_wet_minus_dry_dB": -8.681284006581228
+        },
+        {
+          "distance_mm": 1.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -124.36179975389129,
+          "beat_margin_dB_coefficient_one": -38.247243002506956,
+          "worst_direct_wet_minus_dry_dB": -79.52316086567905
+        },
+        {
+          "distance_mm": 3.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -282.733255653204,
+          "beat_margin_dB_coefficient_one": -85.50491527599993,
+          "worst_direct_wet_minus_dry_dB": -237.4090042827855
+        },
+        {
+          "distance_mm": 6.0,
+          "direct_film_um": 0.02,
+          "beat_film_um": 0.02,
+          "direct_margin_dB": -520.290501628497,
+          "beat_margin_dB_coefficient_one": -156.39140711921965,
+          "worst_direct_wet_minus_dry_dB": -474.23789780284807
+        }
+      ],
+      "exact_coupled_roots": [
+        {
+          "period_um": 1.45,
+          "loaded_k_relative_shift": 0.01119267628837295,
+          "loaded_attenuation_m_inv": 5772.422252827719
+        },
+        {
+          "period_um": 2.1,
+          "loaded_k_relative_shift": 0.007705238208639775,
+          "loaded_attenuation_m_inv": 1969.081728104562
+        },
+        {
+          "period_um": 4.05,
+          "loaded_k_relative_shift": 0.003985281868901458,
+          "loaded_attenuation_m_inv": 287.5371879973997
+        }
+      ],
+      "direct_film_um": 0.02,
+      "beat_film_um": 0.02,
+      "center_period_um": 2.0999999999999996,
+      "worst_direct_margin_dB": -520.290501628497,
+      "worst_beat_margin_dB_coefficient_one": -156.39140711921965,
+      "center_wet_pupil_nW_q05_50_95_marker_field": [
+        [
+          2.94787179998368e-19,
+          1.5354042045732172e-13,
+          8.47808133964536e-10
+        ],
+        [
+          2.947878800352387e-19,
+          1.5354048759099113e-13,
+          8.478085582407725e-10
+        ]
+      ],
+      "center_reflected_wet_boundary_only_nW_q05_50_95": [
+        1.523237107257412e-19,
+        7.823980557917391e-14,
+        1.8218754765056099e-09
+      ],
+      "center_reflected_dry_boundary_only_nW_q05_50_95": [
+        0.0005855659791652235,
+        0.0005855665420976957,
+        0.0005855679416846964
+      ],
+      "center_dry_pupil_nW_q05_50_95_marker_field": [
+        [
+          0.00015604453100717943,
+          0.0009401104872151307,
+          0.0024835304624253236
+        ],
+        [
+          0.00015604459632708037,
+          0.0009401109287107219,
+          0.0024835316400357425
+        ]
+      ],
+      "center_beat_pupil_nW_q05_50_95_marker_field": [
+        [
+          5.09999443376971e-06,
+          0.0002927330100776073,
+          0.0036248322020130124
+        ],
+        [
+          5.09999676687718e-06,
+          0.0002927331529462739,
+          0.0036248340006634515
+        ]
+      ],
+      "center_surface_height_nm_q05_50_95": [
+        1.1407667438342708e-09,
+        8.290125271223489e-07,
+        9.998966140939532e-05
+      ],
+      "center_bottom_pressure_Pa_q05_50_95": [
+        0.006826496029430659,
+        3.662523842157685,
+        316.18927951501274
+      ],
+      "center_local_height_per_nm_q05_50_95": [
+        0.9616082336930439,
+        0.9700156702514354,
+        0.9798871898067727
+      ],
+      "center_local_height_phase_deg_range": [
+        -1.4768379022159028,
+        -0.2682375589311819
+      ],
+      "center_beat_height_nm_q05_50_95": [
+        0.005671727373406038,
+        0.04390052664580002,
+        0.1500770971114023
+      ],
+      "center_local_liquid_bulk_to_relief_amplitude_q05_50_95": [
+        0.010301581541541018,
+        0.021454359080777426,
+        0.037290739987608366
+      ],
+      "center_wet_power_attenuation_dB_per_mm_q05_50_95": [
+        10.002358259044117,
+        16.3997299893652,
+        25.970625333091203
+      ],
+      "center_wet_efold_mm_q05_50_95": [
+        0.3236620149158741,
+        0.5030097286053922,
+        0.8108465688260956
+      ],
+      "center_loading_fraction_q05_50_95": [
+        0.02460499953163147,
+        0.03122898771214655,
+        0.03797547250614551
+      ],
+      "max_loading_fraction": 1.4926762363942536,
+      "center_beat_surface_settle_95_us_q05_50_95": [
+        12738.019001147566,
+        33391.76419533791,
+        96318.32868820695
+      ],
+      "center_liquid_dissipation_w_q05_50_95": [
+        0.09189153431154465,
+        0.09496990271394608,
+        0.09676337985084126
+      ],
+      "worst_margin_by_film_dB": [
+        -520.290501628497,
+        -1780.9646932847809,
+        -5172.614275026565,
+        -34339.11969540921,
+        -29409.020612083237,
+        -18230.08343409072,
+        -18282.088501835813,
+        -18282.17756613386,
+        -18282.171204398288,
+        -18282.171204398288,
+        -18282.171204398288
+      ],
+      "metal_max_abs_log_error": 0.0013527143037208589,
+      "direct_minus_dry_center_dB_q05_50_95": [
+        -156.19699976954382,
+        -98.73510114909143,
+        -60.407313852607466
+      ],
+      "loss_integral_relative_max": 7.499938862229703e-13,
+      "boundary_relative_max": 1.1617193228156418e-15
+    }
+  ]
+}

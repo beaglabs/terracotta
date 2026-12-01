@@ -1,0 +1,252 @@
+{
+  "coil": [
+    {
+      "center_mT": 10.0,
+      "resistance_ohm_per_coil": 0.8105309046261667,
+      "current_A": 1.8535482903936273,
+      "copper_W": 5.56938684469293,
+      "winding_mass_g": 211.1150263212341,
+      "axial_field_mT": [
+        7.332374743190965,
+        10.002495702601353
+      ],
+      "maximum_direction_tilt_deg": 8.57040083206385
+    },
+    {
+      "center_mT": 20.0,
+      "resistance_ohm_per_coil": 0.8105309046261667,
+      "current_A": 3.7070965807872547,
+      "copper_W": 22.27754737877172,
+      "winding_mass_g": 211.1150263212341,
+      "axial_field_mT": [
+        14.66474948638193,
+        20.004991405202706
+      ],
+      "maximum_direction_tilt_deg": 8.57040083206385
+    },
+    {
+      "center_mT": 30.0,
+      "resistance_ohm_per_coil": 0.8105309046261667,
+      "current_A": 5.560644871180882,
+      "copper_W": 50.12448160223637,
+      "winding_mass_g": 211.1150263212341,
+      "axial_field_mT": [
+        21.997124229572897,
+        30.007487107804057
+      ],
+      "maximum_direction_tilt_deg": 8.57040083206385
+    },
+    {
+      "center_mT": 50.0,
+      "resistance_ohm_per_coil": 0.8105309046261667,
+      "current_A": 9.267741451968138,
+      "copper_W": 139.2346711173233,
+      "winding_mass_g": 211.1150263212341,
+      "axial_field_mT": [
+        36.66187371595483,
+        50.012478513006776
+      ],
+      "maximum_direction_tilt_deg": 8.570400832063848
+    },
+    {
+      "center_mT": 100.0,
+      "resistance_ohm_per_coil": 0.8105309046261667,
+      "current_A": 18.535482903936277,
+      "copper_W": 556.9386844692932,
+      "winding_mass_g": 211.1150263212341,
+      "axial_field_mT": [
+        73.32374743190967,
+        100.02495702601355
+      ],
+      "maximum_direction_tilt_deg": 8.570400832063848
+    }
+  ],
+  "electric_3kT": {
+    "1": {
+      "E_rms_V_m": 1094661.3386781453,
+      "ideal_voltage_rms_over_40mm": 43786.45354712581
+    },
+    "0.25": {
+      "E_rms_V_m": 4378645.354712581,
+      "ideal_voltage_rms_over_40mm": 175145.81418850325
+    },
+    "0.1": {
+      "E_rms_V_m": 10946613.386781452,
+      "ideal_voltage_rms_over_40mm": 437864.5354712581
+    }
+  },
+  "pair": {
+    "M120-PDMS5": [
+      {
+        "mT": 10.0,
+        "period_nm": 214.59544388185384,
+        "conditional_peak_nm": 599.5796702058994,
+        "well_depth_kT": 1.0354194753518697,
+        "rms_nm": 24.018602732178312,
+        "state": "local minimum"
+      },
+      {
+        "mT": 20.0,
+        "period_nm": 202.75925730777257,
+        "conditional_peak_nm": 566.5093649179165,
+        "well_depth_kT": 4.264039096990345,
+        "rms_nm": 11.521426818249296,
+        "state": "local minimum"
+      },
+      {
+        "mT": 30.0,
+        "period_nm": 196.85039370078675,
+        "conditional_peak_nm": 549.9999999999981,
+        "well_depth_kT": 8.629713132585202,
+        "rms_nm": 7.986279816830026,
+        "state": "local minimum"
+      },
+      {
+        "mT": 50.0,
+        "period_nm": 191.3014744356083,
+        "conditional_peak_nm": 534.4963195730894,
+        "well_depth_kT": 16.713171484231395,
+        "rms_nm": 5.661794156615469,
+        "state": "local minimum"
+      },
+      {
+        "mT": 100.0,
+        "period_nm": 187.23128068963504,
+        "conditional_peak_nm": 523.1241982468401,
+        "well_depth_kT": 27.121914146569093,
+        "rms_nm": 4.3997244245777845,
+        "state": "local minimum"
+      }
+    ],
+    "M150-PDMS100": [
+      {
+        "mT": 10.0,
+        "period_nm": 213.76696653644183,
+        "conditional_peak_nm": 599.8301081012556,
+        "well_depth_kT": 4.649180683318412,
+        "rms_nm": 11.314080878331687,
+        "state": "local minimum"
+      },
+      {
+        "mT": 20.0,
+        "period_nm": 201.92217578012367,
+        "conditional_peak_nm": 566.5936252390269,
+        "well_depth_kT": 19.16027765725987,
+        "rms_nm": 5.424572098923504,
+        "state": "local minimum"
+      },
+      {
+        "mT": 30.0,
+        "period_nm": 196.00855317619914,
+        "conditional_peak_nm": 550.0000002124146,
+        "well_depth_kT": 38.79300945976869,
+        "rms_nm": 3.7591262733560917,
+        "state": "local minimum"
+      },
+      {
+        "mT": 50.0,
+        "period_nm": 190.45484217335357,
+        "conditional_peak_nm": 534.4162871384301,
+        "well_depth_kT": 75.1610976251744,
+        "rms_nm": 2.6642763988872162,
+        "state": "local minimum"
+      },
+      {
+        "mT": 100.0,
+        "period_nm": 186.3809148046178,
+        "conditional_peak_nm": 522.9848469417574,
+        "well_depth_kT": 122.00909139820372,
+        "rms_nm": 2.0699491482934294,
+        "state": "local minimum"
+      }
+    ],
+    "M140-PHENYL": [
+      {
+        "mT": 10.0,
+        "period_nm": 206.2422063443206,
+        "conditional_peak_nm": 602.2272425254162,
+        "well_depth_kT": 2.7384954526594756,
+        "rms_nm": 14.493221465931343,
+        "state": "local minimum"
+      },
+      {
+        "mT": 20.0,
+        "period_nm": 194.31534207066548,
+        "conditional_peak_nm": 567.4007988463432,
+        "well_depth_kT": 11.365492205044122,
+        "rms_nm": 6.916571766584121,
+        "state": "local minimum"
+      },
+      {
+        "mT": 30.0,
+        "period_nm": 188.35616414647862,
+        "conditional_peak_nm": 549.9999993077175,
+        "well_depth_kT": 23.10070439715254,
+        "rms_nm": 4.7807624799951824,
+        "state": "local minimum"
+      },
+      {
+        "mT": 50.0,
+        "period_nm": 182.75647007542895,
+        "conditional_peak_nm": 533.6488926202525,
+        "well_depth_kT": 44.93246054314677,
+        "rms_nm": 3.3796239788845965,
+        "state": "local minimum"
+      },
+      {
+        "mT": 100.0,
+        "period_nm": 178.64663375699917,
+        "conditional_peak_nm": 521.6481705704375,
+        "well_depth_kT": 73.16091752869247,
+        "rms_nm": 2.620453149246007,
+        "state": "local minimum"
+      }
+    ],
+    "M140-EG": [
+      {
+        "mT": 10.0,
+        "period_nm": 209.86230001900577,
+        "conditional_peak_nm": 601.0456272544324,
+        "well_depth_kT": 2.6051146296004197,
+        "rms_nm": 14.982761382720394,
+        "state": "local minimum"
+      },
+      {
+        "mT": 20.0,
+        "period_nm": 197.9758282303268,
+        "conditional_peak_nm": 567.0027720516559,
+        "well_depth_kT": 10.774647771958362,
+        "rms_nm": 7.166563339667502,
+        "state": "local minimum"
+      },
+      {
+        "mT": 30.0,
+        "period_nm": 192.03910615128962,
+        "conditional_peak_nm": 550.0000000172934,
+        "well_depth_kT": 21.857990697003746,
+        "rms_nm": 4.959823346183444,
+        "state": "local minimum"
+      },
+      {
+        "mT": 50.0,
+        "period_nm": 186.46210504550842,
+        "conditional_peak_nm": 534.0274688503359,
+        "well_depth_kT": 42.43356870393556,
+        "rms_nm": 3.5106694703611177,
+        "state": "local minimum"
+      },
+      {
+        "mT": 100.0,
+        "period_nm": 182.37000839664472,
+        "conditional_peak_nm": 522.3077040479903,
+        "well_depth_kT": 68.988593116623,
+        "rms_nm": 2.7247602114005876,
+        "state": "local minimum"
+      }
+    ]
+  },
+  "extreme_temperature_kT_ratio": [
+    0.9161495891329866,
+    1.0670803286936106
+  ]
+}

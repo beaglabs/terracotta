@@ -1,0 +1,22 @@
+{
+  "backend": "MLX Metal",
+  "cases": 16384,
+  "seconds": 0.6868413749616593,
+  "differential_thickness_fraction": 0.002,
+  "stats": {
+    "s": {
+      "max_blue_transmission": 6.84055478927803e-08,
+      "min_green_transmission": 0.7331000566482544,
+      "min_red_transmission": 0.9385322332382202,
+      "max_energy_error": 8.52346420288086e-06,
+      "max_CPU_error": 1.4248183212717258e-05
+    },
+    "p": {
+      "max_blue_transmission": 3.028626736067963e-07,
+      "min_green_transmission": 0.7316504716873169,
+      "min_red_transmission": 0.9457430839538574,
+      "max_energy_error": 6.794929504394531e-06,
+      "max_CPU_error": 1.3428241203539137e-05
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "required_projected_order_change": 0.0058066666666666674,
+  "molecules": {
+    "polar": {
+      "smiles": "CC(C)CCOc1ccc(-c2ccc(C#N)c(F)c2)cc1F",
+      "MW": 301.3359999999996,
+      "isolated_dipole_D": 6.038751784972847,
+      "isolated_100fs_displacement_A": NaN
+    },
+    "writer": {
+      "smiles": "CC(C)COc1ccc(/N=N/c2ccc(C#N)c(F)c2)cc1",
+      "MW": 297.3329999999997,
+      "isolated_dipole_D": 6.9271400637424065,
+      "isolated_100fs_displacement_A": NaN
+    },
+    "cooperative": {
+      "smiles": "CC(C)CCOc1ccc(-c2c(F)c(F)c(I)c(F)c2F)cc1",
+      "MW": 438.2019999999997,
+      "isolated_dipole_D": 2.3698773576826735,
+      "isolated_100fs_displacement_A": NaN
+    },
+    "diluent": {
+      "smiles": "CC(C)COc1ccc(-c2ccc(OCC(C)C)c(F)c2)cc1",
+      "MW": 316.41599999999954,
+      "isolated_dipole_D": 1.9563129756146913,
+      "isolated_100fs_displacement_A": NaN
+    },
+    "interface": {
+      "smiles": "OCCOc1ccc(-c2ccc(OCCC(C)C)cc2)cc1",
+      "MW": 300.3979999999995,
+      "isolated_dipole_D": 2.00864028986084,
+      "isolated_100fs_displacement_A": NaN
+    }
+  },
+  "recipes_wt_percent": {
+    "cooperative": {
+      "polar": 58,
+      "writer": 3,
+      "cooperative": 8,
+      "diluent": 30.5,
+      "interface": 0.5
+    },
+    "direct": {
+      "polar": 60,
+      "writer": 4,
+      "cooperative": 0,
+      "diluent": 35.5,
+      "interface": 0.5
+    }
+  },
+  "lossless_fixed_matrix_by_writer_nm": {
+    "405": {
+      "lossless_film_photopic": 0.8923476967698427,
+      "filter_green_red": [
+        0.97,
+        0.97
+      ],
+      "fixed_matrix_balanced_opd_nm": 8.744730239754547
+    },
+    "450": {
+      "lossless_film_photopic": 0.8871354818364838,
+      "filter_green_red": [
+        0.97,
+        0.97
+      ],
+      "fixed_matrix_balanced_opd_nm": 8.72911763891876
+    },
+    "488": {
+      "lossless_film_photopic": 0.8647393140283356,
+      "filter_green_red": [
+        0.9699999999859383,
+        0.97
+      ],
+      "fixed_matrix_balanced_opd_nm": 8.708226878065993
+    }
+  }
+}

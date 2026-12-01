@@ -1,0 +1,3945 @@
+{
+  "fixed_archived_control_matrix": true,
+  "wipe_sensitivity": {
+    "nominal_thickness_um": 10,
+    "assumed_viscosity_Pa_s": [
+      0.02,
+      0.12
+    ],
+    "assumed_surface_tension_N_m": 0.03,
+    "thickness_defect_wavelength_mm": [
+      0.25,
+      0.5,
+      1.0,
+      3.0
+    ],
+    "small_defect_capillary_time_s": [
+      [
+        0.005012686647795086,
+        0.030076119886770517
+      ],
+      [
+        0.08020298636472138,
+        0.48121791818832826
+      ],
+      [
+        1.2832477818355421,
+        7.699486691013252
+      ],
+      [
+        103.9430703286789,
+        623.6584219720734
+      ]
+    ],
+    "vertical_drainage_15mm_time_s": [
+      917.7445916801353,
+      5506.467550080812
+    ],
+    "slowest_thickness_diffusion_time_s": [
+      0.10132118364233778,
+      10.13211836423378
+    ],
+    "stearic_acid_0p05wt_inventory_if_all_surface_molecules_nm2": 10.584471245781778,
+    "assumed_molecular_area_nm2_for_monolayer": [
+      0.25,
+      0.6
+    ],
+    "missing": "No microscopic contact-line, preferential adsorption, miscibility, or repeat-wipe recovery data on untreated glass."
+  },
+  "target": {
+    "full_contrast_OPD_nm": 5.44,
+    "effective_bulk_index_modulation": 0.000544,
+    "period_um": [
+      0.95,
+      2.94
+    ],
+    "write_to_saturation": 0.3634562990063901
+  },
+  "reference_dissection": [
+    {
+      "pitch_um": 0.95,
+      "stages": [
+        {
+          "bulk_field": 0.9222186295906466,
+          "optic_torque": 0.9081184628714773,
+          "name": "closed_cell",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6028508747047002,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 1.0,
+          "relative_phase_deg": -1.447671996471674e-16
+        },
+        {
+          "bulk_field": 0.9450726423299739,
+          "optic_torque": 0.919077326708436,
+          "name": "air_glass_dielectric_boundaries_only",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6028508747047002,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 1.0120676588848405,
+          "relative_phase_deg": 3.9253079367163086e-16
+        },
+        {
+          "bulk_field": 0.9450726423299739,
+          "optic_torque": 0.7212060939115532,
+          "name": "air_glass_anchoring_only",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6028508747047002,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 0.7941762263384605,
+          "relative_phase_deg": 6.106697995671171e-16
+        },
+        {
+          "bulk_field": 0.9450726423299739,
+          "optic_torque": 0.7212060939115532,
+          "name": "exposed_zero_bias_hybrid",
+          "effective_bias_V_um": 0.0,
+          "space_charge_V_um": 0.15331433646259296,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 0.2019713436346745,
+          "relative_phase_deg": 98.29182702921119
+        },
+        {
+          "bulk_field": 0.9450726423299739,
+          "optic_torque": 0.7212060939115532,
+          "name": "exposed_zero_bias_wiped",
+          "effective_bias_V_um": 0.0,
+          "space_charge_V_um": 0.15331433646259296,
+          "coherent_axis_factor": 0.6,
+          "paired_amplitude_gain": 0.12118280618080471,
+          "relative_phase_deg": 98.29182702921119
+        }
+      ]
+    },
+    {
+      "pitch_um": 1.87,
+      "stages": [
+        {
+          "bulk_field": 0.8946303976218107,
+          "optic_torque": 0.8664471867514385,
+          "name": "closed_cell",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6700054891629712,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 1.0,
+          "relative_phase_deg": 2.7617382053387395e-16
+        },
+        {
+          "bulk_field": 0.9387774143875427,
+          "optic_torque": 0.888279989608551,
+          "name": "air_glass_dielectric_boundaries_only",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6700054891629712,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 1.0251980769179598,
+          "relative_phase_deg": 8.172310150529458e-17
+        },
+        {
+          "bulk_field": 0.9387774143875427,
+          "optic_torque": 0.7146931377245778,
+          "name": "air_glass_anchoring_only",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6700054891629712,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 0.8248548193735493,
+          "relative_phase_deg": -2.868473224576934e-16
+        },
+        {
+          "bulk_field": 0.9387774143875427,
+          "optic_torque": 0.7146931377245778,
+          "name": "exposed_zero_bias_hybrid",
+          "effective_bias_V_um": 0.0,
+          "space_charge_V_um": 0.08397829317176166,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 0.10338706318963202,
+          "relative_phase_deg": 95.40987135324501
+        },
+        {
+          "bulk_field": 0.9387774143875427,
+          "optic_torque": 0.7146931377245778,
+          "name": "exposed_zero_bias_wiped",
+          "effective_bias_V_um": 0.0,
+          "space_charge_V_um": 0.08397829317176166,
+          "coherent_axis_factor": 0.6,
+          "paired_amplitude_gain": 0.06203223791377921,
+          "relative_phase_deg": 95.40987135324501
+        }
+      ]
+    },
+    {
+      "pitch_um": 2.94,
+      "stages": [
+        {
+          "bulk_field": 0.8623158759027683,
+          "optic_torque": 0.8178676889736618,
+          "name": "closed_cell",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6873390895058433,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 1.0,
+          "relative_phase_deg": -3.133728608991272e-16
+        },
+        {
+          "bulk_field": 0.9314261716570984,
+          "optic_torque": 0.8522693937697357,
+          "name": "air_glass_dielectric_boundaries_only",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6873390895058433,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 1.0420626774475519,
+          "relative_phase_deg": -1.4402251145301825e-16
+        },
+        {
+          "bulk_field": 0.9314261716570984,
+          "optic_torque": 0.7057363505608918,
+          "name": "air_glass_anchoring_only",
+          "effective_bias_V_um": 2.0,
+          "space_charge_V_um": 0.6873390895058433,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 0.8628979480122474,
+          "relative_phase_deg": -2.8515756963231546e-16
+        },
+        {
+          "bulk_field": 0.9314261716570984,
+          "optic_torque": 0.7057363505608918,
+          "name": "exposed_zero_bias_hybrid",
+          "effective_bias_V_um": 0.0,
+          "space_charge_V_um": 0.05429428528711362,
+          "coherent_axis_factor": 1.0,
+          "paired_amplitude_gain": 0.06816202959841061,
+          "relative_phase_deg": 93.6319442863612
+        },
+        {
+          "bulk_field": 0.9314261716570984,
+          "optic_torque": 0.7057363505608918,
+          "name": "exposed_zero_bias_wiped",
+          "effective_bias_V_um": 0.0,
+          "space_charge_V_um": 0.05429428528711362,
+          "coherent_axis_factor": 0.6,
+          "paired_amplitude_gain": 0.04089721775904637,
+          "relative_phase_deg": 93.6319442863612
+        }
+      ]
+    }
+  ],
+  "open_surface_charge_transport": [
+    {
+      "assumed_D_m2_s": 1e-11,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.0,
+      "mean_photocharge_vs_blocking_upper_surface": 1.0
+    },
+    {
+      "assumed_D_m2_s": 1e-11,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 1e-06,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9999001880548044
+    },
+    {
+      "assumed_D_m2_s": 1e-11,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.0001,
+      "mean_photocharge_vs_blocking_upper_surface": 0.994889137432714
+    },
+    {
+      "assumed_D_m2_s": 1e-11,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.01,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9897362099570596
+    },
+    {
+      "assumed_D_m2_s": 1e-10,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.0,
+      "mean_photocharge_vs_blocking_upper_surface": 1.0
+    },
+    {
+      "assumed_D_m2_s": 1e-10,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 1e-06,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9998997417458971
+    },
+    {
+      "assumed_D_m2_s": 1e-10,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.0001,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9923205824675225
+    },
+    {
+      "assumed_D_m2_s": 1e-10,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.01,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9685316691030138
+    },
+    {
+      "assumed_D_m2_s": 1e-09,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.0,
+      "mean_photocharge_vs_blocking_upper_surface": 1.0
+    },
+    {
+      "assumed_D_m2_s": 1e-09,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 1e-06,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9999001964739208
+    },
+    {
+      "assumed_D_m2_s": 1e-09,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.0001,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9909012852764951
+    },
+    {
+      "assumed_D_m2_s": 1e-09,
+      "assumed_bulk_recombination_time_ms": 0.9600000000000001,
+      "air_boundary_recombination_velocity_m_s": 0.01,
+      "mean_photocharge_vs_blocking_upper_surface": 0.9074744755543581
+    }
+  ],
+  "liquid_phase_evidence": {
+    "assumed_house_temperature_range_C": [
+      15,
+      35
+    ],
+    "ternary_parent_Cry_SmC_C": 6.4,
+    "ternary_parent_SmC_SmA_C": 48.1,
+    "binary_parent_Cry_SmC_C": 14.8,
+    "binary_parent_SmC_SmA_C": 55.6,
+    "parent_thermal_margin_C": {
+      "ternary": [
+        8.6,
+        13.1
+      ],
+      "binary": [
+        0.2,
+        20.6
+      ]
+    },
+    "source": "https://doi.org/10.1080/15421406.2022.2031773",
+    "doped_open_film_liquidity_and_rewipe": "unmeasured"
+  },
+  "formulations": [
+    {
+      "id": "FLEX-REF",
+      "composition": {
+        "8PP6": 44.95,
+        "8PP8": 22.475,
+        "8PP10": 22.475,
+        "(S)-3T-2MB": 10,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "ternary",
+      "tnf": 0.1,
+      "tau_ms": 0.96,
+      "measured": "1400 cm^-1 writing-beam coupling and 960 \u00b5s in biased aligned cell at 2 V/\u00b5m. No independent open-film OPD.",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/ekitou/2022/0/2022_PC15/_pdf/-char/ja",
+        "https://doi.org/10.1080/02678292.2024.2431810"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                0.5753076435481642,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                2.4221699146630478,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                7.444295548306344,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                0.5753076435481642,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                2.4221699146630478,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                7.444295548306344,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                0.5753076435481642,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                2.4221699146630478,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                7.444295548306344,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "FLEX-TNF02",
+      "composition": {
+        "8PP6": 44.99,
+        "8PP8": 22.495,
+        "8PP10": 22.495,
+        "(S)-3T-2MB": 10,
+        "TNF": 0.02
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "ternary",
+      "tnf": 0.02,
+      "tau_ms": 0.96,
+      "measured": "Matched proposed trap-dilution control. No measured phase or recording response for this recipe.",
+      "sources": [
+        "https://doi.org/10.1021/acsaom.6c00272"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0011408282386528193,
+              "marker_nW": 0.00012978184462378756,
+              "field_nW": 0.05228486749482493,
+              "relative_absolute_field_rms": 0.9978466932482808,
+              "total_in_field_nW": 0.04185768516147009,
+              "unwanted_to_intended": 0.000419507598187402,
+              "ghost_nW_in_marker_aperture": 1.0092679428495212e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.006799887650253858,
+              "marker_nW": 0.0017566892976515589,
+              "field_nW": 0.3977628349756109,
+              "relative_absolute_field_rms": 0.9895343088421573,
+              "total_in_field_nW": 0.3383870094377873,
+              "unwanted_to_intended": 7.262503199487909e-06,
+              "ghost_nW_in_marker_aperture": 9.422628075419994e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 29.60669083817522
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0008675811347074712,
+              "marker_nW": 8.909602974982277e-05,
+              "field_nW": 0.03533852174329966,
+              "relative_absolute_field_rms": 0.99849481004128,
+              "total_in_field_nW": 0.028374109190615695,
+              "unwanted_to_intended": 0.00034048554897295923,
+              "ghost_nW_in_marker_aperture": 7.064461797204405e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.004877572485568091,
+              "marker_nW": 0.0011534604156129655,
+              "field_nW": 0.2562250729285855,
+              "relative_absolute_field_rms": 0.9933299704480997,
+              "total_in_field_nW": 0.21869586567498558,
+              "unwanted_to_intended": 9.621794580440611e-06,
+              "ghost_nW_in_marker_aperture": 6.169353693269046e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 33.95040426995789
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001140720233944143,
+              "marker_nW": 0.00014295422219009216,
+              "field_nW": 0.05227991757190296,
+              "relative_absolute_field_rms": 0.9978468970718244,
+              "total_in_field_nW": 0.04186691729544861,
+              "unwanted_to_intended": 0.00041962002302491937,
+              "ghost_nW_in_marker_aperture": 1.0947318764975194e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.006799243890015552,
+              "marker_nW": 0.0018219629383448884,
+              "field_nW": 0.39772517790082806,
+              "relative_absolute_field_rms": 0.9895352995837664,
+              "total_in_field_nW": 0.33842041627113034,
+              "unwanted_to_intended": 7.261656895963292e-06,
+              "ghost_nW_in_marker_aperture": 9.62811303767018e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 29.608092402834846
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0008674989989007347,
+              "marker_nW": 9.690533406418735e-05,
+              "field_nW": 0.03533517616804602,
+              "relative_absolute_field_rms": 0.9984949525310243,
+              "total_in_field_nW": 0.028379249544111876,
+              "unwanted_to_intended": 0.00034070397397784166,
+              "ghost_nW_in_marker_aperture": 7.441864343031563e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.00487711071510681,
+              "marker_nW": 0.001178461867106817,
+              "field_nW": 0.2562008155422533,
+              "relative_absolute_field_rms": 0.9933306019035677,
+              "total_in_field_nW": 0.21870027368744688,
+              "unwanted_to_intended": 9.621155353151111e-06,
+              "ghost_nW_in_marker_aperture": 6.224819426456659e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 33.952011463651935
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.10185603439095581,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.0980175042423574e-36,
+                6.0524178308562e-36,
+                0.5753076435481642,
+                3.1595615902517373e-18
+              ],
+              [
+                4.8308035560468015e-05,
+                0.00016445304533134155,
+                2.4221699146630478,
+                0.01748728832273161
+              ],
+              [
+                0.004449856940047854,
+                0.014833607118916733,
+                7.444295548306344,
+                0.17334895830030334
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                5.3000322342030254e-36,
+                1.1300238454612938e-35,
+                0.5753076435481642,
+                4.065362831653343e-18
+              ],
+              [
+                0.00018119024951367943,
+                0.00025918745060416127,
+                2.4221699146630478,
+                0.0206165848771273
+              ],
+              [
+                0.00672469418324174,
+                0.019419558364265933,
+                7.444295548306344,
+                0.19150637014170074
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.229301412465103e-35,
+                3.0979320632975576e-35,
+                0.5753076435481642,
+                6.878469017855657e-18
+              ],
+              [
+                0.0010243007992755718,
+                0.000682639856784832,
+                2.4221699146630478,
+                0.032559744570214336
+              ],
+              [
+                0.13183773092385065,
+                0.2189376188125435,
+                7.444295548306344,
+                0.5782228647018228
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "FLEX-TNF05",
+      "composition": {
+        "8PP6": 44.975,
+        "8PP8": 22.4875,
+        "8PP10": 22.4875,
+        "(S)-3T-2MB": 10,
+        "TNF": 0.05
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "ternary",
+      "tnf": 0.05,
+      "tau_ms": 0.96,
+      "measured": "Matched proposed trap-dilution control.",
+      "sources": [
+        "https://doi.org/10.1021/acsaom.6c00272"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012178915447902828,
+              "marker_nW": 0.0001460658907886368,
+              "field_nW": 0.060730165271285545,
+              "relative_absolute_field_rms": 0.9975363298282155,
+              "total_in_field_nW": 0.04851109271050168,
+              "unwanted_to_intended": 0.00047407783024668937,
+              "ghost_nW_in_marker_aperture": 1.1325055149739123e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.009212973655593303,
+              "marker_nW": 0.0027189198989055635,
+              "field_nW": 0.6031698387054651,
+              "relative_absolute_field_rms": 0.9840517386889934,
+              "total_in_field_nW": 0.5124812778025912,
+              "unwanted_to_intended": 6.085749629185736e-06,
+              "ghost_nW_in_marker_aperture": 1.4575078576111541e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.654688541009914
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.000930060530174988,
+              "marker_nW": 0.00010027512699379097,
+              "field_nW": 0.040817152369777385,
+              "relative_absolute_field_rms": 0.998286011117447,
+              "total_in_field_nW": 0.032712047212804345,
+              "unwanted_to_intended": 0.00037751286931609875,
+              "ghost_nW_in_marker_aperture": 7.903963197744333e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0066231223858997075,
+              "marker_nW": 0.0017852710099632173,
+              "field_nW": 0.38692128429483635,
+              "relative_absolute_field_rms": 0.9898621629540837,
+              "total_in_field_nW": 0.3299379418486929,
+              "unwanted_to_intended": 8.04028455164666e-06,
+              "ghost_nW_in_marker_aperture": 9.539455993969444e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.79022471084015
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.00121777624432962,
+              "marker_nW": 0.00016258477130036848,
+              "field_nW": 0.06072441581353793,
+              "relative_absolute_field_rms": 0.997536563011448,
+              "total_in_field_nW": 0.04852304316946098,
+              "unwanted_to_intended": 0.0004741308666264893,
+              "ghost_nW_in_marker_aperture": 1.2457343341141911e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.009212101443236866,
+              "marker_nW": 0.00285494102029157,
+              "field_nW": 0.603112735305495,
+              "relative_absolute_field_rms": 0.9840532482923058,
+              "total_in_field_nW": 0.5125690428371024,
+              "unwanted_to_intended": 6.084776588010883e-06,
+              "ghost_nW_in_marker_aperture": 1.5059410267089611e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.65604503839758
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009299724793070299,
+              "marker_nW": 0.00011021242559496557,
+              "field_nW": 0.04081328812057047,
+              "relative_absolute_field_rms": 0.9982861733674583,
+              "total_in_field_nW": 0.03271890608597578,
+              "unwanted_to_intended": 0.00037767348674035204,
+              "ghost_nW_in_marker_aperture": 8.460829821572768e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.006622495360416218,
+              "marker_nW": 0.001846601297120223,
+              "field_nW": 0.386884653615512,
+              "relative_absolute_field_rms": 0.9898631226760818,
+              "total_in_field_nW": 0.3299682079647212,
+              "unwanted_to_intended": 8.039334938641155e-06,
+              "ghost_nW_in_marker_aperture": 9.733122428745511e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.79177698226364
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09837533094679092,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1435372811523823e-36,
+                8.720278525708842e-36,
+                0.5753076435481642,
+                4.027643857242561e-18
+              ],
+              [
+                5.397124336373878e-05,
+                0.0003355662498394401,
+                2.4221699146630478,
+                0.02401773433903759
+              ],
+              [
+                0.006918979410909175,
+                0.023098938446299008,
+                7.444295548306344,
+                0.18243453938714643
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.22385637272805e-36,
+                1.5317783001287924e-35,
+                0.5753076435481642,
+                5.088916829025951e-18
+              ],
+              [
+                0.00034805457983403017,
+                0.0005788452630675345,
+                2.4221699146630478,
+                0.028802944729850597
+              ],
+              [
+                0.01571774342003802,
+                0.0346599243555895,
+                7.444295548306344,
+                0.22773581578926969
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                1.4260983161832403e-34,
+                1.3520514892408435e-34,
+                0.5753076435481642,
+                1.4137744890363664e-17
+              ],
+              [
+                0.004370822984137583,
+                0.004078729323803446,
+                2.4221699146630478,
+                0.07932004348213761
+              ],
+              [
+                0.13294764957686503,
+                0.22389786939292355,
+                7.444295548306344,
+                0.5857544629061096
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "FLEX-TNF20",
+      "composition": {
+        "8PP6": 44.9,
+        "8PP8": 22.45,
+        "8PP10": 22.45,
+        "(S)-3T-2MB": 10,
+        "TNF": 0.2
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "ternary",
+      "tnf": 0.2,
+      "tau_ms": 0.96,
+      "measured": "Matched proposed trap-enrichment control. Dissolved active fraction and green/red absorption unmeasured.",
+      "sources": [
+        "https://doi.org/10.1039/C4FD00068D"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012593848998082584,
+              "marker_nW": 0.00015538200261005464,
+              "field_nW": 0.06586305784152839,
+              "relative_absolute_field_rms": 0.9973511848637975,
+              "total_in_field_nW": 0.052540775852505356,
+              "unwanted_to_intended": 0.0005114651604480267,
+              "ghost_nW_in_marker_aperture": 1.2035954456753348e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010932248068263546,
+              "marker_nW": 0.003527364853627763,
+              "field_nW": 0.7729920505798558,
+              "relative_absolute_field_rms": 0.9795080669809665,
+              "total_in_field_nW": 0.6560862523474132,
+              "unwanted_to_intended": 5.4396471793942774e-06,
+              "ghost_nW_in_marker_aperture": 1.89044217993392e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.17868739249152
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009638621178143346,
+              "marker_nW": 0.00010667069471283373,
+              "field_nW": 0.044128679370961564,
+              "relative_absolute_field_rms": 0.9981621502127976,
+              "total_in_field_nW": 0.03532521585153607,
+              "unwanted_to_intended": 0.0004037341822383579,
+              "ghost_nW_in_marker_aperture": 8.387848969462033e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.007870135408747595,
+              "marker_nW": 0.002316104353526421,
+              "field_nW": 0.4944837683564707,
+              "relative_absolute_field_rms": 0.9869963920849101,
+              "total_in_field_nW": 0.42130833197186474,
+              "unwanted_to_intended": 7.16970800719391e-06,
+              "ghost_nW_in_marker_aperture": 1.2369885596831252e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.21013493136108
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012592656710808006,
+              "marker_nW": 0.00017395226132679904,
+              "field_nW": 0.06585682244160836,
+              "relative_absolute_field_rms": 0.9973514355571294,
+              "total_in_field_nW": 0.05255439716092352,
+              "unwanted_to_intended": 0.0005114840704214148,
+              "ghost_nW_in_marker_aperture": 1.3335395064656124e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010931213088450546,
+              "marker_nW": 0.0037365095646060133,
+              "field_nW": 0.7729188697458733,
+              "relative_absolute_field_rms": 0.9795100064506245,
+              "total_in_field_nW": 0.6562336233880082,
+              "unwanted_to_intended": 5.4386198298141585e-06,
+              "ghost_nW_in_marker_aperture": 1.9687270352479745e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.18002135624312
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009637708668760429,
+              "marker_nW": 0.00011791818203647708,
+              "field_nW": 0.044124501612246354,
+              "relative_absolute_field_rms": 0.9981623241833022,
+              "total_in_field_nW": 0.03533313820051793,
+              "unwanted_to_intended": 0.00040386271462592967,
+              "ghost_nW_in_marker_aperture": 9.053058826542129e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007869390325819394,
+              "marker_nW": 0.002416807688727285,
+              "field_nW": 0.4944369545053903,
+              "relative_absolute_field_rms": 0.9869976230483,
+              "total_in_field_nW": 0.4213693719877017,
+              "unwanted_to_intended": 7.168601561992535e-06,
+              "ghost_nW_in_marker_aperture": 1.272125067197368e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.21165974164923
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09663497922494768,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1660666319994318e-36,
+                9.74894062872628e-36,
+                0.5753076435481642,
+                4.489710763751114e-18
+              ],
+              [
+                5.800436057669106e-05,
+                0.00045269106747652493,
+                2.4221699146630478,
+                0.029957614711706108
+              ],
+              [
+                0.008675323270427422,
+                0.05556151171302822,
+                7.444295548306344,
+                0.31316197368642695
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.622715706628245e-36,
+                1.8945026510207074e-35,
+                0.5753076435481642,
+                5.524181441263169e-18
+              ],
+              [
+                0.00036199824862882346,
+                0.000936896210587671,
+                2.4221699146630478,
+                0.03900485486842698
+              ],
+              [
+                0.03854567263045531,
+                0.08545515606651126,
+                7.444295548306344,
+                0.41367294759782974
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.491610706997916e-34,
+                7.248264168731096e-34,
+                0.5753076435481642,
+                3.182490214353954e-17
+              ],
+              [
+                0.017371265774187857,
+                0.0143583000551904,
+                2.4221699146630478,
+                0.14641576870103806
+              ],
+              [
+                0.533882854434751,
+                0.48528916542388467,
+                7.444295548306344,
+                0.8554576465786625
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "FLEX-CHIRAL8",
+      "composition": {
+        "8PP6": 44.95,
+        "8PP8": 22.475,
+        "8PP10": 22.475,
+        "(S)-3T-2MB": 8,
+        "3T-B": 2,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "ternary",
+      "tnf": 0.1,
+      "tau_ms": 0.96,
+      "measured": "Published chiral/achiral terthiophene series. Assembly and conversion of this particular open film are unmeasured.",
+      "sources": [
+        "https://doi.org/10.1080/15421406.2022.2031773"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                0.5753076435481642,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                2.4221699146630478,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                7.444295548306344,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                0.5753076435481642,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                2.4221699146630478,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                7.444295548306344,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                0.5753076435481642,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                2.4221699146630478,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                7.444295548306344,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "QUATER-OC4",
+      "composition": {
+        "8PP8": 47.95,
+        "8PP10": 47.95,
+        "4T-2OC": 4,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "binary",
+      "tnf": 0.1,
+      "tau_ms": 2.1,
+      "measured": "Published 10 \u00b5m 488 nm biased cell, \u22481200 cm^-1 coupling and \u22482.1 ms (figure). Precipitation/absorbance limits at higher loads. The Methods identify 8PP8/8PP10; a phase-figure caption instead names 8PP6/8PP8, so phase provenance needs confirmation.",
+      "sources": [
+        "https://doi.org/10.1021/acsaom.6c00272"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                1.258485470261609,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                5.298496688325416,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                16.284396511920125,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                1.258485470261609,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                5.298496688325416,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                16.284396511920125,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                1.258485470261609,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                5.298496688325416,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                16.284396511920125,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "FLEX-BINARY",
+      "composition": {
+        "8PP8": 44.95,
+        "8PP10": 44.95,
+        "(S)-3T-2MB": 10.0,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "binary",
+      "tnf": 0.1,
+      "tau_ms": 8.0,
+      "measured": "Published biased cell, >800 cm^-1 and 8 ms. Host comparison for the ternary eutectic.",
+      "sources": [
+        "https://doi.org/10.1063/1.4791672"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                4.794230362901367,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                20.184749288858733,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                62.0357962358862,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                4.794230362901367,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                20.184749288858733,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                62.0357962358862,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                4.794230362901367,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                20.184749288858733,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                62.0357962358862,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "BAME10",
+      "composition": {
+        "8PP8": 44.95,
+        "8PP10": 44.95,
+        "3T-BAME": 10,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "binary",
+      "tnf": 0.1,
+      "tau_ms": 3.0,
+      "measured": "Published 10 wt% biased-cell composition with gain above 1000 cm^-1 reported in its series. The 3 ms entry is a sensitivity input, not a measured value for this exact recipe.",
+      "sources": [
+        "https://doi.org/10.1021/acsaom.4c00434"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                1.7978363860880129,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                7.569280983322024,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                23.26342358845732,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                1.7978363860880129,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                7.569280983322024,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                23.26342358845732,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                1.7978363860880129,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                7.569280983322024,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                23.26342358845732,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "QUATER-MB4",
+      "composition": {
+        "8PP8": 47.95,
+        "8PP10": 47.95,
+        "4T-2MB": 4.0,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "binary",
+      "tnf": 0.1,
+      "tau_ms": 1.75,
+      "measured": "Published ~1.75 ms at 488 nm in the biased cell concentration series. Crystal traces reported at 6 wt%; open phase unmeasured. Methods specify 8PP8/8PP10; phase-figure caption differs.",
+      "sources": [
+        "https://doi.org/10.1021/acsaom.6c00272"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                1.0487378918846741,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                4.415413906937847,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                13.570330426600105,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                1.0487378918846741,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                4.415413906937847,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                13.570330426600105,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                1.0487378918846741,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                4.415413906937847,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                13.570330426600105,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "E7-QUATER-02",
+      "composition": {
+        "5CB": 49.929,
+        "7CB": 24.475,
+        "8OCB": 15.664,
+        "5CT": 7.832,
+        "4T-2OC": 2,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "E7",
+      "tnf": 0.1,
+      "tau_ms": 2.1,
+      "measured": "Proposed phase-range host substitution. Chiral smectic amplification is not credited to E7. The model only gives a transfer requirement.",
+      "sources": [
+        "https://doi.org/10.1021/acsaom.6c00272",
+        "https://www.mdpi.com/1996-1944/17/14/3385"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 7.78325778935213e-05,
+              "marker_nW": 9.511248942701855e-06,
+              "field_nW": 0.00400453456182863,
+              "relative_absolute_field_rms": 0.9998384251492833,
+              "total_in_field_nW": 0.003196017137730528,
+              "unwanted_to_intended": 0.0004980530406710888,
+              "ghost_nW_in_marker_aperture": 7.369451552091306e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0006443275455968907,
+              "marker_nW": 0.00020136682155103363,
+              "field_nW": 0.04431537743952952,
+              "relative_absolute_field_rms": 0.9988259726732504,
+              "total_in_field_nW": 0.03762790033109126,
+              "unwanted_to_intended": 5.65940197535329e-06,
+              "ghost_nW_in_marker_aperture": 1.0792688948056649e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 113.34941746911218
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 5.9524564084792325e-05,
+              "marker_nW": 6.52953054576644e-06,
+              "field_nW": 0.0026859367327218536,
+              "relative_absolute_field_rms": 0.9998878066470774,
+              "total_in_field_nW": 0.0021509727801346436,
+              "unwanted_to_intended": 0.00039426892144265967,
+              "ghost_nW_in_marker_aperture": 5.138268664314263e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0004636223438267542,
+              "marker_nW": 0.00013221954388145185,
+              "field_nW": 0.028376712711843156,
+              "relative_absolute_field_rms": 0.9992546435519197,
+              "total_in_field_nW": 0.024185085215993957,
+              "unwanted_to_intended": 7.466012261870339e-06,
+              "ghost_nW_in_marker_aperture": 7.062721696687202e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 129.613992436804
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 7.782520931282134e-05,
+              "marker_nW": 1.0627132253146223e-05,
+              "field_nW": 0.004004155443766918,
+              "relative_absolute_field_rms": 0.9998384404456597,
+              "total_in_field_nW": 0.003196832001304474,
+              "unwanted_to_intended": 0.000498083743451454,
+              "ghost_nW_in_marker_aperture": 8.145274268297067e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.0006442665456964775,
+              "marker_nW": 0.0002126265050947548,
+              "field_nW": 0.04431118200569623,
+              "relative_absolute_field_rms": 0.9988260838194115,
+              "total_in_field_nW": 0.03763561707607938,
+              "unwanted_to_intended": 5.658391537395788e-06,
+              "ghost_nW_in_marker_aperture": 1.1207494072760438e-10,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 113.35478336898079
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 5.951892876387705e-05,
+              "marker_nW": 7.203885169379836e-06,
+              "field_nW": 0.0026856824492059333,
+              "relative_absolute_field_rms": 0.9998878172685876,
+              "total_in_field_nW": 0.002151444681430304,
+              "unwanted_to_intended": 0.0003944084518320396,
+              "ghost_nW_in_marker_aperture": 5.530464641620708e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.00046357845168366245,
+              "marker_nW": 0.00013752871856876917,
+              "field_nW": 0.02837402622630469,
+              "relative_absolute_field_rms": 0.9992547141161169,
+              "total_in_field_nW": 0.02418811745759807,
+              "unwanted_to_intended": 7.464957725682064e-06,
+              "ghost_nW_in_marker_aperture": 7.242509398290777e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 129.62012829281915
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.3888603848784574,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                7.240500673363328e-38,
+                5.888016680291757e-37,
+                1.258485470261609,
+                1.0891777240808283e-18
+              ],
+              [
+                3.5361490768964434e-06,
+                2.576210214493317e-05,
+                5.298496688325416,
+                0.007031220965310055
+              ],
+              [
+                0.0005011165241812335,
+                0.002445720488377293,
+                16.284396511920125,
+                0.06537494997405412
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                4.136449033040945e-37,
+                1.031502339220108e-36,
+                1.258485470261609,
+                1.3400290297103717e-18
+              ],
+              [
+                2.234348661533051e-05,
+                5.373680616479386e-05,
+                5.298496688325416,
+                0.009183831638435579
+              ],
+              [
+                0.0018466301218671125,
+                0.0046780138823182,
+                16.284396511920125,
+                0.083443840132784
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                2.685992463137309e-35,
+                1.9073905587338592e-35,
+                1.258485470261609,
+                5.433167930282293e-18
+              ],
+              [
+                0.00045904003644556496,
+                0.000559847051150404,
+                5.298496688325416,
+                0.02863515821263599
+              ],
+              [
+                0.01207109564952081,
+                0.015341088843346532,
+                16.284396511920125,
+                0.1541417649108897
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "E7-AZO1",
+      "composition": {
+        "E7": 99,
+        "Vapaavuori et al. iodotetrafluoroazobenzene dye 1": 1
+      },
+      "basis": "mol% (E7 host counted by component moles at 51/25/16/8 wt% 5CB/7CB/8OCB/5CT)",
+      "mechanism": "photo-orientation",
+      "host": "E7",
+      "tnf": 0,
+      "tau_ms": 100,
+      "measured": "Proposed E7 transfer of 5CB:dye 1 experiment. Bias-free cell optical response was measured at 30\u201340 \u00b5m pitches with rubbed alignment; millisecond dynamics and host transfer are unmeasured.",
+      "sources": [
+        "https://doi.org/10.1039/C7RA06397K"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0005812027017097952,
+              "marker_nW": 3.5518920870147004e-05,
+              "field_nW": 0.013645852528316857,
+              "relative_absolute_field_rms": 0.9993885959824227,
+              "total_in_field_nW": 0.010993021374382858,
+              "unwanted_to_intended": 0.003084776877848303,
+              "ghost_nW_in_marker_aperture": 1.2137919972690778e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0008286994305909101,
+              "marker_nW": 0.00017205653631717873,
+              "field_nW": 0.04047666851091569,
+              "relative_absolute_field_rms": 0.9989473788003564,
+              "total_in_field_nW": 0.034454431932834644,
+              "unwanted_to_intended": 1.0074640270919124e-05,
+              "ghost_nW_in_marker_aperture": 6.006174989240452e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 41.47975549797129
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.00037925207385798587,
+              "marker_nW": 2.43839563207147e-05,
+              "field_nW": 0.009614818431811636,
+              "relative_absolute_field_rms": 0.9995579459812216,
+              "total_in_field_nW": 0.007751160911697339,
+              "unwanted_to_intended": 0.0039292755792591115,
+              "ghost_nW_in_marker_aperture": 1.0973863427987476e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0005918409218585461,
+              "marker_nW": 0.00011297410655068786,
+              "field_nW": 0.026242354562436294,
+              "relative_absolute_field_rms": 0.9993265739549155,
+              "total_in_field_nW": 0.022399652976357595,
+              "unwanted_to_intended": 1.3701801838126563e-05,
+              "ghost_nW_in_marker_aperture": 3.94273897658858e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 51.3494761989785
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0005811476779766593,
+              "marker_nW": 3.6003567235367164e-05,
+              "field_nW": 0.013644560645559693,
+              "relative_absolute_field_rms": 0.9993886538653364,
+              "total_in_field_nW": 0.010992499730201208,
+              "unwanted_to_intended": 0.0030874758131925976,
+              "ghost_nW_in_marker_aperture": 2.6219985255299335e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.0008286209758001894,
+              "marker_nW": 0.00017603486542644504,
+              "field_nW": 0.04047283649605588,
+              "relative_absolute_field_rms": 0.9989474784540597,
+              "total_in_field_nW": 0.034455164923774206,
+              "unwanted_to_intended": 1.007347278746095e-05,
+              "ghost_nW_in_marker_aperture": 5.674625045550937e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 41.481719127063975
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.00037921616923319553,
+              "marker_nW": 2.4405978760153723e-05,
+              "field_nW": 0.009613908175884527,
+              "relative_absolute_field_rms": 0.9995579878314146,
+              "total_in_field_nW": 0.007750478350107216,
+              "unwanted_to_intended": 0.0039327512476180675,
+              "ghost_nW_in_marker_aperture": 2.3154534700659123e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.0005917848909817888,
+              "marker_nW": 0.00011386091990147627,
+              "field_nW": 0.026239870141253327,
+              "relative_absolute_field_rms": 0.9993266377096077,
+              "total_in_field_nW": 0.022398430025881166,
+              "unwanted_to_intended": 1.3701252876180846e-05,
+              "ghost_nW_in_marker_aperture": 3.6777142396281085e-13,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 51.35190705529111
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": null,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                8.469009840982719e-06,
+                1.3257890746753579e-05,
+                100.0,
+                0.004324932116567944
+              ],
+              [
+                0.0001265862442908042,
+                0.0001974549528648419,
+                100.0,
+                0.01671600401601705
+              ],
+              [
+                0.0007497704943858832,
+                0.0011735345797573482,
+                100.0,
+                0.040693777571438994
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                8.469009840982719e-06,
+                1.3257890746753579e-05,
+                100.0,
+                0.004324932116567944
+              ],
+              [
+                0.0001265862442908042,
+                0.0001974549528648419,
+                100.0,
+                0.01671600401601705
+              ],
+              [
+                0.0007497704943858832,
+                0.0011735345797573482,
+                100.0,
+                0.040693777571438994
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                8.469009840982719e-06,
+                1.3257890746753579e-05,
+                100.0,
+                0.004324932116567944
+              ],
+              [
+                0.0001265862442908042,
+                0.0001974549528648419,
+                100.0,
+                0.01671600401601705
+              ],
+              [
+                0.0007497704943858832,
+                0.0011735345797573482,
+                100.0,
+                0.040693777571438994
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "FLEX-AIR05",
+      "composition": {
+        "8PP6": 44.925,
+        "8PP8": 22.4625,
+        "8PP10": 22.4625,
+        "(S)-3T-2MB": 10,
+        "TNF": 0.1,
+        "stearic acid": 0.05
+      },
+      "basis": "wt%",
+      "mechanism": "flexoelectric",
+      "host": "ternary",
+      "tnf": 0.1,
+      "tau_ms": 0.96,
+      "measured": "Proposed reversible anchoring diagnostic. Aqueous-interface precedent cannot establish air-side anchoring, phase compatibility, residue or wipe recovery.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6913396/"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                0.5753076435481642,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                2.4221699146630478,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                7.444295548306344,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                0.5753076435481642,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                2.4221699146630478,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                7.444295548306344,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                0.5753076435481642,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                2.4221699146630478,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                7.444295548306344,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "SCE8-REF",
+      "composition": {
+        "SCE8 commercial blend": 97.9,
+        "CDH (Sasaki et al. carbazole hydrazone)": 2,
+        "TNF": 0.1
+      },
+      "basis": "wt%",
+      "mechanism": "ferroelectric",
+      "host": "SCE8",
+      "tnf": 0.1,
+      "tau_ms": 30,
+      "measured": "Published biased cell with ~30 ms response; SCE8 is a commercial reference, proprietary host composition.",
+      "sources": [
+        "https://doi.org/10.1021/jp0134493"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0012453212397294808,
+              "marker_nW": 0.00015217998303600105,
+              "field_nW": 0.06407255214546762,
+              "relative_absolute_field_rms": 0.9974154857528975,
+              "total_in_field_nW": 0.05113627354956709,
+              "unwanted_to_intended": 0.0004980530456905885,
+              "ghost_nW_in_marker_aperture": 1.1791122483249524e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.010309240136914428,
+              "marker_nW": 0.0032218691235068836,
+              "field_nW": 0.7090458956899364,
+              "relative_absolute_field_rms": 0.9812196364993561,
+              "total_in_field_nW": 0.602046279135956,
+              "unwanted_to_intended": 5.659403160153672e-06,
+              "ghost_nW_in_marker_aperture": 1.726830231688985e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.33735444199268
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523930205376039,
+              "marker_nW": 0.00010447248869984029,
+              "field_nW": 0.042974987169246685,
+              "relative_absolute_field_rms": 0.9982051105747742,
+              "total_in_field_nW": 0.03441556404970973,
+              "unwanted_to_intended": 0.00039426892540568906,
+              "ghost_nW_in_marker_aperture": 8.22122986281726e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0074179571787611346,
+              "marker_nW": 0.002115512688111089,
+              "field_nW": 0.45402731356405723,
+              "relative_absolute_field_rms": 0.9880751456648149,
+              "total_in_field_nW": 0.38696128396353124,
+              "unwanted_to_intended": 7.466013794008857e-06,
+              "ghost_nW_in_marker_aperture": 1.1300354714699019e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40349819118125
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.001245203342439525,
+              "marker_nW": 0.00017003411599141014,
+              "field_nW": 0.06406648625663999,
+              "relative_absolute_field_rms": 0.9974157303653548,
+              "total_in_field_nW": 0.051149311366862384,
+              "unwanted_to_intended": 0.0004980837484692319,
+              "ghost_nW_in_marker_aperture": 1.3032438829256942e-11,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.010308264138620023,
+              "marker_nW": 0.0034020240576737217,
+              "field_nW": 0.7089787687757438,
+              "relative_absolute_field_rms": 0.981221414058809,
+              "total_in_field_nW": 0.6021697470771161,
+              "unwanted_to_intended": 5.658392721541136e-06,
+              "ghost_nW_in_marker_aperture": 1.7931990516415981e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 28.338695916956286
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0009523028554038718,
+              "marker_nW": 0.00011526216267013048,
+              "field_nW": 0.0429709186330969,
+              "relative_absolute_field_rms": 0.9982052804802335,
+              "total_in_field_nW": 0.03442311447051461,
+              "unwanted_to_intended": 0.0003944084557952908,
+              "ghost_nW_in_marker_aperture": 8.848743426576801e-12,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.007417254904532724,
+              "marker_nW": 0.002200459481678859,
+              "field_nW": 0.4539843298124489,
+              "relative_absolute_field_rms": 0.9880762745302288,
+              "total_in_field_nW": 0.38700979984281564,
+              "unwanted_to_intended": 7.464959257149516e-06,
+              "ghost_nW_in_marker_aperture": 1.1588015037264785e-09,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 32.40503215518116
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": 0.09721509646554348,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                1.1584801077381249e-36,
+                9.420826688466756e-36,
+                17.978363860880133,
+                4.356710896323313e-18
+              ],
+              [
+                5.6578385212590056e-05,
+                0.0004121936332991083,
+                75.69280983322024,
+                0.02812488386124022
+              ],
+              [
+                0.00801786404475688,
+                0.039131518811433265,
+                232.63423588457323,
+                0.26149979989621647
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                6.61831845286556e-36,
+                1.650403742752185e-35,
+                17.978363860880133,
+                5.360116118841487e-18
+              ],
+              [
+                0.0003574957851620648,
+                0.000859788894303222,
+                75.69280983322024,
+                0.036735326553742315
+              ],
+              [
+                0.02954607602625905,
+                0.07484814808548211,
+                232.63423588457323,
+                0.333775360531136
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                4.297587941019727e-34,
+                3.051824893974195e-34,
+                17.978363860880133,
+                2.173267172112917e-17
+              ],
+              [
+                0.00734464026704682,
+                0.008957552059365178,
+                75.69280983322024,
+                0.11454063285054396
+              ],
+              [
+                0.19313729665706444,
+                0.24545663746382934,
+                232.63423588457323,
+                0.6165670596435588
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    },
+    {
+      "id": "AZ-D",
+      "composition": {
+        "DIO": 96,
+        "C3-Azo": 4
+      },
+      "basis": "wt%",
+      "mechanism": "polar-switch",
+      "host": "DIO",
+      "tnf": 0,
+      "tau_ms": 1000,
+      "measured": "Registered polar amplification comparator. Photo-induced change at 60 \u00b0C, weak at 45 \u00b0C, seconds recovery, onset crystallization near 40 \u00b0C. No room-temperature optical credit.",
+      "sources": [
+        "https://doi.org/10.1002/anie.4556976"
+      ],
+      "unbiased_nominal_frame": [
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 1e+150
+        },
+        {
+          "viewer": 0,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 367
+            },
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 1e+150
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            0.0,
+            0.0,
+            14.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 1e+150
+        },
+        {
+          "viewer": 1,
+          "pupil_xyz_mm": [
+            4.0,
+            4.0,
+            18.0
+          ],
+          "colors": [
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 364
+            },
+            {
+              "available_min_feature_to_target": 0.0,
+              "marker_nW": 0.0,
+              "field_nW": 0.0,
+              "relative_absolute_field_rms": 1.0,
+              "total_in_field_nW": 0.0,
+              "unwanted_to_intended": 0.0,
+              "ghost_nW_in_marker_aperture": 0.0,
+              "desired_pairs_recorded": 13,
+              "wrong_pairs_in_zone": 51
+            }
+          ],
+          "required_total_gain_multiplier": 1e+150
+        }
+      ],
+      "required_cell_read_index_calibration_for_nominal_worst_pupil": null,
+      "uncertainty": {
+        "quantity_order": [
+          "weakest_green_relative_power",
+          "weakest_red_relative_power",
+          "slowest_desired_amplitude_pole_ms",
+          "peak_recorded_single_fringe_nm"
+        ],
+        "scenarios": [
+          {
+            "uniform_bias_V_um": 0.0,
+            "percentiles": [
+              [
+                0.0,
+                0.0,
+                599.278795362671,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                2523.093661107341,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                7754.474529485775,
+                0.0
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 0.2,
+            "percentiles": [
+              [
+                0.0,
+                0.0,
+                599.278795362671,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                2523.093661107341,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                7754.474529485775,
+                0.0
+              ]
+            ]
+          },
+          {
+            "uniform_bias_V_um": 2.0,
+            "percentiles": [
+              [
+                0.0,
+                0.0,
+                599.278795362671,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                2523.093661107341,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                7754.474529485775,
+                0.0
+              ]
+            ]
+          }
+        ],
+        "unresolved_lower_bound": 0.0
+      }
+    }
+  ],
+  "isolation": {
+    "required_stray_pW": 5.815165377228587,
+    "baseline_raw_488_pupil_mW": 0.18718247899547122,
+    "max_unfiltered_bypass_fraction": 3.1066825316322916e-08,
+    "component_stack_cases": [
+      {
+        "ideal_total_spectral_OD": 6,
+        "read_throughput": 0.93,
+        "assigned_geometric_rejection_dB": 0,
+        "analyzer_write_transmission": 1.0,
+        "assumed_unfiltered_bypass_fraction": 0.0,
+        "residual_write_pW": 187.18247899547123,
+        "margin_to_target_dB": -15.0770312453861,
+        "throughput_OPD_multiplier": 1.0369516947304251
+      },
+      {
+        "ideal_total_spectral_OD": 12,
+        "read_throughput": 0.8649000000000001,
+        "assigned_geometric_rejection_dB": 0,
+        "analyzer_write_transmission": 1.0,
+        "assumed_unfiltered_bypass_fraction": 1e-07,
+        "residual_write_pW": 18.71843508202612,
+        "margin_to_target_dB": -5.077074674617147,
+        "throughput_OPD_multiplier": 1.075268817204301
+      },
+      {
+        "ideal_total_spectral_OD": 12,
+        "read_throughput": 0.8649000000000001,
+        "assigned_geometric_rejection_dB": 0,
+        "analyzer_write_transmission": 1.0,
+        "assumed_unfiltered_bypass_fraction": 1e-08,
+        "residual_write_pW": 1.8720119724337079,
+        "margin_to_target_dB": 4.922534481845272,
+        "throughput_OPD_multiplier": 1.075268817204301
+      },
+      {
+        "ideal_total_spectral_OD": 6,
+        "read_throughput": 0.93,
+        "assigned_geometric_rejection_dB": 20,
+        "analyzer_write_transmission": 1.0,
+        "assumed_unfiltered_bypass_fraction": 1e-08,
+        "residual_write_pW": 3.743649579909425,
+        "margin_to_target_dB": 1.9126687979740853,
+        "throughput_OPD_multiplier": 1.0369516947304251
+      },
+      {
+        "ideal_total_spectral_OD": 6,
+        "read_throughput": 0.93,
+        "assigned_geometric_rejection_dB": 0,
+        "analyzer_write_transmission": 0.0051,
+        "assumed_unfiltered_bypass_fraction": 1e-08,
+        "residual_write_pW": 2.8264554328316156,
+        "margin_to_target_dB": 3.1331992816822036,
+        "throughput_OPD_multiplier": 1.0369516947304251
+      },
+      {
+        "ideal_total_spectral_OD": 0,
+        "read_throughput": 1.0,
+        "assigned_geometric_rejection_dB": 20,
+        "analyzer_write_transmission": 0.0051,
+        "assumed_unfiltered_bypass_fraction": 1e-08,
+        "residual_write_pW": 9548.17825355899,
+        "margin_to_target_dB": -32.15358448069797,
+        "throughput_OPD_multiplier": 1.0
+      }
+    ],
+    "wavelength_cases": [
+      {
+        "wavelength_nm": 405,
+        "assumed_write_index": 1.68,
+        "held_matrix": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.0
+          ],
+          "direct_writing_fraction": 0.45056224182541676,
+          "minimum_depth_power_overlap": 0.6209177111868203,
+          "max_lateral_K_drift_cycles_m": 0.0,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9820324911699808,
+            0.6250374426513414
+          ]
+        },
+        "best_common_tilt_with_at_least_90pct_depth_overlap": {
+          "common_sine_vector_shift": [
+            0.05000000000000002,
+            -0.06
+          ],
+          "direct_writing_fraction": 0.1896764352818105,
+          "minimum_depth_power_overlap": 0.9080349708099495,
+          "max_lateral_K_drift_cycles_m": 1.1641532182693481e-10,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9035083179366513,
+            0.9340690596258645
+          ]
+        },
+        "nominal_required_rejection_dB": 75.63795137658875,
+        "nearest_read_line_separation_nm": 125,
+        "example_catalog_notch_bandwidth_nm": 9,
+        "relative_action_needed_at_equal_pump_if_488_just_passes": 1.2690623973316406
+      },
+      {
+        "wavelength_nm": 450,
+        "assumed_write_index": 1.66,
+        "held_matrix": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.0
+          ],
+          "direct_writing_fraction": 0.4215779263602456,
+          "minimum_depth_power_overlap": 0.8721370916444763,
+          "max_lateral_K_drift_cycles_m": 0.0,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9955307564956816,
+            0.8742445077227969
+          ]
+        },
+        "best_common_tilt_with_at_least_90pct_depth_overlap": {
+          "common_sine_vector_shift": [
+            0.020000000000000018,
+            0.19000000000000006
+          ],
+          "direct_writing_fraction": 7.667413039139996e-06,
+          "minimum_depth_power_overlap": 0.9051845717189472,
+          "max_lateral_K_drift_cycles_m": 5.820766091346741e-11,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9029592820831202,
+            0.9017099244261029
+          ]
+        },
+        "nominal_required_rejection_dB": 75.3491820697086,
+        "nearest_read_line_separation_nm": 80,
+        "example_catalog_notch_bandwidth_nm": null,
+        "relative_action_needed_at_equal_pump_if_488_just_passes": 1.0707981726350095
+      },
+      {
+        "wavelength_nm": 488,
+        "assumed_write_index": 1.65,
+        "held_matrix": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.0
+          ],
+          "direct_writing_fraction": 0.3959704534270396,
+          "minimum_depth_power_overlap": 0.9875662952191887,
+          "max_lateral_K_drift_cycles_m": 0.0,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9991098934724304,
+            0.9876525110241684
+          ]
+        },
+        "best_common_tilt_with_at_least_90pct_depth_overlap": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.22000000000000008
+          ],
+          "direct_writing_fraction": 2.421587560520732e-07,
+          "minimum_depth_power_overlap": 0.9122657425543244,
+          "max_lateral_K_drift_cycles_m": 5.820766091346741e-11,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9281347472736398,
+            0.9010600481393449
+          ]
+        },
+        "nominal_required_rejection_dB": 75.0770312453861,
+        "nearest_read_line_separation_nm": 42,
+        "example_catalog_notch_bandwidth_nm": 14,
+        "relative_action_needed_at_equal_pump_if_488_just_passes": 1.0062754335718296
+      },
+      {
+        "wavelength_nm": 532,
+        "assumed_write_index": 1.63,
+        "held_matrix": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.0
+          ],
+          "direct_writing_fraction": 0.3657335683362679,
+          "minimum_depth_power_overlap": 0.8266445699222195,
+          "max_lateral_K_drift_cycles_m": 0.0,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9909802761981485,
+            0.8242146936596398
+          ]
+        },
+        "best_common_tilt_with_at_least_90pct_depth_overlap": {
+          "common_sine_vector_shift": [
+            -0.03,
+            0.19000000000000006
+          ],
+          "direct_writing_fraction": 0.00013806563042510615,
+          "minimum_depth_power_overlap": 0.9110158469681039,
+          "max_lateral_K_drift_cycles_m": 5.820766091346741e-11,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.90257486581382,
+            0.9340262560840555
+          ]
+        },
+        "nominal_required_rejection_dB": 74.7320516691406,
+        "nearest_read_line_separation_nm": 2,
+        "example_catalog_notch_bandwidth_nm": 17,
+        "relative_action_needed_at_equal_pump_if_488_just_passes": 1.09986806245808
+      },
+      {
+        "wavelength_nm": 633,
+        "assumed_write_index": 1.6,
+        "held_matrix": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.0
+          ],
+          "direct_writing_fraction": 0.29957620760492554,
+          "minimum_depth_power_overlap": 0.15803316190694705,
+          "max_lateral_K_drift_cycles_m": 0.0,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.9378322224052272,
+            0.15917267407626096
+          ]
+        },
+        "best_common_tilt_with_at_least_90pct_depth_overlap": null,
+        "nominal_required_rejection_dB": 73.8654766229716,
+        "nearest_read_line_separation_nm": 8,
+        "example_catalog_notch_bandwidth_nm": 25,
+        "relative_action_needed_at_equal_pump_if_488_just_passes": 2.5155090565616063
+      },
+      {
+        "wavelength_nm": 785,
+        "assumed_write_index": 1.58,
+        "held_matrix": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.0
+          ],
+          "direct_writing_fraction": 0.21947867904099594,
+          "minimum_depth_power_overlap": 0.021840170014169515,
+          "max_lateral_K_drift_cycles_m": 0.0,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.7784567106948986,
+            0.021516145349975577
+          ]
+        },
+        "best_common_tilt_with_at_least_90pct_depth_overlap": null,
+        "nominal_required_rejection_dB": 72.5143268132222,
+        "nearest_read_line_separation_nm": 160,
+        "example_catalog_notch_bandwidth_nm": 39,
+        "relative_action_needed_at_equal_pump_if_488_just_passes": 6.766623187064925
+      },
+      {
+        "wavelength_nm": 850,
+        "assumed_write_index": 1.575,
+        "held_matrix": {
+          "common_sine_vector_shift": [
+            0.0,
+            0.0
+          ],
+          "direct_writing_fraction": 0.1928179769306142,
+          "minimum_depth_power_overlap": 0.024326394172169443,
+          "max_lateral_K_drift_cycles_m": 0.0,
+          "minimum_lobe_averaged_overlap_by_color": [
+            0.6876400170920394,
+            0.02465890561782687
+          ]
+        },
+        "best_common_tilt_with_at_least_90pct_depth_overlap": null,
+        "nominal_required_rejection_dB": 71.95187865523336,
+        "nearest_read_line_separation_nm": 225,
+        "example_catalog_notch_bandwidth_nm": null,
+        "relative_action_needed_at_equal_pump_if_488_just_passes": 6.411521902822611
+      }
+    ],
+    "polarization_sensitivity": [
+      {
+        "depolarized_fraction": 0.0,
+        "pump_rejection_dB": 40.0
+      },
+      {
+        "depolarized_fraction": 0.001,
+        "pump_rejection_dB": 32.21921138062545
+      },
+      {
+        "depolarized_fraction": 0.01,
+        "pump_rejection_dB": 22.92514988032526
+      },
+      {
+        "depolarized_fraction": 0.1,
+        "pump_rejection_dB": 13.002489683104857
+      }
+    ],
+    "notch_shift_nm_at_degrees": {
+      "5": -0.5723894307294977,
+      "8": -1.4608510991126193,
+      "15": -5.071070561402274,
+      "35": -25.43883203752069
+    }
+  },
+  "targeted_registry": {
+    "registry_records": [
+      [
+        "AZ-D",
+        "DIO 96; C3-Azo 4",
+        "published photoresponsive reference"
+      ],
+      [
+        "T-F7-A05",
+        "DIO 69.965; C1 29.985; TPE\u2013rufigallol\u2013TPE 6b 0.05",
+        "proposed; primary control undoped F7"
+      ]
+    ],
+    "descriptor_fields": [
+      "id",
+      "smiles",
+      "family",
+      "origin",
+      "mw",
+      "logp",
+      "tpsa",
+      "rotors",
+      "rings",
+      "hbd",
+      "sa"
+    ],
+    "phase_worker": [
+      94778,
+      1796095086.479844,
+      "reference precision or pose budget reached; waiting for new calibration evidence"
+    ],
+    "bulk_screen_rationale": "No measured open-film phase, optical transfer, photocurrent or anchoring fields in the molecular descriptor schema."
+  },
+  "constraints": {
+    "minimum_photo_conductivity_S_m_for_0p5ms": 1.77083756376e-07,
+    "dark_Maxwell_seconds_for_sigma_1e_11": 8.854187818800002,
+    "max_absorption_m_inv_if_92pct_clean_entry_and_90pct_requirement": 2197.890671877523,
+    "ambient_through_two_93pct_stages_before_scatter": 0.7957080000000002,
+    "minimum_combined_read_transmission_for_90pct_given_92pct_clean_entry": 0.9782608695652174,
+    "capillary_redistribution_not_inferred": true,
+    "director_and_charge_scales": [
+      {
+        "pitch_um": 0.95,
+        "space_charge_diffusion_field_V_um": 0.169927616457301,
+        "rotational_viscosity_max_Pa_s_for_0p5ms": 0.21871699503799139
+      },
+      {
+        "pitch_um": 1.87,
+        "space_charge_diffusion_field_V_um": 0.08632686397563419,
+        "rotational_viscosity_max_Pa_s_for_0p5ms": 0.056447736000968605
+      },
+      {
+        "pitch_um": 2.94,
+        "space_charge_diffusion_field_V_um": 0.05490858354912788,
+        "rotational_viscosity_max_Pa_s_for_0p5ms": 0.0228367911543555
+      }
+    ]
+  }
+}

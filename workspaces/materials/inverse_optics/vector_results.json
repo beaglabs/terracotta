@@ -1,0 +1,542 @@
+[
+  {
+    "wavelength_nm": 530,
+    "target_deg": -5.9,
+    "period_um": 1.4656610201206537,
+    "thickness_um": 2.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      3.1603230148281755e-05,
+      1.8740828126178065e-05,
+      0.921408329607212,
+      2.220496018253542e-15
+    ],
+    "vector_to_scalar_selected_order": 0.899494944847517,
+    "order_convergence_abs": 3.3306690738754696e-16
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": -5.9,
+    "period_um": 1.4656610201206537,
+    "thickness_um": 2.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.0124821746744176,
+      0.007430920631970208,
+      0.9013633129062675,
+      2.55351307099699e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9007268550553598,
+    "order_convergence_abs": 3.101685575046531e-15
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": -5.9,
+    "period_um": 1.4656610201206537,
+    "thickness_um": 10.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      2.0591582610814268e-05,
+      9.038486179991562e-08,
+      0.921438376336007,
+      5.795364214413887e-14
+    ],
+    "vector_to_scalar_selected_order": 0.5860801056706065,
+    "order_convergence_abs": 2.4424906541753444e-15
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": -5.9,
+    "period_um": 1.4656610201206537,
+    "thickness_um": 10.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.008188176873197114,
+      3.574765309066837e-05,
+      0.9132451569842772,
+      1.1324295281670142e-14
+    ],
+    "vector_to_scalar_selected_order": 0.5908674566738497,
+    "order_convergence_abs": 3.219646771412954e-15
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": -5.9,
+    "period_um": 1.4656610201206537,
+    "thickness_um": 20.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      3.827016949586897e-06,
+      8.178772551502457e-08,
+      0.9214551279950857,
+      9.592326934007009e-14
+    ],
+    "vector_to_scalar_selected_order": 0.10892501759622626,
+    "order_convergence_abs": 1.1102230246251565e-16
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": -5.9,
+    "period_um": 1.4656610201206537,
+    "thickness_um": 20.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.0015182633456016356,
+      3.257838949257578e-05,
+      0.9199114294375765,
+      6.916689444819637e-14
+    ],
+    "vector_to_scalar_selected_order": 0.10955948014670748,
+    "order_convergence_abs": 8.881784197001252e-16
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 0,
+    "period_um": 2.047762751732825,
+    "thickness_um": 2.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      3.1749525150454214e-05,
+      2.7208663432027198e-05,
+      0.9213996264328195,
+      6.883433322925509e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9036588108287207,
+    "order_convergence_abs": 2.220446049250313e-16
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 0,
+    "period_um": 2.047762751732825,
+    "thickness_um": 2.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.01252098555161672,
+      0.01075863952364795,
+      0.8979363064695294,
+      6.106248212156751e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9035274887809196,
+    "order_convergence_abs": 5.532033164890038e-14
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 0,
+    "period_um": 2.047762751732825,
+    "thickness_um": 10.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      1.7192267263108414e-05,
+      1.4185916048479946e-06,
+      0.9214404356343813,
+      2.2204461590559775e-14
+    ],
+    "vector_to_scalar_selected_order": 0.489328382607569,
+    "order_convergence_abs": 2.220446049250313e-16
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 0,
+    "period_um": 2.047762751732825,
+    "thickness_um": 10.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.006807102919739213,
+      0.0005648310166100886,
+      0.9140641849355838,
+      5.395684094590261e-14
+    ],
+    "vector_to_scalar_selected_order": 0.491207707379799,
+    "order_convergence_abs": 9.992007221626409e-16
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 0,
+    "period_um": 2.047762751732825,
+    "thickness_um": 20.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      9.455119795167858e-07,
+      4.279895874309006e-07,
+      0.9214576526104274,
+      7.260858582372145e-14
+    ],
+    "vector_to_scalar_selected_order": 0.026911275900522405,
+    "order_convergence_abs": 1.6653345369377348e-15
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 0,
+    "period_um": 2.047762751732825,
+    "thickness_um": 20.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.0003697832896001936,
+      0.00017127618724954396,
+      0.9209085598275277,
+      5.5955240458502916e-14
+    ],
+    "vector_to_scalar_selected_order": 0.02668395116888143,
+    "order_convergence_abs": 3.774758283725532e-15
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 5.9,
+    "period_um": 3.396858685891112,
+    "thickness_um": 2.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      3.235928653585682e-05,
+      3.1987267062871794e-05,
+      0.9213941400088699,
+      3.552713702476318e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9210139128597289,
+    "order_convergence_abs": 6.776263578034403e-20
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 5.9,
+    "period_um": 3.396858685891112,
+    "thickness_um": 2.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.012753105564845765,
+      0.012618917775620454,
+      0.895785523327352,
+      6.88339558894889e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9202775131127944,
+    "order_convergence_abs": 2.0537217759741822e-13
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 5.9,
+    "period_um": 3.396858685891112,
+    "thickness_um": 10.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      2.108630630380796e-05,
+      5.328496716592046e-06,
+      0.9214326209308852,
+      3.630429596356957e-14
+    ],
+    "vector_to_scalar_selected_order": 0.6001609910375828,
+    "order_convergence_abs": 6.661338147750939e-16
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 5.9,
+    "period_um": 3.396858685891112,
+    "thickness_um": 10.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.008354414471400184,
+      0.0021223269416683044,
+      0.9109520562009203,
+      1.8429711462432486e-14
+    ],
+    "vector_to_scalar_selected_order": 0.6028633366328356,
+    "order_convergence_abs": 4.218847493575595e-15
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 5.9,
+    "period_um": 3.396858685891112,
+    "thickness_um": 20.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      3.919207916498355e-06,
+      1.524487897848243e-06,
+      0.9214535865558832,
+      7.083222897542232e-14
+    ],
+    "vector_to_scalar_selected_order": 0.11154896800599062,
+    "order_convergence_abs": 1.3322676295501878e-15
+  },
+  {
+    "wavelength_nm": 530,
+    "target_deg": 5.9,
+    "period_um": 3.396858685891112,
+    "thickness_um": 20.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.0015557116820953856,
+      0.0006088281984847695,
+      0.9192836524129295,
+      3.486100300257562e-14
+    ],
+    "vector_to_scalar_selected_order": 0.11226179150165126,
+    "order_convergence_abs": 6.994405055138486e-15
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": -5.9,
+    "period_um": 1.7283738444819032,
+    "thickness_um": 2.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      2.26585798726522e-05,
+      1.6147684937326813e-05,
+      0.9214198343462481,
+      2.442490666343729e-15
+    ],
+    "vector_to_scalar_selected_order": 0.8968172418636652,
+    "order_convergence_abs": 6.661338147750939e-16
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": -5.9,
+    "period_um": 1.7283738444819032,
+    "thickness_um": 2.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.008977386460775755,
+      0.006414282255762367,
+      0.9058887193692476,
+      6.43930415865806e-15
+    ],
+    "vector_to_scalar_selected_order": 0.897311240836747,
+    "order_convergence_abs": 4.218847493575595e-15
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": -5.9,
+    "period_um": 1.7283738444819032,
+    "thickness_um": 10.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      1.6779735053284722e-05,
+      3.0340320001619944e-07,
+      0.9214419274577075,
+      3.5971227960622686e-14
+    ],
+    "vector_to_scalar_selected_order": 0.6641349896712855,
+    "order_convergence_abs": 5.551115123125783e-15
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": -5.9,
+    "period_um": 1.7283738444819032,
+    "thickness_um": 10.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.006682623703304631,
+      0.00012123167026208754,
+      0.9146460042470228,
+      1.3766774682663607e-14
+    ],
+    "vector_to_scalar_selected_order": 0.6679442166667263,
+    "order_convergence_abs": 1.0880185641326534e-14
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": -5.9,
+    "period_um": 1.7283738444819032,
+    "thickness_um": 20.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      5.63045363680224e-06,
+      1.8608432682602892e-07,
+      0.9214532207269783,
+      3.3084647201750784e-14
+    ],
+    "vector_to_scalar_selected_order": 0.22285103167885262,
+    "order_convergence_abs": 6.8833827526759706e-15
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": -5.9,
+    "period_um": 1.7283738444819032,
+    "thickness_um": 20.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.0022410307642772866,
+      7.439771816027617e-05,
+      0.9191469114211963,
+      3.164135864511058e-14
+    ],
+    "vector_to_scalar_selected_order": 0.22399638298218136,
+    "order_convergence_abs": 4.4853010194856324e-14
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 0,
+    "period_um": 2.414814565722671,
+    "thickness_um": 2.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      2.2795801223817322e-05,
+      2.114492060271228e-05,
+      0.9214147628038802,
+      4.884988428544883e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9022484063218243,
+    "order_convergence_abs": 2.220446049250313e-16
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 0,
+    "period_um": 2.414814565722671,
+    "thickness_um": 2.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.009027911511629887,
+      0.008380576387109876,
+      0.9038839637360342,
+      8.437704116422465e-15
+    ],
+    "vector_to_scalar_selected_order": 0.902361340470237,
+    "order_convergence_abs": 2.7868332641567406e-14
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 0,
+    "period_um": 2.414814565722671,
+    "thickness_um": 10.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      1.4859840243211713e-05,
+      2.527426597351333e-07,
+      0.9214438976407164,
+      5.3290945546196365e-15
+    ],
+    "vector_to_scalar_selected_order": 0.58814634528514,
+    "order_convergence_abs": 6.661338147750939e-16
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 0,
+    "period_um": 2.414814565722671,
+    "thickness_um": 10.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.005902232736653714,
+      0.00010048275352774128,
+      0.9154314542048739,
+      1.476596752068047e-14
+    ],
+    "vector_to_scalar_selected_order": 0.5899422737089524,
+    "order_convergence_abs": 9.992007221626409e-16
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 0,
+    "period_um": 2.414814565722671,
+    "thickness_um": 20.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      2.6951444207851343e-06,
+      2.211817678297572e-07,
+      0.9214561158701331,
+      6.306066799045794e-14
+    ],
+    "vector_to_scalar_selected_order": 0.10667270409078168,
+    "order_convergence_abs": 5.551115123125783e-16
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 0,
+    "period_um": 2.414814565722671,
+    "thickness_um": 20.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.0010668313462078634,
+      8.826939052679376e-05,
+      0.9202983387248207,
+      4.551914414964056e-14
+    ],
+    "vector_to_scalar_selected_order": 0.10663234374635518,
+    "order_convergence_abs": 1.6653345369377348e-15
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 5.9,
+    "period_um": 4.005729582418764,
+    "thickness_um": 2.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      2.3204931238055862e-05,
+      2.3599132449597573e-05,
+      0.9214119695905669,
+      1.7763907129572004e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9184416034681248,
+    "order_convergence_abs": 1.1102230246251565e-16
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 5.9,
+    "period_um": 4.005729582418764,
+    "thickness_um": 2.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.009188202296106921,
+      0.009339252092429933,
+      0.9027845267706465,
+      7.105429054309852e-15
+    ],
+    "vector_to_scalar_selected_order": 0.9183827876188266,
+    "order_convergence_abs": 5.082219367569252e-14
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 5.9,
+    "period_um": 4.005729582418764,
+    "thickness_um": 10.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      1.7184100139032053e-05,
+      7.066635337623853e-06,
+      0.9214347533092186,
+      1.820765941029803e-14
+    ],
+    "vector_to_scalar_selected_order": 0.6801395929140323,
+    "order_convergence_abs": 1.3552527156068805e-20
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 5.9,
+    "period_um": 4.005729582418764,
+    "thickness_um": 10.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.006823198488275364,
+      0.0028153003213419077,
+      0.9117918782310976,
+      1.7652546145322604e-14
+    ],
+    "vector_to_scalar_selected_order": 0.6819950025255704,
+    "order_convergence_abs": 2.55351295663786e-15
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 5.9,
+    "period_um": 4.005729582418764,
+    "thickness_um": 20.0,
+    "opd_nm": 1.0,
+    "selected_mirror_zero_and_energy": [
+      5.765923129309401e-06,
+      3.979766916938404e-07,
+      0.9214528758593017,
+      2.2204460508389502e-14
+    ],
+    "vector_to_scalar_selected_order": 0.22821285829419038,
+    "order_convergence_abs": 2.886579864025407e-15
+  },
+  {
+    "wavelength_nm": 625,
+    "target_deg": 5.9,
+    "period_um": 4.005729582418764,
+    "thickness_um": 20.0,
+    "opd_nm": 20.0,
+    "selected_mirror_zero_and_energy": [
+      0.002293194833851044,
+      0.00015865841672890182,
+      0.9190027719712941,
+      3.108624597033248e-14
+    ],
+    "vector_to_scalar_selected_order": 0.2292103064554366,
+    "order_convergence_abs": 3.3306690738754696e-16
+  }
+]

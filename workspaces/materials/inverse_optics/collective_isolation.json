@@ -1,0 +1,182 @@
+[
+  {
+    "nm": 405,
+    "family": "polar",
+    "view": 0,
+    "direct_pW_after_OD6": 89.59908968843224
+  },
+  {
+    "nm": 405,
+    "family": "polar",
+    "view": 1,
+    "direct_pW_after_OD6": 89.6738821371943
+  },
+  {
+    "nm": 405,
+    "family": "association",
+    "view": 0,
+    "direct_pW_after_OD6": 88.26337905425062
+  },
+  {
+    "nm": 405,
+    "family": "association",
+    "view": 1,
+    "direct_pW_after_OD6": 88.29338895400878
+  },
+  {
+    "nm": 405,
+    "family": "lyotropic",
+    "view": 0,
+    "direct_pW_after_OD6": 88.26337905425062
+  },
+  {
+    "nm": 405,
+    "family": "lyotropic",
+    "view": 1,
+    "direct_pW_after_OD6": 88.29338895400878
+  },
+  {
+    "nm": 405,
+    "family": "local",
+    "view": 0,
+    "direct_pW_after_OD6": 87.76584883409613
+  },
+  {
+    "nm": 405,
+    "family": "local",
+    "view": 1,
+    "direct_pW_after_OD6": 87.7794656020933
+  },
+  {
+    "nm": 405,
+    "family": "hybrid",
+    "view": 0,
+    "direct_pW_after_OD6": 87.94693818063203
+  },
+  {
+    "nm": 405,
+    "family": "hybrid",
+    "view": 1,
+    "direct_pW_after_OD6": 87.96740538543133
+  },
+  {
+    "nm": 450,
+    "family": "polar",
+    "view": 0,
+    "direct_pW_after_OD6": 0.002843199201291946
+  },
+  {
+    "nm": 450,
+    "family": "polar",
+    "view": 1,
+    "direct_pW_after_OD6": 0.002842073335804651
+  },
+  {
+    "nm": 450,
+    "family": "association",
+    "view": 0,
+    "direct_pW_after_OD6": 0.004023268766274499
+  },
+  {
+    "nm": 450,
+    "family": "association",
+    "view": 1,
+    "direct_pW_after_OD6": 0.004022767585560525
+  },
+  {
+    "nm": 450,
+    "family": "lyotropic",
+    "view": 0,
+    "direct_pW_after_OD6": 0.004023268766274499
+  },
+  {
+    "nm": 450,
+    "family": "lyotropic",
+    "view": 1,
+    "direct_pW_after_OD6": 0.004022767585560525
+  },
+  {
+    "nm": 450,
+    "family": "local",
+    "view": 0,
+    "direct_pW_after_OD6": 0.004464942018876745
+  },
+  {
+    "nm": 450,
+    "family": "local",
+    "view": 1,
+    "direct_pW_after_OD6": 0.004464745486820441
+  },
+  {
+    "nm": 450,
+    "family": "hybrid",
+    "view": 0,
+    "direct_pW_after_OD6": 0.00426709618043591
+  },
+  {
+    "nm": 450,
+    "family": "hybrid",
+    "view": 1,
+    "direct_pW_after_OD6": 0.004266761085349013
+  },
+  {
+    "nm": 488,
+    "family": "polar",
+    "view": 0,
+    "direct_pW_after_OD6": 8.476260950420993e-05
+  },
+  {
+    "nm": 488,
+    "family": "polar",
+    "view": 1,
+    "direct_pW_after_OD6": 8.472890302843386e-05
+  },
+  {
+    "nm": 488,
+    "family": "association",
+    "view": 0,
+    "direct_pW_after_OD6": 0.00012438936187227393
+  },
+  {
+    "nm": 488,
+    "family": "association",
+    "view": 1,
+    "direct_pW_after_OD6": 0.0001243738551116576
+  },
+  {
+    "nm": 488,
+    "family": "lyotropic",
+    "view": 0,
+    "direct_pW_after_OD6": 0.00012438936187227393
+  },
+  {
+    "nm": 488,
+    "family": "lyotropic",
+    "view": 1,
+    "direct_pW_after_OD6": 0.0001243738551116576
+  },
+  {
+    "nm": 488,
+    "family": "local",
+    "view": 0,
+    "direct_pW_after_OD6": 0.000139226501665996
+  },
+  {
+    "nm": 488,
+    "family": "local",
+    "view": 1,
+    "direct_pW_after_OD6": 0.00013922026758750585
+  },
+  {
+    "nm": 488,
+    "family": "hybrid",
+    "view": 0,
+    "direct_pW_after_OD6": 0.00013254630161738684
+  },
+  {
+    "nm": 488,
+    "family": "hybrid",
+    "view": 1,
+    "direct_pW_after_OD6": 0.00013253580174688807
+  }
+]

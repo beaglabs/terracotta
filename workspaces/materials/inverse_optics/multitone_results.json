@@ -1,0 +1,187 @@
+[
+  {
+    "radians_per_mode": 0.025,
+    "results": [
+      {
+        "seed": 0,
+        "relative_smallest_sv": 0.96953694560465,
+        "target_efficiency": 0.001868031559096278,
+        "ghost_over_target": 0.0003089938692630889,
+        "carrier_efficiency": 0.9962569201881676,
+        "max_relative_offdiagonal": 0.009148916476379537
+      },
+      {
+        "seed": 1,
+        "relative_smallest_sv": 0.963698052580365,
+        "target_efficiency": 0.0018711619047253937,
+        "ghost_over_target": 0.00033350724265009487,
+        "carrier_efficiency": 0.9962572670941963,
+        "max_relative_offdiagonal": 0.01094894416447214
+      },
+      {
+        "seed": 2,
+        "relative_smallest_sv": 0.9626237205977664,
+        "target_efficiency": 0.0018625619296237877,
+        "ghost_over_target": 0.0003037196717501287,
+        "carrier_efficiency": 0.9962569149740125,
+        "max_relative_offdiagonal": 0.012569646724606198
+      },
+      {
+        "seed": 3,
+        "relative_smallest_sv": 0.9678465616678534,
+        "target_efficiency": 0.0018662236358124448,
+        "ghost_over_target": 0.00031177910858967126,
+        "carrier_efficiency": 0.9962570672750194,
+        "max_relative_offdiagonal": 0.007489570222703628
+      }
+    ]
+  },
+  {
+    "radians_per_mode": 0.05,
+    "results": [
+      {
+        "seed": 0,
+        "relative_smallest_sv": 0.9265655526827417,
+        "target_efficiency": 0.007388816883284335,
+        "ghost_over_target": 0.0011813059152519885,
+        "carrier_efficiency": 0.9851112349437171,
+        "max_relative_offdiagonal": 0.023094214334746174
+      },
+      {
+        "seed": 1,
+        "relative_smallest_sv": 0.929567333360142,
+        "target_efficiency": 0.007432729584123336,
+        "ghost_over_target": 0.001178352387815039,
+        "carrier_efficiency": 0.9851092805646172,
+        "max_relative_offdiagonal": 0.025113706177494526
+      },
+      {
+        "seed": 2,
+        "relative_smallest_sv": 0.9337235528226254,
+        "target_efficiency": 0.007376686684802378,
+        "ghost_over_target": 0.0013057816932721138,
+        "carrier_efficiency": 0.985108966461473,
+        "max_relative_offdiagonal": 0.023893744732771307
+      },
+      {
+        "seed": 3,
+        "relative_smallest_sv": 0.9231536226436712,
+        "target_efficiency": 0.007411359029759134,
+        "ghost_over_target": 0.0012156127921784201,
+        "carrier_efficiency": 0.9851095425632101,
+        "max_relative_offdiagonal": 0.025053520481084904
+      }
+    ]
+  },
+  {
+    "radians_per_mode": 0.1,
+    "results": [
+      {
+        "seed": 0,
+        "relative_smallest_sv": 0.8247195940768136,
+        "target_efficiency": 0.02859138025981518,
+        "ghost_over_target": 0.004528144994913138,
+        "carrier_efficiency": 0.9417014595237148,
+        "max_relative_offdiagonal": 0.04949574346928946
+      },
+      {
+        "seed": 1,
+        "relative_smallest_sv": 0.8136321901368178,
+        "target_efficiency": 0.0286126891496618,
+        "ghost_over_target": 0.004964892880196715,
+        "carrier_efficiency": 0.9417100372417759,
+        "max_relative_offdiagonal": 0.0512958876249043
+      },
+      {
+        "seed": 2,
+        "relative_smallest_sv": 0.826533781117302,
+        "target_efficiency": 0.028174891159469705,
+        "ghost_over_target": 0.005765738915535365,
+        "carrier_efficiency": 0.9417357683638291,
+        "max_relative_offdiagonal": 0.04853636000778184
+      },
+      {
+        "seed": 3,
+        "relative_smallest_sv": 0.8207217607698969,
+        "target_efficiency": 0.02860163004377975,
+        "ghost_over_target": 0.005391351050345835,
+        "carrier_efficiency": 0.9418171067646093,
+        "max_relative_offdiagonal": 0.05375455239766341
+      }
+    ]
+  },
+  {
+    "radians_per_mode": 0.2,
+    "results": [
+      {
+        "seed": 0,
+        "relative_smallest_sv": 0.6370707205054671,
+        "target_efficiency": 0.0971798627339305,
+        "ghost_over_target": 0.01867814975718619,
+        "carrier_efficiency": 0.7856944826572333,
+        "max_relative_offdiagonal": 0.10753705700492015
+      },
+      {
+        "seed": 1,
+        "relative_smallest_sv": 0.7209628795653006,
+        "target_efficiency": 0.09495837689353107,
+        "ghost_over_target": 0.0212611824496539,
+        "carrier_efficiency": 0.7861851886062289,
+        "max_relative_offdiagonal": 0.05728689048992045
+      },
+      {
+        "seed": 2,
+        "relative_smallest_sv": 0.636039012922221,
+        "target_efficiency": 0.09758882101472273,
+        "ghost_over_target": 0.021240667501992737,
+        "carrier_efficiency": 0.7858143676880371,
+        "max_relative_offdiagonal": 0.11406144823374968
+      },
+      {
+        "seed": 3,
+        "relative_smallest_sv": 0.6039802053334552,
+        "target_efficiency": 0.09988421429843312,
+        "ghost_over_target": 0.01810368759418299,
+        "carrier_efficiency": 0.7865248402516305,
+        "max_relative_offdiagonal": 0.11365025595283755
+      }
+    ]
+  },
+  {
+    "radians_per_mode": 0.4,
+    "results": [
+      {
+        "seed": 0,
+        "relative_smallest_sv": 0.09109260833410862,
+        "target_efficiency": 0.2138046125947258,
+        "ghost_over_target": 0.08428929936042374,
+        "carrier_efficiency": 0.37645364129783265,
+        "max_relative_offdiagonal": 0.23517133757248126
+      },
+      {
+        "seed": 1,
+        "relative_smallest_sv": 0.02819396854053709,
+        "target_efficiency": 0.18229961483020657,
+        "ghost_over_target": 0.13083644487876436,
+        "carrier_efficiency": 0.38074735043006547,
+        "max_relative_offdiagonal": 0.3295757402846056
+      },
+      {
+        "seed": 2,
+        "relative_smallest_sv": 0.08950257802844155,
+        "target_efficiency": 0.20632683577346908,
+        "ghost_over_target": 0.10716443386722496,
+        "carrier_efficiency": 0.37823285245895694,
+        "max_relative_offdiagonal": 0.15506694249870195
+      },
+      {
+        "seed": 3,
+        "relative_smallest_sv": 0.026408067421763718,
+        "target_efficiency": 0.17827247247952266,
+        "ghost_over_target": 0.1451597945392758,
+        "carrier_efficiency": 0.3828913655679191,
+        "max_relative_offdiagonal": 0.1925745449946463
+      }
+    ]
+  }
+]

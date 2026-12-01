@@ -1,5 +1,7 @@
 # Continuous molecular discovery on the Apple M2
 
+The [acoustic liquid-grating acquisition](../../inverse_optics/ACOUSTIC.md) uses the campaign database and prior pupil-power targets in a read-only companion. It ranks characterized fluids for the acoustic route and can run alongside the reference worker. The [full-aperture simulation](../../inverse_optics/CONTROLLABILITY.md) uses the same interface to evaluate additional actuation mechanisms and the complete optical frame.
+
 The active fixed-pool campaign, model assumptions and independent optical gates are described in the [F7 packing robustness study](ROBUSTNESS.md).
 
 The first large-scale wave evaluated 100,000 distinct molecular structures, advanced 10,000 through descriptor sampling, obtained converged conformers for 1,000, calculated contacts for 100 and simulated conditional orientational ensembles for 10. Counts refer to canonical isomeric SMILES. The library includes experimental references RM734, 5CB and CB7CB and the earlier 43 computed candidates. The remainder are proposals. The historical SQLite tables retain their original records.
